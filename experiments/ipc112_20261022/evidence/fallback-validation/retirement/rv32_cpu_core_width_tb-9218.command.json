@@ -1,0 +1,11 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "30",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/retirement/rv32_cpu_core_width_tb/core_tb",
+  "+PROGRAM=/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/retirement/9218.words",
+  "+TRACE=/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/retirement/9218.trace",
+  "+EXPECTED=4294965354",
+  "+SEED=9218"
+]

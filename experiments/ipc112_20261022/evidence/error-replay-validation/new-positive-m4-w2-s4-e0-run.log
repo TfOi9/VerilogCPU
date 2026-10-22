@@ -1,0 +1,11 @@
+MEM_REQUEST cycle=110 write=1 address=00000000 injected_write_error=0
+MEM_REQUEST cycle=111 write=0 address=00000080 injected_write_error=0
+MEM_RESPONSE cycle=112 write=0 error=1 replay=0 refill=0 s1_valid=0 s1_address=00000080 s1_dirty=1 line_dirty=1
+NEW_S1_WINDOW cycle=116 old_s1=0 s0_valid=1 delivery=1 last=1 error=1 WB_success=1 promote=1
+MEM_RESPONSE cycle=117 write=1 error=0 replay=0 refill=0 s1_valid=0 s1_address=00000080 s1_dirty=1 line_dirty=1
+AFTER_FINAL_WB cycle=117 s1_valid=1 s1_address=00000080 s1_dirty=1 line_dirty=0 replay=1
+MEM_REQUEST cycle=121 write=0 address=00000080 injected_write_error=0
+MEM_RESPONSE cycle=166 write=0 error=0 replay=0 refill=1 s1_valid=0 s1_address=00000080 s1_dirty=0 line_dirty=0
+RESULT ways=2 sets=4 second_error=0 wb_delta=1 errors=1 checks=4
+PASS new-S1 WB-success refill-error
+/private/tmp/verilogcpu-new-s1-error-20261022/maintained/tb/rv32_cache_error_new_s1_tb.v:359: $finish called at 1700000 (1ps)

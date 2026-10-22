@@ -1,0 +1,60 @@
+--- a/rtl/rv32_fetch_pipeline.v
++++ b/rtl/rv32_fetch_pipeline.v
+@@ -419,6 +419,27 @@
+                     dequeue_count = dequeue_count + 1;
+             end
+         end
++        if (queue_occupancy_reg == 0 && response_valid &&
++                response_matches_head && !reset_i && !redirect_valid_i &&
++                !icache_flush_reg) begin
++            for (output_lane_index = 0; output_lane_index < FE_WIDTH;
++                    output_lane_index = output_lane_index + 1) begin
++                if (output_lane_index < enqueue_count) begin
++                    fetch_valid_reg[output_lane_index] = 1'b1;
++                    fetch_pc_reg[output_lane_index*32 +: 32] =
++                        enqueue_pc[output_lane_index];
++                    fetch_instruction_reg[output_lane_index*32 +: 32] =
++                        enqueue_instruction[output_lane_index];
++                    fetch_predicted_next_pc_reg[output_lane_index*32 +: 32] =
++                        enqueue_predicted_next_pc[output_lane_index];
++                    fetch_error_reg[output_lane_index] =
++                        enqueue_error[output_lane_index];
++                    if (dequeue_count == output_lane_index &&
++                            fetch_ready_i[output_lane_index])
++                        dequeue_count = dequeue_count + 1;
++                end
++            end
++        end
+     end
+ 
+     always @* begin
+@@ -491,8 +512,10 @@
+             enqueue_error[0] = 1'b1;
+         end
+ 
+-        available_count = FETCH_QUEUE_ENTRIES -
+-            (queue_occupancy_reg - dequeue_count);
++    end
++
++    always @* begin
++        available_count = FETCH_QUEUE_ENTRIES - queue_occupancy_reg;
+         response_enqueue_fire = response_valid &&
+             response_ready && response_matches_head;
+         request_pop_fire = response_enqueue_fire;
+--- a/rtl/rv32_l1_instruction_cache.v
++++ b/rtl/rv32_l1_instruction_cache.v
+@@ -194,12 +194,12 @@
+             sram_fakeram #(
+                 .DEPTH(NUM_SETS),
+                 .WIDTH(128),
+-                .WRITE_GRANULARITY(8)
++                .WRITE_GRANULARITY(128)
+             ) data_array (
+                 .clk(clk_i),
+                 .en(data_ram_enable[way_gen]),
+                 .we(data_ram_write[way_gen]),
+-                .wmask(data_ram_write[way_gen] ? 16'hffff : 16'd0),
++                .wmask(data_ram_write[way_gen]),
+                 .addr(data_ram_address[way_gen]),
+                 .wdata(data_ram_write_data[way_gen]),
+                 .rdata(data_ram_read[way_gen])

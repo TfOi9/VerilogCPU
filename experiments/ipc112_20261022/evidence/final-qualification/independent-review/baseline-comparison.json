@@ -1,0 +1,15 @@
+{
+  "area_delta": {
+    "area_um2": -209.5000229966463,
+    "combinational_area_um2": -162.26081999663438,
+    "sequential_area_um2": -47.23919999999998,
+    "sram_area_um2": -3.0000064725754783e-06
+  },
+  "buffer_delta_vs_ic128": {
+    "buffer": -218.08763999999982,
+    "inverter": -8.04816000000001,
+    "DFF": -47.530799999999545,
+    "other": -172.67093999999994
+  },
+  "baseline_report": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/tier3_20261019/evidence/shared-mshr-raw-ppa--opt--report.json"
+}

@@ -1,0 +1,22 @@
+{
+  "requested_deadline": "2026-10-22T18:30:00+08:00",
+  "observed_stop_unix": 1792678581.809063,
+  "clock_observation": "Consecutive host reads jumped from 18:18:55 to 22:15:18; deadline exceeded when execution resumed. Cause not established.",
+  "reason": "User requested stop and stage by cutoff; no new experiments",
+  "signals": [
+    {
+      "pid": 19660,
+      "pgid": 19660,
+      "command": "timeout -k 5 7500 /opt/homebrew/opt/python@3.14/bin/python3.14 -B /private/tmp/verilogcpu-ipc112-20261022/final-error-replay-prf56/framework/scripts/synth.py --filelist /private/tmp/verilogcpu-ipc112-20261022/final-error-replay-prf56/source/verilog/filelist.f --out /private/tmp/verilogcpu-ipc112-20261022/final-error-replay-prf56/ppa --mode opt --clock-period 2.0 --abc-driving-cell INVx1_ASAP7_75t_R --abc-load-ff 5.0 --yosys /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/yosys/bin/yosys --abc /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/yosys/bin/yosys-abc --sta /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/opensta/bin/sta --asap7-lib /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib"
+    },
+    {
+      "pid": 22106,
+      "pgid": 22106,
+      "command": "timeout -k 5 800 make unit lint hum-unit"
+    }
+  ],
+  "qualification_complete": false,
+  "owned_process_groups_absent": true,
+  "remaining": [],
+  "verified_unix": 1792678606.564446
+}

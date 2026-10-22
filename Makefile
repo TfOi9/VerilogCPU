@@ -1231,7 +1231,11 @@ fetch-line-buffer-unit:
 		grep -q '^ERROR rv32_fetch_pipeline invalid line buffer entries='
 	@echo "PASS fetch line buffer rejected invalid entries"
 
-fetch-unit: fetch-line-buffer-unit
+.PHONY: fetch-reset-unit
+fetch-reset-unit:
+	@$(TIMEOUT) 300 $(PYTHON) tools/test_fetch_reset.py --fakeram $(FAKERAM)
+
+fetch-unit: fetch-reset-unit fetch-line-buffer-unit
 	@mkdir -p build
 	@for fe_width in 1 2 4; do \
 		for be_width in 1 2 4; do \
@@ -1466,3 +1470,9 @@ fetch-buffer-tags-unit:
 .PHONY: mshr-buffer-lifetime-unit
 mshr-buffer-lifetime-unit:
 	@$(TIMEOUT) 600 $(PYTHON) tools/test_mshr_buffer_lifetime.py
+
+.PHONY: cache-error-replay-unit
+cache-error-replay-unit:
+	@$(TIMEOUT) 180 $(PYTHON) tools/test_cache_error_replay.py
+
+unit: cache-error-replay-unit

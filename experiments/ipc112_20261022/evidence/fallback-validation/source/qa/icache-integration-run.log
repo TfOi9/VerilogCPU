@@ -1,0 +1,2 @@
+PASS rv32_fetch_icache_integration_tb cycles=117
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/tb/rv32_fetch_icache_integration_tb.v:172: $finish called at 1190000 (1ps)

@@ -1,0 +1,177 @@
+{
+  "goal": {
+    "area_um2_max": 36000,
+    "ipc_geomean_min": 1.12,
+    "fmax_mhz_min": 400
+  },
+  "worktree": "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU",
+  "branch": "codex/ipc112-f400-20261022",
+  "baseline_revision": "505ebdf0f41a0a7a6d1bc3f6375b910ed1ce3dd4",
+  "candidates": [
+    {
+      "name": "icache-line128",
+      "snapshot": "/private/tmp/verilogcpu-ipc112-20261022/icache-line128/snapshot.json",
+      "screen": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.0985382413301212
+      },
+      "ppa": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "area_um2": 36191.075580960074,
+        "fmax_mhz": 393.0902111324376
+      }
+    },
+    {
+      "name": "fetch-bypass-credit-line128",
+      "snapshot": "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128/snapshot.json",
+      "screen": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1291125883904665
+      },
+      "suite": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1291125883904665
+      },
+      "ppa": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "area_um2": 35770.74876096158,
+        "fmax_mhz": 285.63458856345886
+      }
+    },
+    {
+      "name": "fetch-bypass-credit-line128-prf56",
+      "snapshot": "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-prf56/snapshot.json",
+      "screen": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1247682658453986
+      },
+      "suite": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1247682658453986
+      },
+      "ppa": {
+        "completed": false,
+        "passed": false
+      },
+      "stop_receipt": "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-prf56/ppa-stop.json"
+    },
+    {
+      "name": "registered-memory-prf59",
+      "snapshot": "/private/tmp/verilogcpu-ipc112-20261022/registered-memory-prf59/snapshot.json",
+      "screen": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1257604286664173
+      },
+      "ppa": {
+        "completed": false,
+        "passed": false
+      },
+      "invalidated_by_confirmed_error": true,
+      "reason": "Missing held-S1 error replay after successful dirty writeback and failed refill",
+      "stop_receipt": "/private/tmp/verilogcpu-ipc112-20261022/confirmed-error-stop-20261022.json"
+    },
+    {
+      "name": "registered-memory-prf56",
+      "snapshot": "/private/tmp/verilogcpu-ipc112-20261022/registered-memory-prf56/snapshot.json",
+      "screen": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1233569492301796
+      },
+      "suite": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1233569492301796
+      },
+      "ppa": {
+        "completed": false,
+        "passed": false
+      },
+      "invalidated_by_confirmed_error": true,
+      "reason": "Missing held-S1 error replay after successful dirty writeback and failed refill",
+      "stop_receipt": "/private/tmp/verilogcpu-ipc112-20261022/registered-memory-prf56/ppa-stop.json"
+    },
+    {
+      "name": "lvb-local-fill-prf56",
+      "snapshot": "/private/tmp/verilogcpu-ipc112-20261022/lvb-local-fill-prf56/snapshot.json",
+      "screen": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1233569492301796
+      },
+      "suite": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1233569492301796
+      },
+      "ppa": {
+        "completed": false,
+        "passed": false
+      },
+      "invalidated_by_confirmed_error": true,
+      "reason": "Missing held-S1 error replay after successful dirty writeback and failed refill",
+      "stop_receipt": "/private/tmp/verilogcpu-ipc112-20261022/confirmed-error-stop-20261022.json"
+    },
+    {
+      "name": "repaired-lvb-prf56",
+      "snapshot": "/private/tmp/verilogcpu-ipc112-20261022/repaired-lvb-prf56/snapshot.json",
+      "screen": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1233569492301796
+      },
+      "suite": {
+        "completed": true,
+        "passed": true,
+        "sources_unchanged": true,
+        "ipc_geomean": 1.1233569492301796
+      },
+      "ppa": {
+        "completed": false,
+        "passed": false
+      },
+      "invalidated_by_confirmed_error": true,
+      "reason": "Missing replay for newly promoted S1 on error delivery"
+    }
+  ],
+  "qualification_complete": false,
+  "direction": "Error-corrected bank-aware replay, LVB local fill, dual addresses, conservative Fetch credit, lazy Fetch payload reset and PRF56.",
+  "latest_completed_checks": {
+    "suite": "/private/tmp/verilogcpu-ipc112-20261022/repaired-lvb-prf56/suite-results.json",
+    "retirement": "/private/tmp/verilogcpu-ipc112-20261022/repaired-lvb-prf56-retirement/results.json",
+    "error_replay": "/private/tmp/verilogcpu-ipc112-20261022/repaired-cache-error-replay/results.json"
+  },
+  "updated_unix": 1792663698.5642161,
+  "active_sessions": {},
+  "status": "paused_at_user_cutoff",
+  "stop_receipt": "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/evidence/stop/deadline-stop-20261022.json",
+  "fallback": "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/evidence/ipc-area-fallback/manifest.json",
+  "current_candidate": "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/evidence/frequency-candidate/manifest.json",
+  "current_source": "final-error-replay-prf56",
+  "current_completed_checks": {
+    "suite": "/private/tmp/verilogcpu-ipc112-20261022/final-error-replay-prf56/suite-results.json",
+    "retirement": "/private/tmp/verilogcpu-ipc112-20261022/final-error-replay-prf56-retirement/results.json",
+    "focused": "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/evidence/final-focused-validation/results.json"
+  }
+}

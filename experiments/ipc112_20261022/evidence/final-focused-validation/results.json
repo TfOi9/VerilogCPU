@@ -1,0 +1,128 @@
+{
+  "completed": true,
+  "passed": true,
+  "start_time": "2026-10-22T18:15:30.913644+08:00",
+  "deadline_seconds": 180,
+  "commands": [
+    {
+      "label": "memory",
+      "command": [
+        "timeout",
+        "-k",
+        "3",
+        "179",
+        "make",
+        "memory-unit"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.473991041071713,
+      "log": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/memory.log",
+      "log_sha256": "deeeb740ba0ec6a5378ec02b32fe6430dc8ae7558d65ae55017e987ec984b5f5",
+      "passed": true
+    },
+    {
+      "label": "deep",
+      "command": [
+        "timeout",
+        "-k",
+        "3",
+        "174",
+        "make",
+        "deep-unit"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.430408166954294,
+      "log": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/deep.log",
+      "log_sha256": "b32b00436f77abdc36acddeecd65f391a02af51eb8ba920d94e1d444af9dab26",
+      "passed": true
+    },
+    {
+      "label": "handoff",
+      "command": [
+        "timeout",
+        "-k",
+        "3",
+        "164",
+        "make",
+        "lsq-handoff-unit"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.917631499934942,
+      "log": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/handoff.log",
+      "log_sha256": "1b98406b9d66e22f3cdcacf401f6721d440a23a793e2ac5c7f7b408e1d77b10a",
+      "passed": true
+    },
+    {
+      "label": "store-confirm",
+      "command": [
+        "timeout",
+        "-k",
+        "3",
+        "154",
+        "make",
+        "store-confirm-unit"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.107268916908652,
+      "log": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/store-confirm.log",
+      "log_sha256": "957c3a31b72d20c42bf6fd9a4d997e90fefc75e3564dedb0fd89033e43a3a7a7",
+      "passed": true
+    },
+    {
+      "label": "tier3",
+      "command": [
+        "timeout",
+        "-k",
+        "3",
+        "144",
+        "python3",
+        "-B",
+        "tools/test_tier3_paths.py",
+        "--waiters",
+        "2",
+        "--out",
+        "build/tier3-focused"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 70.38547024992295,
+      "log": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/tier3.log",
+      "log_sha256": "8637dc21a3bfb08a1e9c3a1d77c1d6d20603d7cc904e89aac58573e56ae5a31d",
+      "passed": true
+    }
+  ],
+  "source_receipt": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/source-receipt.json",
+  "sources_unchanged": true,
+  "fixture_sources_unchanged": true,
+  "component_results": [
+    {
+      "path": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/build/deep-unit/results.json",
+      "sha256": "05f4ef06572d2100c209123471dbdfe0c8dd4ac537661dde049d43d14595b2d0",
+      "completed": true,
+      "passed": true,
+      "cases": 17
+    },
+    {
+      "path": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/build/lsq-handoff-unit/results.json",
+      "sha256": "c9e8d165021ef76c986f846b6dd938be4be039c788e99b98814e8a8be4d6c357",
+      "completed": true,
+      "passed": true,
+      "cases": 34
+    },
+    {
+      "path": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/build/store-confirm-unit/results.json",
+      "sha256": "4077f317c2b7ed9b86adff8d9f3361c9727e465ae8af14e66d389c104b3485c0",
+      "completed": true,
+      "passed": true,
+      "cases": 64
+    },
+    {
+      "path": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/build/tier3-focused/results.json",
+      "sha256": "975eb9190b3ad1290a2789402ba089a8ae8ac224eb5b730c1e8d7db29153aada",
+      "completed": true,
+      "passed": true,
+      "cases": 299
+    }
+  ],
+  "end_time": "2026-10-22T18:17:17.265453+08:00",
+  "elapsed_seconds": 106.35165495797992
+}

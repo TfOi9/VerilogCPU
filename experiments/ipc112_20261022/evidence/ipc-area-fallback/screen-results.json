@@ -1,0 +1,52 @@
+{
+  "completed": true,
+  "passed": true,
+  "snapshot_sha256": "7016c6aa5b9c1e9cd774f85776878eff3fdce3e3141e9ceefaa45e5bd05925e5",
+  "sim_sha256": "dd4cd6c9c6818b5dac1064cc9350dfa00a6e0792f1f775d0b3b6491f06d7824a",
+  "cases": [
+    {
+      "name": "perf_median",
+      "cycles": 7106,
+      "log_sha256": "5798e85f4677fd3645618730a66a0185ff820c2fe767967d1f1625e1f04aaac1",
+      "dynamic_instructions": 6961,
+      "ipc": 0.9795947086968759
+    },
+    {
+      "name": "perf_multiply",
+      "cycles": 16484,
+      "log_sha256": "fca972b028226f73e7cd1ef1cec14e701d2e3045e182e610708f941393e2a617",
+      "dynamic_instructions": 21722,
+      "ipc": 1.3177626789614172
+    },
+    {
+      "name": "perf_qsort",
+      "cycles": 139050,
+      "log_sha256": "bccbc27a63aa66220f927a25c919598313a686dee10e46e93b25cfb9ac6a3cd5",
+      "dynamic_instructions": 139900,
+      "ipc": 1.0061129090255303
+    },
+    {
+      "name": "perf_rsort",
+      "cycles": 129903,
+      "log_sha256": "6f380d23be50d6006e581b7379d743520c814032e0691d8e6adb17e9851b16d9",
+      "dynamic_instructions": 195719,
+      "ipc": 1.5066549656281996
+    },
+    {
+      "name": "perf_towers",
+      "cycles": 5694,
+      "log_sha256": "38578ef23e78d440d23e972aa34688647a55035b65a9893e39613d4b73331ff3",
+      "dynamic_instructions": 5278,
+      "ipc": 0.9269406392694064
+    },
+    {
+      "name": "perf_vvadd",
+      "cycles": 3960,
+      "log_sha256": "0387d773b60556846ca49c3bdd208737ddf4a64b11132070cfd11833589f8064",
+      "dynamic_instructions": 4524,
+      "ipc": 1.1424242424242423
+    }
+  ],
+  "ipc_geomean": 1.1291125883904665,
+  "sources_unchanged": true
+}

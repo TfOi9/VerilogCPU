@@ -1,0 +1,14 @@
+MEM_REQUEST cycle=110 write=1 address=00000000 injected_write_error=0
+MEM_REQUEST cycle=111 write=0 address=00000100 injected_write_error=0
+HELD_S1 cycle=111 address=00000180 s1_dirty=1 line_dirty=1
+MEM_RESPONSE cycle=112 write=1 error=0 replay=0 refill=0 s1_valid=1 s1_address=00000180 s1_dirty=1 line_dirty=1
+AFTER_WB cycle=113 s1_dirty=1 line_dirty=0
+MEM_RESPONSE cycle=116 write=0 error=1 replay=0 refill=0 s1_valid=1 s1_address=00000180 s1_dirty=1 line_dirty=0
+MEM_REQUEST cycle=119 write=1 address=00000000 injected_write_error=0
+MEM_REQUEST cycle=120 write=0 address=00000180 injected_write_error=0
+MEM_RESPONSE cycle=165 write=0 error=0 replay=0 refill=0 s1_valid=0 s1_address=00000180 s1_dirty=1 line_dirty=0
+MEM_RESPONSE cycle=168 write=1 error=0 replay=0 refill=1 s1_valid=0 s1_address=00000180 s1_dirty=1 line_dirty=0
+RESULT ways=2 sets=8 second_error=0 wb_delta=2 errors=1 checks=4
+coverage merges=0 dual=0 both=0 overlaps=46 errors=1
+FAIL MSHR ways=2 seed=1 cycle=169: held S1 rewrote clean victim after refill error
+/private/tmp/verilogcpu-new-s1-error-20261022/maintained/tb/rv32_cache_error_replay_tb.v:161: $stop called at 1720000 (1ps)

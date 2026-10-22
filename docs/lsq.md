@@ -6,7 +6,9 @@
 
 ## 访存顺序与转发
 
-LOAD 和 STORE 保留站可以同时提出地址，但 LSQ 每周期只接收一条，优先接收相对 ROB head 更老的指令。store 地址和数据分别到达，两者齐备后报告执行完成。load 必须等待全部更老 store 的地址已知，然后逐字节寻找覆盖目标字节的最近更老 store。全部字节可转发时直接组合并扩展；部分覆盖或数据未就绪时保守等待；无重叠时访问 D-Cache。
+LOAD 和 STORE 保留站可以同时提出地址。`BE_WIDTH > 1` 时，LSQ 分别核对两类地址的完整身份并同拍接收到对应槽位；单发射配置仍只接受相对 ROB head 更老的一条。两类地址必须先取得统一发射仲裁授权，总发射数不超过 `BE_WIDTH`。store 地址和数据分别到达，两者齐备后报告执行完成。load 必须等待全部更老 store 的地址已知，然后逐字节寻找覆盖目标字节的最近更老 store。全部字节可转发时直接组合并扩展；部分覆盖或数据未就绪时保守等待；无重叠时访问 D-Cache。
+
+同拍接收地址不会让年轻 Load 绕过尚未登记地址的较老 Store：当拍的快捷请求仍依据已登记的 Store 状态保守阻挡，下一拍才检查新地址和转发。较年轻 Store 不阻挡较老 Load。Cache 请求和完成通道仍各为一路，未扩大队列容量。
 
 命中的 store 字节用 2 位偏移直接选择数据中的四个 8 位切片，避免为每组 load/store/字节生成通用移位器并触发昂贵的 SAT 资源共享分析。`make synth-unit` 从实际 RTL 提取该选择逻辑，用 Yosys SAT 证明它对任意 32 位 store 数据及四种偏移，都等于原来的右移后截取低 8 位。访存顺序、最近 store 选择和响应时序不改变。
 
@@ -14,7 +16,7 @@ LOAD 和 STORE 保留站可以同时提出地址，但 LSQ 每周期只接收一
 
 ## Load地址接收捷径
 
-每个LSQ槽根据已注册的busy、类型和相对ROB head的年龄，并行计算`older_store_mask`。收到Load地址时，只查询对应槽位的年龄掩码，避免在保留站选出tag之后再比较年龄。完整ROB/LSQ tag核对、单AGU仲裁和地址合法性检查仍需通过。
+每个LSQ槽根据已注册的busy、类型和相对ROB head的年龄，并行计算`older_store_mask`。收到Load地址时，只查询对应槽位的年龄掩码，避免在保留站选出tag之后再比较年龄。完整ROB/LSQ tag核对、统一发射授权和地址合法性检查仍需通过。
 
 `access_mask`将访问宽度和字内偏移解码为四位字节掩码。新Load地址与每项Store并行比较：未知地址、地址异常、MMIO Store或同一字内字节掩码相交，都标记为冲突。`incoming_load_blocked`是较老Store掩码与冲突向量相与后的归约OR。自然对齐且合法的BYTE/HALF/WORD访问不会跨字，因此“字地址不同或字节掩码不相交”足以证明不重叠；非法Load仍由原有地址检查拒绝。
 
@@ -43,6 +45,12 @@ load 请求可在满足顺序约束后乱序发出。读响应按原地址选择
 开启`LOAD_FALLTHROUGH`时，`response_payload`只由已注册的`source_valid`决定：完成缓冲为空则提前选择在途返回的tag、扩展值和异常字段，有缓冲结果则选择注册payload。`response_bypass`仍检查在途身份、读类型、discard、Cache valid及恢复条件，只有完整资格通过才形成`completion_valid_o`并允许握手或释放Load项。关闭旁路时仍使用原有注册payload。
 
 这使ROB能够与返回资格判断并行准备tag查询，消除组合资格信号再选择tag和值的串行等待。`completion_valid_o=0`时，payload可变化且不保证为零；下游必须以valid和握手决定使用。完整tag校验、反压捕获、错误处理及不重叠Load省拍均保持。正式对照见[返回路径时序优化](return-path-optimization-20261014.md)。
+
+## Load 值缓冲的填充与失效
+
+开启 `LOAD_VALUE_ENTRIES` 时，LVB 按字地址哈希保存完整数据和标签，读取同时受对应 valid 位约束。成功的完整字 Load 响应实际握手、身份匹配且不处于恢复时，才填充；reset 和 flush 清空有效位。Store 地址接收与 Store 请求发出分别按哈希索引失效，优先级高于同拍 Load 填充。最后处理 lane 0 的已退休 Store：完整字 Store 同时重写数据、标签和 valid，部分 Store 清除 valid。
+
+填充不再先等待同拍 Store 的完整字地址比较。同字必映射到同一哈希索引，后续失效已经保证冲突填充不可见；哈希碰撞只会保守失效。若同拍 Store 退休又把该项置为有效，它也完整覆盖了数据和标签。因此可以允许无效项的 payload 改变，缩短 Load 返回经写回、唤醒、地址计算和请求握手再回到 LVB 数据写入的组合链。以后每次重新置 valid 都完整初始化 payload；无效项不会参与查询。
 
 ## 恢复与接线
 

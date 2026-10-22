@@ -1,0 +1,6 @@
+COVER tagged pending=4 reordered=60 prefix_stores=39
+PASS core FE=4 BE=4 PHYS=56 ROB=32 seed=9218 cycles=3368 retired=923 max_sources=6 late_response=1 discarded_data=1 stale_mdu=1
+- /Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/tb/rv32_cpu_core_tagged_tb.v:407: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.050 2026-07-01
+- Verilator: $finish at 34us; walltime 0.034 s; speed 1.005 ms/s
+- Verilator: cpu 0.033 s on 1 threads; allocated 3 MB

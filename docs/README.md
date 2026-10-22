@@ -91,3 +91,5 @@ Load 多笔在途、Store 同拍提交与提前取指预测的正式实现及部
 较老Store地址已知且不重叠时的Load省拍、独立字节区间测试和最新官方对照见 [load-nonoverlap-optimization-20261014.md](load-nonoverlap-optimization-20261014.md)。
 
 总线返回至整数保留站的状态位定位、四种候选筛选、完整回归和IPC乘频率验收见 [return-path-optimization-20261014.md](return-path-optimization-20261014.md)。
+
+IPC 1.12、面积 36000 µm²、400 MHz 默认配置的完整验收与证据见 [performance-qualification-20261022.md](performance-qualification-20261022.md)。

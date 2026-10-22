@@ -22,7 +22,7 @@ module student_top #(
     parameter DCACHE_STREAM_PREFETCH = 1,
     parameter DCACHE_PREFETCH_DISTANCE = 4,
     parameter BRIDGE_READ_ENTRIES = 4,
-    parameter PHYS_REGS = 59,
+    parameter PHYS_REGS = 56,
     parameter PHYS_REG_ADDR_WIDTH = address_width_for_count(PHYS_REGS),
     parameter ROB_ENTRIES = 32,
     parameter ROB_INDEX_WIDTH = address_width_for_count(ROB_ENTRIES),

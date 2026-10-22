@@ -1,0 +1,18 @@
+PASS rv32_result_bypass_tb width=1 sources=4 completed=1461
+PASS rv32_result_bypass_tb width=2 sources=5 completed=2915
+PASS rv32_result_bypass_tb width=4 sources=7 completed=5796
+PASS rv32_result_bypass_rob_tb checks=24 stale duplicate exception reuse
+PASS rv32_result_bypass_rob_tb checks=24 stale duplicate exception reuse
+PASS rv32_load_store_queue_tb width=1 checks=15087
+PASS rv32_load_store_queue_tb width=2 checks=15145
+PASS rv32_load_store_queue_tb width=4 checks=15145
+PASS rv32_cache_posted_random_tb ways=1 hints=1 posted=60
+PASS rv32_cache_posted_random_tb ways=1 hints=4 posted=121
+PASS rv32_cache_posted_random_tb ways=1 hints=8 posted=149
+PASS rv32_cache_posted_random_tb ways=1 hints=16 posted=160
+PASS rv32_cache_posted_random_tb ways=2 hints=1 posted=41
+PASS rv32_cache_posted_random_tb ways=2 hints=4 posted=53
+PASS rv32_cache_posted_random_tb ways=2 hints=8 posted=59
+PASS rv32_cache_posted_random_tb ways=2 hints=16 posted=59
+PASS rv32_posted_store_tb rollback flush partial-byte reuse late=0
+PASS deep units: 17 configurations

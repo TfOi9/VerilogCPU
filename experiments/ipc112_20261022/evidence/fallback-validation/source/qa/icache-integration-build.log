@@ -1,0 +1,31 @@
+warning: Some design elements have no explicit time unit and/or
+       : time precision. This may cause confusing timing results.
+       : Affected design elements are:
+       :   -- module sram_fakeram declared here: /private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/third_party/cpu2026/scripts/ram/sram_fakeram.sv:3
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:152: warning: @* is sensitive to all 16 words in array 'btb_valid'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:152: warning: @* is sensitive to all 16 words in array 'btb_pc'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:153: warning: @* is sensitive to all 16 words in array 'btb_target'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:154: warning: @* is sensitive to all 16 words in array 'btb_conditional'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:154: warning: @* is sensitive to all 64 words in array 'bht'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:156: warning: @* is sensitive to all 16 words in array 'btb_target'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:185: warning: @* is sensitive to all 64 words in array 'bht'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:187: warning: @* is sensitive to all 64 words in array 'bht'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:194: warning: @* is sensitive to all 16 words in array 'btb_valid'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:195: warning: @* is sensitive to all 16 words in array 'btb_pc'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:199: warning: @* is sensitive to all 16 words in array 'btb_target'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:211: warning: @* is sensitive to all 64 words in array 'bht'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v:248: warning: @* is sensitive to all 64 words in array 'bht_next'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v:404: warning: @* is sensitive to all 8 words in array 'queue_pc'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v:407: warning: @* is sensitive to all 8 words in array 'queue_instruction'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v:411: warning: @* is sensitive to all 8 words in array 'queue_predicted_next_pc'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v:414: warning: @* is sensitive to all 8 words in array 'queue_error'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v:430: warning: @* is sensitive to all 4 words in array 'enqueue_pc'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v:432: warning: @* is sensitive to all 4 words in array 'enqueue_instruction'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v:434: warning: @* is sensitive to all 4 words in array 'enqueue_predicted_next_pc'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v:436: warning: @* is sensitive to all 4 words in array 'enqueue_error'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v:447: warning: @* is sensitive to all 4 words in array 'request_pc'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_l1_instruction_cache.v:152: warning: @* is sensitive to all 1 words in array 's1_way_valid'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_l1_instruction_cache.v:153: warning: @* is sensitive to all 1 words in array 'tag_ram_read'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_l1_instruction_cache.v:158: warning: @* is sensitive to all 1 words in array 's1_way_valid'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_l1_instruction_cache.v:168: warning: @* is sensitive to all 64 words in array 'replacement_way'.
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_l1_instruction_cache.v:169: warning: @* is sensitive to all 1 words in array 'data_ram_read'.

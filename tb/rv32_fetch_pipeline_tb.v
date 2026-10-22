@@ -499,14 +499,20 @@ module rv32_fetch_pipeline_tb;
             "full queue accepted a response without dequeue credit");
         fetch_ready_i = {FE_WIDTH{1'b1}};
         #1;
-        check(icache_response_ready_o,
-            "same-cycle dequeue credit did not release response");
+        check(!icache_response_ready_o,
+            "cache response credit depends on same-cycle dequeue");
         tick;
         fetch_ready_i = {FE_WIDTH{1'b0}};
+        #1;
+        check(fetch_occupancy_o == 8 - FE_WIDTH,
+            "dequeue did not release registered queue capacity");
+        check(icache_response_ready_o,
+            "registered dequeue credit did not release response");
+        tick;
         icache_response_valid_i = 1'b0;
         #1;
         check(fetch_occupancy_o == 8,
-            "simultaneous dequeue/enqueue changed full occupancy");
+            "accepted response did not refill the queue");
         for (request_index = 0;
                 request_index < ((8 - FE_WIDTH) / FE_WIDTH);
                 request_index = request_index + 1)

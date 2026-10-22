@@ -1,0 +1,30 @@
+PASS rv32_memory_reservation_station_tb store=0 width=1 checks=10
+tb/rv32_memory_reservation_station_tb.v:196: $finish called at 65000 (1ps)
+PASS rv32_memory_reservation_station_tb store=1 width=1 checks=12
+tb/rv32_memory_reservation_station_tb.v:196: $finish called at 80000 (1ps)
+tb/rv32_load_store_queue_tb.v:100: warning: Port 53 (cache_response_rob_tag_i) of module rv32_load_store_queue expects 7 bit(s), given 32.
+tb/rv32_load_store_queue_tb.v:100:        : Pruning (signed) 25 high bits of the expression.
+PASS rv32_load_store_queue_tb width=1 checks=15087
+tb/rv32_load_store_queue_tb.v:1027: $finish called at 75038000 (1ps)
+PASS rv32_memory_reservation_station_tb store=0 width=2 checks=12
+tb/rv32_memory_reservation_station_tb.v:196: $finish called at 73000 (1ps)
+PASS rv32_memory_reservation_station_tb store=1 width=2 checks=14
+tb/rv32_memory_reservation_station_tb.v:196: $finish called at 88000 (1ps)
+tb/rv32_load_store_queue_tb.v:100: warning: Port 53 (cache_response_rob_tag_i) of module rv32_load_store_queue expects 7 bit(s), given 32.
+tb/rv32_load_store_queue_tb.v:100:        : Pruning (signed) 25 high bits of the expression.
+PASS rv32_load_store_queue_tb width=2 checks=15145
+tb/rv32_load_store_queue_tb.v:1027: $finish called at 75332000 (1ps)
+PASS rv32_memory_reservation_station_tb store=0 width=4 checks=12
+tb/rv32_memory_reservation_station_tb.v:196: $finish called at 73000 (1ps)
+PASS rv32_memory_reservation_station_tb store=1 width=4 checks=14
+tb/rv32_memory_reservation_station_tb.v:196: $finish called at 88000 (1ps)
+tb/rv32_load_store_queue_tb.v:100: warning: Port 53 (cache_response_rob_tag_i) of module rv32_load_store_queue expects 7 bit(s), given 32.
+tb/rv32_load_store_queue_tb.v:100:        : Pruning (signed) 25 high bits of the expression.
+PASS rv32_load_store_queue_tb width=4 checks=15153
+tb/rv32_load_store_queue_tb.v:1027: $finish called at 75452000 (1ps)
+tb/rv32_lsq_rob_integration_tb.v:76: warning: Port 53 (cache_response_rob_tag_i) of module rv32_load_store_queue expects 6 bit(s), given 32.
+tb/rv32_lsq_rob_integration_tb.v:76:        : Pruning (signed) 26 high bits of the expression.
+tb/rv32_lsq_rob_integration_tb.v:76: warning: Port 57 (cache_store_confirm_rob_tag_i) of module rv32_load_store_queue expects 6 bit(s), given 7.
+tb/rv32_lsq_rob_integration_tb.v:76:        : Pruning 1 high bits of the expression.
+PASS rv32_lsq_rob_integration_tb
+tb/rv32_lsq_rob_integration_tb.v:312: $finish called at 165000 (1ps)

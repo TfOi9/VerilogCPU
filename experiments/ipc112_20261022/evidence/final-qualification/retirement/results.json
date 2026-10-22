@@ -1,0 +1,80 @@
+{
+  "completed": true,
+  "passed": true,
+  "configuration": {
+    "FE_WIDTH": 4,
+    "BE_WIDTH": 4,
+    "PHYS_REGS": 56,
+    "ROB_ENTRIES": 32,
+    "RECOVERY_WIDTH": 7,
+    "LOAD_VALUE_ENTRIES": 64,
+    "FETCH_LINE_BUFFER_ENTRIES": 64,
+    "FETCH_LINE_BUFFER_SRAM": 1
+  },
+  "source_sha256": {
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/third_party/cpu2026/scripts/ram/sram_fakeram.sv": "c0a2389d5c3211fbd2fbca22a2e2e86edc38eafa9260407d72a55841274098cc",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32im_decoder.v": "3ce6671c29569caa6078ab0207a97af73ab4a7244cba962fd1d513c6cc093b84",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_branch_predictor.v": "2a3f4bc299aaf69fcb76a8b13b0c8965e1f296c2c137f9ac5625c8f4a055a371",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_fetch_pipeline.v": "148c2e1da577389c2d240aa7906123ee0e1159d218b1e1e937e1a8d2669ddabd",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_physical_register_file.v": "e6df809a811a34fd8b22b34390f877aab38f9cf567f318134a797a49856f7564",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_rename_unit.v": "83a3e861e89eb59d59ad7af707e56e72553e2aab640f93628336c4659c46c072",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_decode_rename_dispatch.v": "df3a4a6d22c1854006eeeca365858cc7b7dd3840d95bb6f5a8ebe2f2f9ce2ab5",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_reorder_buffer.v": "cb13fe26dce336c397afc7af19af5a3731e46825c1b47e46b99fb3e96da79c00",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_integer_reservation_station.v": "6485ce16127d8ecb238d4ce598b064930782ef8eefeb659bb554db61422d0ca4",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32i_alu.v": "e7d2dec003603f806349a3f0ac07bd1b1fe126b29648a00ffce359f80d40d9fd",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32m_multiplier.v": "c869c50e0339a87db83c536c2efe4bc0d4a2bd15b7e069053cf20f5663e42de4",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32m_divider.v": "96bb78f8b6062d5ecfacc7faa979bdd9061b15fcb131b7a49a855988251909b0",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_mdu_reservation_stations.v": "e701426dad6d37e1cb143c98d605e0d759930e0b77bd3812bb534b6f3d0be9aa",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_memory_reservation_station.v": "92e5aa41398a6ef7c7ccabfc867527a07e427a65378591685c7cab7e1b76cc88",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_load_store_queue.v": "ba0e3fca67a1de53e007768c98e2d4016ceaf14d21c56d2dccaac65986e66076",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_completion_writeback_network.v": "3cb43793c0dda0dc9d065bc1368096f33e1603fb1d46bd1b6ac73c35ed616950",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_issue_arbiter.v": "b568f1a9420a796784fab9d2765c1b09ea3045dace6378de11502dd57e83154e",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_cpu_core.v": "a4e3e446012fd67f127d030c475797b1714b74f5c1231fc8ff423cedaa014109",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32_ranked_select.v": "5d431c0a9f2c2bba8bf5d921c785fd8c485f253ac43d51eafae2a3cdeee72f11",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/rv32im_defs.vh": "f53bfa40d9f8847dd83af31ba01553722820e7f238f04fb9eb4b6fdba4312432",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/tb/rv32_cpu_core_width_tb.v": "556ca94230f2c62cca87885821a452847e9fbb490c25942dcf83f036b429607d",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/tb/rv32_cpu_core_tagged_tb.v": "add08661fc2a0047f160beb5477c1b597ba396f48b5c2763910a55ccc872b5cd",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/rtl/student_top.v": "dc2af684fe2b7580f3429647580a11921792bd6ec98e1297c942801bcc74b31b",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/qualify_retirement.py": "441a9617db0ef7a01e29322d08b8defc01e92515e573c6ffbf18e9dd8773e3b7",
+    "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/tools/generate_core_vectors.py": "909fc73930e5147e892ca4b3c5280b6495b7d73558513308f643ab5dfe3497bc"
+  },
+  "tests": [
+    {
+      "bench": "rv32_cpu_core_width_tb",
+      "seed": 9217,
+      "passed": true,
+      "log_sha256": "0e74c3c2417f65c50fe9169cd4309a0262fc8a4ed83946431fc390b1fd3ce9fe"
+    },
+    {
+      "bench": "rv32_cpu_core_width_tb",
+      "seed": 9218,
+      "passed": true,
+      "log_sha256": "43682cc0dcc65cd2fc32884b8984e8ddd2d4221fc1c4c99fecacbe53eded182e"
+    },
+    {
+      "bench": "rv32_cpu_core_width_tb",
+      "seed": 9219,
+      "passed": true,
+      "log_sha256": "420a15dad0540a9d39119bcacb1195f242a4dc74c9b6e67053eb62c8c7b378f2"
+    },
+    {
+      "bench": "rv32_cpu_core_tagged_tb",
+      "seed": 9217,
+      "passed": true,
+      "log_sha256": "38365acb5642ae65b92dfbedb7db7c5a8041dd14dbad1c9e888a2217e19cfe58"
+    },
+    {
+      "bench": "rv32_cpu_core_tagged_tb",
+      "seed": 9218,
+      "passed": true,
+      "log_sha256": "4485ba7e8bd15d876cee663751973299e58f94593b8f40803ab667257b1faafb"
+    },
+    {
+      "bench": "rv32_cpu_core_tagged_tb",
+      "seed": 9219,
+      "passed": true,
+      "log_sha256": "fad171da85642d27c98ec80ed19023a4c282b392957ef7046835ee2101d1d6a5"
+    }
+  ],
+  "sources_unchanged": true
+}

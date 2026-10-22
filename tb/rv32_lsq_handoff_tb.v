@@ -442,6 +442,47 @@ module rv32_lsq_handoff_tb;
             expect_completion(tag(0), 32'hffffff80, 0, 0);
             check(requests == 1 && completions == 1, "one direct request and completion");
 
+            if (BE_WIDTH > 1) begin
+                reset_case();
+                allocate_one(1, tag(0), `RV32_MEMORY_WORD, 0, first_tag);
+                allocate_one(0, tag(1), `RV32_MEMORY_WORD, 0, second_tag);
+                store_address_valid_i = 1; store_address_rob_tag_i = tag(0);
+                store_address_lsq_tag_i = first_tag; store_address_i = 32'h100;
+                load_address_valid_i = 1; load_address_rob_tag_i = tag(1);
+                load_address_lsq_tag_i = second_tag; load_address_i = 32'h100;
+                #1; check(store_address_ready_o && load_address_ready_o,
+                    "both independent address ports accept");
+                check(!cache_request_valid_o, "unknown older Store blocks direct Load");
+                tick(); store_address_valid_i = 0; load_address_valid_i = 0;
+                repeat (3) begin
+                    check(!cache_request_valid_o && !completion_valid_o,
+                        "overlap waits for older Store data"); tick();
+                end
+                store_data(tag(0), first_tag, 32'h12345678);
+                expect_completion(tag(0), 0, 0, 0);
+                expect_completion(tag(1), 32'h12345678, 0, 0);
+                check(requests == 0, "simultaneous address overlap forwards without Cache");
+
+                reset_case();
+                allocate_one(0, tag(0), `RV32_MEMORY_WORD, 0, first_tag);
+                allocate_one(1, tag(1), `RV32_MEMORY_WORD, 0, second_tag);
+                store_address_valid_i = 1; store_address_rob_tag_i = tag(1);
+                store_address_lsq_tag_i = second_tag; store_address_i = 32'h100;
+                load_address_valid_i = 1; load_address_rob_tag_i = tag(0);
+                load_address_lsq_tag_i = first_tag; load_address_i = 32'h100;
+                cache_request_ready_i = 1;
+                #1; check(store_address_ready_o && load_address_ready_o && cache_request_valid_o,
+                    "younger Store cannot block older direct Load");
+                tick(); store_address_valid_i = 0; load_address_valid_i = 0;
+                cache_request_ready_i = 0;
+                check(requests == 1, "simultaneous addresses issue one older Load");
+                send_response(32'h87654321, 0);
+                expect_completion(tag(0), 32'h87654321, 0, 0);
+                store_data(tag(1), second_tag, 32'h12345678);
+                expect_completion(tag(1), 0, 0, 0);
+                check(requests == 1, "younger Store waits for commit authorization");
+            end
+
             reset_case();
             allocate_one(0, tag(0), `RV32_MEMORY_WORD, 0, first_tag);
             cache_request_ready_i = 1;

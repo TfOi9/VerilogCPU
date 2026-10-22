@@ -491,8 +491,7 @@ module rv32_fetch_pipeline #(
             enqueue_error[0] = 1'b1;
         end
 
-        available_count = FETCH_QUEUE_ENTRIES -
-            (queue_occupancy_reg - dequeue_count);
+        available_count = FETCH_QUEUE_ENTRIES - queue_occupancy_reg;
         response_enqueue_fire = response_valid &&
             response_ready && response_matches_head;
         request_pop_fire = response_enqueue_fire;
@@ -547,14 +546,6 @@ module rv32_fetch_pipeline #(
             next_request_pc_reg <= 32'd0;
             icache_flush_reg <= 1'b0;
             fault_block_reg <= 1'b0;
-            for (sequential_lane_index = 0;
-                    sequential_lane_index < FETCH_QUEUE_ENTRIES;
-                    sequential_lane_index = sequential_lane_index + 1) begin
-                queue_pc[sequential_lane_index] <= 32'd0;
-                queue_instruction[sequential_lane_index] <= 32'd0;
-                queue_predicted_next_pc[sequential_lane_index] <= 32'd0;
-                queue_error[sequential_lane_index] <= 1'b0;
-            end
             for (sequential_lane_index = 0;
                     sequential_lane_index < REQUEST_TRACK_ENTRIES;
                     sequential_lane_index = sequential_lane_index + 1) begin

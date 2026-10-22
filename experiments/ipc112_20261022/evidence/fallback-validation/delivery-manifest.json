@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "passed": true,
+  "qualification_complete": false,
+  "scope": "Fallback IPC and area only; Fmax below 400 MHz",
+  "files": {
+    "README.md": "a442b2c8c328566fee006d0b0a0f44ffafaf37a983bf60d052ea049e8d3a2028",
+    "evidence-audit.json": "e21680df91ce62a7eabdb6df35ec7538f7a3331a2c77ee415419244510ef71ad",
+    "baseline-relative.patch": "e6fd0f84638ed664b56d4c83839a5191e21f43e7fa17a335ec2a899d917a08c0",
+    "audit_existing.py": "ce5d47f0cc1a2ed45d11d1359c917edacb98b3f05732b7b099db34f65ca3e42d",
+    "qa-source-manifest.json": "5d1dafc7fd58b2b1f4d17d313d40fc062296f4fe8d148ae610a88557b3f51b0b",
+    "source/qa/results.json": "fe6b3cf7428ddf25351caabf83be608936939b49ab61eeb6e05b39901872d4c6",
+    "retirement/results.json": "87b2b3a6611334ce749d844d80504d0cbd070525c9621a5c90cfd0a4d22d6d48"
+  }
+}

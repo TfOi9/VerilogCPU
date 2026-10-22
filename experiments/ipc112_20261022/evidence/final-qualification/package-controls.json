@@ -1,0 +1,230 @@
+{
+  "completed": true,
+  "passed": true,
+  "synthetic_controls": true,
+  "script_sha256": "ef501dc7e2cbc7a649f0615e16a1b80d577b949eacde582625af6b0cc8626706",
+  "original_source_unchanged": true,
+  "tests": [
+    {
+      "name": "real-fallback",
+      "negative_control": false,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/real-fallback/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.600432958919555,
+      "log_sha256": "c93433ef62f2ceb1c002149376e21bc163c915a4443c9b44e6de660b0512ad90"
+    },
+    {
+      "name": "neutral-clone",
+      "negative_control": false,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/neutral-clone/synthetic-run",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/neutral-clone/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.29148645885288715,
+      "log_sha256": "66a6088c3f2adf12a944be0d10771ed730dbd4cdf1c9d892b853c85cd45acdf0"
+    },
+    {
+      "name": "forged-summary-ipc",
+      "negative_control": true,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/forged-summary-ipc/synthetic-run",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/forged-summary-ipc/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.11884350003674626,
+      "log_sha256": "257d5bdbe8114f5aae02921ade589b2b2f65fd063934ada1acb0775c2d1b1468"
+    },
+    {
+      "name": "forged-summary-ipc-optimized",
+      "negative_control": true,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-O",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/forged-summary-ipc/synthetic-run",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/forged-summary-ipc-optimized/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.27452237508259714,
+      "log_sha256": "257d5bdbe8114f5aae02921ade589b2b2f65fd063934ada1acb0775c2d1b1468"
+    },
+    {
+      "name": "wrong-snapshot-source-path",
+      "negative_control": true,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/wrong-snapshot-source-path/synthetic-run",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/wrong-snapshot-source-path/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.06610683398321271,
+      "log_sha256": "784c975b38bfbcffbaacf4bf11bd000e81c3fcffc7f5ed292ccaa438fc074fbc"
+    },
+    {
+      "name": "wrong-source-bytes",
+      "negative_control": true,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/wrong-source-bytes/synthetic-run",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/wrong-source-bytes/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.06345049990341067,
+      "log_sha256": "e5f5a181f56d43581d97be40e9c41772702677f7e3154613e1f74ccf503661ee"
+    },
+    {
+      "name": "wrong-ppa-inputs",
+      "negative_control": true,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/wrong-ppa-inputs/synthetic-run",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/wrong-ppa-inputs/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.12256708391942084,
+      "log_sha256": "d2d39345363bf9f47fae2332b7db728011204a7c1a0651f7c93bf737f1d0a627"
+    },
+    {
+      "name": "wrong-ppa-constraints",
+      "negative_control": true,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/wrong-ppa-constraints/synthetic-run",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/wrong-ppa-constraints/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.12292108288966119,
+      "log_sha256": "858af868d045ea81f174cbdb917a6654748d4913a594c61792ddd3560208fa1b"
+    },
+    {
+      "name": "extra-source-file",
+      "negative_control": true,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/extra-source-file/synthetic-run",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/extra-source-file/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.05374258290976286,
+      "log_sha256": "784c975b38bfbcffbaacf4bf11bd000e81c3fcffc7f5ed292ccaa438fc074fbc"
+    },
+    {
+      "name": "missing-framework-file",
+      "negative_control": true,
+      "passed": true,
+      "command": [
+        "timeout",
+        "-k",
+        "5",
+        "60",
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "/Users/zhaoruicheng/.codex/worktrees/ipc112-f400/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+        "--run",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/missing-framework-file/synthetic-run",
+        "--out",
+        "/private/tmp/verilogcpu-ipc112-20261022/resume-package-controls/missing-framework-file/package",
+        "--require-ipc-area"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.05528920888900757,
+      "log_sha256": "3d0006e144b2995ba15067684002921969429d386263c84c11f833d40259743e"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "reason": "Confirmed banked replay error after successful writeback and failed refill; stop only affected owned frozen candidates before repair",
+  "evidence": "/private/tmp/verilogcpu-held-s1-error-20261022/results.json",
+  "time": 1792662913.7037451,
+  "stopped": [
+    {
+      "name": "registered-memory-prf59-ppa",
+      "owner_pid": 74610,
+      "timeout_pid": 74622,
+      "command": "timeout -k 5 7500 /opt/homebrew/opt/python@3.14/bin/python3.14 -B /private/tmp/verilogcpu-ipc112-20261022/registered-memory-prf59/framework/scripts/synth.py --filelist /private/tmp/verilogcpu-ipc112-20261022/registered-memory-prf59/source/verilog/filelist.f --out /private/tmp/verilogcpu-ipc112-20261022/registered-memory-prf59/ppa --mode opt --clock-period 2.0 --abc-driving-cell INVx1_ASAP7_75t_R --abc-load-ff 5.0 --yosys /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/yosys/bin/yosys --abc /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/yosys/bin/yosys-abc --sta /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/opensta/bin/sta --asap7-lib /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib",
+      "signal": "SIGTERM"
+    },
+    {
+      "name": "lvb-local-fill-prf56-ppa",
+      "owner_pid": 82510,
+      "timeout_pid": 82520,
+      "command": "timeout -k 5 7500 /opt/homebrew/opt/python@3.14/bin/python3.14 -B /private/tmp/verilogcpu-ipc112-20261022/lvb-local-fill-prf56/framework/scripts/synth.py --filelist /private/tmp/verilogcpu-ipc112-20261022/lvb-local-fill-prf56/source/verilog/filelist.f --out /private/tmp/verilogcpu-ipc112-20261022/lvb-local-fill-prf56/ppa --mode opt --clock-period 2.0 --abc-driving-cell INVx1_ASAP7_75t_R --abc-load-ff 5.0 --yosys /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/yosys/bin/yosys --abc /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/yosys/bin/yosys-abc --sta /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/opensta/bin/sta --asap7-lib /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib",
+      "signal": "SIGTERM"
+    },
+    {
+      "name": "lvb-local-fill-prf56-unit",
+      "owner_pid": 83860,
+      "timeout_pid": 83871,
+      "command": "timeout -k 5 7200 make unit lint hum-unit",
+      "signal": "SIGTERM"
+    },
+    {
+      "name": "lvb-local-fill-prf56-matrix",
+      "owner_pid": 83806,
+      "timeout_pid": 83816,
+      "command": "timeout -k 5 14400 python3 -B tools/run_parameter_matrix.py --framework /Users/zhaoruicheng/Downloads/RISC-V-CPU-2026 --testcases /Users/zhaoruicheng/Downloads/RISC-V-CPU-2026-Testcases --filelist /private/tmp/verilogcpu-ipc112-20261022/lvb-local-fill-prf56/source/verilog/filelist.f --all-performance --jobs 2 --lint-jobs 2 --build-root /private/tmp/verilogcpu-ipc112-20261022/lvb-local-fill-prf56-matrix --report /private/tmp/verilogcpu-ipc112-20261022/lvb-local-fill-prf56-matrix.json",
+      "signal": "SIGTERM"
+    }
+  ],
+  "owned_process_groups_absent": true
+}

@@ -1,0 +1,15 @@
+PASS paths 25 cache-m2-w2-c0-l31-s1
+PASS paths 50 cache-m2-w3-c1-l7-s2
+PASS paths 75 cache-m4-w1-c0-l1-s42
+PASS paths 100 cache-m4-w2-c1-l1-s1
+PASS paths 125 cache-m4-w3-c1-l31-s2
+PASS paths 150 prefetch-m2-w1-d1-l31-s42
+PASS paths 175 prefetch-m2-w4-d4-l7-s1
+PASS paths 200 prefetch-m4-w2-d4-l7-s2
+PASS paths 225 fetch-f1-b1-e1-s0
+PASS paths 250 fetch-f2-b1-e1-s1
+PASS paths 275 fetch-f4-b1-e4-s0
+PASS paths 297 reject-unowned-wide-memory-id
+PASS paths 298 reject-unsolicited-prefetch
+PASS paths 299 reject-truncated-wide-id
+PASS tier3 paths 299 configurations /private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/build/tier3-focused

@@ -1,0 +1,2 @@
+# Raw tool evidence and patch context must retain their original bytes.
+experiments/ipc112_20261022/evidence/** -whitespace

@@ -1,0 +1,11 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "1200",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128/official/sim",
+  "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026-Testcases/perf_towers/program.data",
+  "0",
+  "30000000",
+  "10"
+]

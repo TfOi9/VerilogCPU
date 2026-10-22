@@ -1,0 +1,22 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "45",
+  "iverilog",
+  "-g2012",
+  "-Wall",
+  "-I",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl",
+  "-s",
+  "rv32_fetch_icache_integration_tb",
+  "-o",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/qa/icache-integration",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/third_party/cpu2026/scripts/ram/sram_fakeram.sv",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32im_decoder.v",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_l1_instruction_cache.v",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/tb/rv32_main_memory.v",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/tb/rv32_fetch_icache_integration_tb.v"
+]

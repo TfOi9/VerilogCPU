@@ -303,13 +303,10 @@ module rv32_load_store_queue #(
                 lv_valid[lv_reset] <= 1'b0;
             end
         end else if (LOAD_VALUE_ENTRIES != 0) begin
-            if (response_fire && !inflight_write && !inflight_discard && inflight_match &&
-                    !cache_response_error_i && !recover_i &&
-                    pending_width[response_slot] == `RV32_MEMORY_WORD &&
-                    !(store_address_valid_i && store_address_ready_o &&
-                        store_address_i[31:2] == inflight_address[31:2]) &&
-                    !(request_fire && cache_request_write_o &&
-                        cache_request_address_o[31:2] == inflight_address[31:2])) begin
+            // Later invalidations hide fills that overlap a Store.
+            if (pending_width[response_slot] == `RV32_MEMORY_WORD &&
+                    response_fire && !inflight_write && !inflight_discard && inflight_match &&
+                    !cache_response_error_i && !recover_i) begin
                 lv_valid[lv_fill_index] <= 1'b1;
                 lv_tag[lv_fill_index] <= inflight_address[LOAD_VALUE_TAG_HIGH:LOAD_VALUE_TAG_LOW];
                 lv_data[lv_fill_index] <= cache_response_read_data_i;
@@ -723,7 +720,7 @@ module rv32_load_store_queue #(
         load_address_ready_o = 1'b0;
         store_address_ready_o = 1'b0;
         if (!reset_i && !flush_i && !recover_i) begin
-            if (load_match && store_match) begin
+            if (BE_WIDTH == 1 && load_match && store_match) begin
                 if (distance_from_head(load_address_rob_tag_i,
                         rob_head_index_i) <=
                         distance_from_head(store_address_rob_tag_i,

@@ -1,0 +1,19 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "45",
+  "verilator",
+  "--lint-only",
+  "--language",
+  "1364-2005",
+  "-Wall",
+  "--top-module",
+  "rv32_fetch_pipeline",
+  "-I/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl",
+  "-GFE_WIDTH=2",
+  "-GBE_WIDTH=2",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32im_decoder.v",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_branch_predictor.v",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/rtl/rv32_fetch_pipeline.v"
+]

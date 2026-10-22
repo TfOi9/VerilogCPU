@@ -1,0 +1,2 @@
+PASS rv32_fetch_pipeline FE_WIDTH=4 BE_WIDTH=1 checks=241
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/tb/rv32_fetch_pipeline_tb.v:614: $finish called at 1347000 (1ps)

@@ -495,11 +495,16 @@ module rv32_load_store_queue_tb;
             store_address_lsq_tag_i = first_tag;
             store_address_i = 32'h100;
             #1;
-            check(store_address_ready_o && !load_address_ready_o,
-                "older store wins simultaneous AGU");
+            check(store_address_ready_o && (load_address_ready_o == (BE_WIDTH > 1)),
+                "address acceptance matches issue capacity");
             tick();
             store_address_valid_i = 0;
-            #1; check(load_address_ready_o, "load retries after store address");
+            if (BE_WIDTH > 1) begin
+                load_address_valid_i = 0;
+                #1; check(!load_address_ready_o, "accepted load cannot repeat");
+            end else begin
+                #1; check(load_address_ready_o, "load retries after store address");
+            end
             tick(); load_address_valid_i = 0;
             check(cache_request_valid_o, "registered store address permits shortcut");
             expect_request(0, 32'h104, 0);
@@ -645,11 +650,15 @@ module rv32_load_store_queue_tb;
         load_address_rob_tag_i = tag(1);
         load_address_lsq_tag_i = second_tag;
         load_address_i = 32'h200;
-        #1; check(store_address_ready_o && !load_address_ready_o,
-            "one AGU accepts oldest address");
+        #1; check(store_address_ready_o && (load_address_ready_o == (BE_WIDTH > 1)),
+            "independent addresses respect issue capacity");
         tick(); store_address_valid_i = 0;
-        #1; check(load_address_ready_o,
-            "second address accepted next cycle");
+        if (BE_WIDTH > 1) begin
+            load_address_valid_i = 0;
+            #1; check(!load_address_ready_o, "both addresses accepted exactly once");
+        end else begin
+            #1; check(load_address_ready_o, "second address accepted next cycle");
+        end
         tick(); load_address_valid_i = 0;
 
         reset_case();

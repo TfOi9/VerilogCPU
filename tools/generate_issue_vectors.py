@@ -29,9 +29,6 @@ def main():
                             key=lambda index: ((tags[index] - head) % 32, index))
         selected = []
         for index in candidates:
-            if index >= args.width + 2 and any(
-                    other >= args.width + 2 for other in selected):
-                continue
             selected.append(index)
             if len(selected) == args.width:
                 break

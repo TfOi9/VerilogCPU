@@ -1,0 +1,140 @@
+diff --git a/rtl/rv32_fetch_pipeline.v b/rtl/rv32_fetch_pipeline.v
+index 0c17185..3025c2b 100644
+--- a/rtl/rv32_fetch_pipeline.v
++++ b/rtl/rv32_fetch_pipeline.v
+@@ -491,8 +491,7 @@ module rv32_fetch_pipeline #(
+             enqueue_error[0] = 1'b1;
+         end
+ 
+-        available_count = FETCH_QUEUE_ENTRIES -
+-            (queue_occupancy_reg - dequeue_count);
++        available_count = FETCH_QUEUE_ENTRIES - queue_occupancy_reg;
+         response_enqueue_fire = response_valid &&
+             response_ready && response_matches_head;
+         request_pop_fire = response_enqueue_fire;
+@@ -547,14 +546,6 @@ module rv32_fetch_pipeline #(
+             next_request_pc_reg <= 32'd0;
+             icache_flush_reg <= 1'b0;
+             fault_block_reg <= 1'b0;
+-            for (sequential_lane_index = 0;
+-                    sequential_lane_index < FETCH_QUEUE_ENTRIES;
+-                    sequential_lane_index = sequential_lane_index + 1) begin
+-                queue_pc[sequential_lane_index] <= 32'd0;
+-                queue_instruction[sequential_lane_index] <= 32'd0;
+-                queue_predicted_next_pc[sequential_lane_index] <= 32'd0;
+-                queue_error[sequential_lane_index] <= 1'b0;
+-            end
+             for (sequential_lane_index = 0;
+                     sequential_lane_index < REQUEST_TRACK_ENTRIES;
+                     sequential_lane_index = sequential_lane_index + 1) begin
+diff --git a/rtl/rv32_issue_arbiter.v b/rtl/rv32_issue_arbiter.v
+index 0e28b97..34082bd 100644
+--- a/rtl/rv32_issue_arbiter.v
++++ b/rtl/rv32_issue_arbiter.v
+@@ -31,16 +31,7 @@ module rv32_issue_arbiter #(
+             wire [3:0] count_tree [1:15];
+             assign age[candidate] = age_from_tag(
+                 candidate_tag_i[candidate*ROB_TAG_WIDTH +: ROB_TAG_WIDTH], rob_head_index_i);
+-            if (candidate >= BE_WIDTH+2) begin: memory_candidate
+-                localparam OTHER_MEMORY = candidate == BE_WIDTH+2 ? BE_WIDTH+3 : BE_WIDTH+2;
+-                wire older_memory = candidate_valid_i[OTHER_MEMORY] && candidate_ready_i[OTHER_MEMORY] &&
+-                    (age[OTHER_MEMORY] < age[candidate] ||
+-                        (age[OTHER_MEMORY] == age[candidate] && OTHER_MEMORY < candidate));
+-                assign eligible[candidate] = !hold_i && candidate_valid_i[candidate] &&
+-                    candidate_ready_i[candidate] && !older_memory;
+-            end else begin: execution_candidate
+-                assign eligible[candidate] = !hold_i && candidate_valid_i[candidate] && candidate_ready_i[candidate];
+-            end
++            assign eligible[candidate] = !hold_i && candidate_valid_i[candidate] && candidate_ready_i[candidate];
+             for (other = 0; other < CANDIDATES; other = other + 1) begin: compare_age
+                 assign older[other] = eligible[other] &&
+                     (age[other] < age[candidate] || (age[other] == age[candidate] && other < candidate));
+diff --git a/rtl/rv32_l1_data_cache.v b/rtl/rv32_l1_data_cache.v
+index a57dcf2..8c70c86 100644
+--- a/rtl/rv32_l1_data_cache.v
++++ b/rtl/rv32_l1_data_cache.v
+@@ -463,7 +463,9 @@ module rv32_l1_data_cache #(
+     assign pipeline_read_accept = pipeline_run && !refill_install && !s2_blocking_miss &&
+         s1_can_advance && s0_valid && !array_read_conflict;
+     assign array_read_enable = !reset_i &&
+-        (MSHR_ENTRIES > 1 ? !refill_install : (pipeline_run && !refill_install) ||
++        (MSHR_ENTRIES > 1 ? (!refill_install ||
++            (NUM_SETS >= 4 && s1_set[BANK_BITS-1:0] != miss_index[BANK_BITS-1:0])) :
++            (pipeline_run && !refill_install) ||
+             (((MSHR_ENTRIES > 1 && m_replay) || mode == REPLAY) && s1_valid));
+     assign s0_ready = !s0_valid ||
+         (s1_can_advance && !array_read_conflict);
+@@ -1155,7 +1157,9 @@ module rv32_l1_data_cache #(
+                 m_tail[m_index] <= 0;
+             end
+         end else if (MSHR_ENTRIES > 1) begin
+-            m_replay <= m_delivery && m_last;
++            m_replay <= m_delivery && m_last &&
++                (m_delivery_error || (s1_valid && (NUM_SETS < 4 ||
++                    s1_set[BANK_BITS-1:0] == miss_index[BANK_BITS-1:0])));
+             if (m_delivery) m_delivery_next <= m_delivery_slot + 1'b1;
+             if (memory_request_valid_o && memory_request_ready_i) begin
+                 m_request_locked <= 1'b0;
+diff --git a/rtl/rv32_l1_instruction_cache.v b/rtl/rv32_l1_instruction_cache.v
+index c7c2ed8..12efd2b 100644
+--- a/rtl/rv32_l1_instruction_cache.v
++++ b/rtl/rv32_l1_instruction_cache.v
+@@ -194,12 +194,12 @@ module rv32_l1_instruction_cache #(
+             sram_fakeram #(
+                 .DEPTH(NUM_SETS),
+                 .WIDTH(128),
+-                .WRITE_GRANULARITY(8)
++                .WRITE_GRANULARITY(128)
+             ) data_array (
+                 .clk(clk_i),
+                 .en(data_ram_enable[way_gen]),
+                 .we(data_ram_write[way_gen]),
+-                .wmask(data_ram_write[way_gen] ? 16'hffff : 16'd0),
++                .wmask(data_ram_write[way_gen]),
+                 .addr(data_ram_address[way_gen]),
+                 .wdata(data_ram_write_data[way_gen]),
+                 .rdata(data_ram_read[way_gen])
+diff --git a/rtl/rv32_load_store_queue.v b/rtl/rv32_load_store_queue.v
+index 84d0711..a85ae4f 100644
+--- a/rtl/rv32_load_store_queue.v
++++ b/rtl/rv32_load_store_queue.v
+@@ -303,13 +303,10 @@ module rv32_load_store_queue #(
+                 lv_valid[lv_reset] <= 1'b0;
+             end
+         end else if (LOAD_VALUE_ENTRIES != 0) begin
+-            if (response_fire && !inflight_write && !inflight_discard && inflight_match &&
+-                    !cache_response_error_i && !recover_i &&
+-                    pending_width[response_slot] == `RV32_MEMORY_WORD &&
+-                    !(store_address_valid_i && store_address_ready_o &&
+-                        store_address_i[31:2] == inflight_address[31:2]) &&
+-                    !(request_fire && cache_request_write_o &&
+-                        cache_request_address_o[31:2] == inflight_address[31:2])) begin
++            // Later invalidations hide fills that overlap a Store.
++            if (pending_width[response_slot] == `RV32_MEMORY_WORD &&
++                    response_fire && !inflight_write && !inflight_discard && inflight_match &&
++                    !cache_response_error_i && !recover_i) begin
+                 lv_valid[lv_fill_index] <= 1'b1;
+                 lv_tag[lv_fill_index] <= inflight_address[LOAD_VALUE_TAG_HIGH:LOAD_VALUE_TAG_LOW];
+                 lv_data[lv_fill_index] <= cache_response_read_data_i;
+@@ -723,7 +720,7 @@ module rv32_load_store_queue #(
+         load_address_ready_o = 1'b0;
+         store_address_ready_o = 1'b0;
+         if (!reset_i && !flush_i && !recover_i) begin
+-            if (load_match && store_match) begin
++            if (BE_WIDTH == 1 && load_match && store_match) begin
+                 if (distance_from_head(load_address_rob_tag_i,
+                         rob_head_index_i) <=
+                         distance_from_head(store_address_rob_tag_i,
+diff --git a/rtl/student_top.v b/rtl/student_top.v
+index cd91ff0..9b2da52 100644
+--- a/rtl/student_top.v
++++ b/rtl/student_top.v
+@@ -22,7 +22,7 @@ module student_top #(
+     parameter DCACHE_STREAM_PREFETCH = 1,
+     parameter DCACHE_PREFETCH_DISTANCE = 4,
+     parameter BRIDGE_READ_ENTRIES = 4,
+-    parameter PHYS_REGS = 59,
++    parameter PHYS_REGS = 56,
+     parameter PHYS_REG_ADDR_WIDTH = address_width_for_count(PHYS_REGS),
+     parameter ROB_ENTRIES = 32,
+     parameter ROB_INDEX_WIDTH = address_width_for_count(ROB_ENTRIES),

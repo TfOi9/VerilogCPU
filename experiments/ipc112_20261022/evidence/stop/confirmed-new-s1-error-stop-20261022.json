@@ -1,0 +1,26 @@
+{
+  "reason": "Confirmed same-cycle new-S1 stale dirty metadata after final WB success and refill error",
+  "counterexample": "/private/tmp/verilogcpu-new-s1-error-20261022/results.json",
+  "time": 1792663968.405046,
+  "signals": [
+    {
+      "pid": 6621,
+      "pgid": 6621,
+      "command": "timeout -k 5 7500 /opt/homebrew/opt/python@3.14/bin/python3.14 -B /private/tmp/verilogcpu-ipc112-20261022/repaired-lvb-prf56/framework/scripts/synth.py --filelist /private/tmp/verilogcpu-ipc112-20261022/repaired-lvb-prf56/source/verilog/filelist.f --out /private/tmp/verilogcpu-ipc112-20261022/repaired-lvb-prf56/ppa --mode opt --clock-period 2.0 --abc-driving-cell INVx1_ASAP7_75t_R --abc-load-ff 5.0 --yosys /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/yosys/bin/yosys --abc /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/yosys/bin/yosys-abc --sta /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/opensta/bin/sta --asap7-lib /Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib"
+    },
+    {
+      "pid": 9318,
+      "pgid": 9318,
+      "command": "timeout -k 5 7200 make unit lint hum-unit"
+    },
+    {
+      "pid": 10171,
+      "pgid": 10171,
+      "command": "timeout -k 5 14400 python3 -B tools/run_parameter_matrix.py --framework /Users/zhaoruicheng/Downloads/RISC-V-CPU-2026 --testcases /Users/zhaoruicheng/Downloads/RISC-V-CPU-2026-Testcases --filelist /private/tmp/verilogcpu-ipc112-20261022/repaired-lvb-prf56/source/verilog/filelist.f --all-performance --jobs 2 --lint-jobs 2 --build-root /private/tmp/verilogcpu-ipc112-20261022/repaired-lvb-prf56-matrix --report /private/tmp/verilogcpu-ipc112-20261022/repaired-lvb-prf56-matrix.json"
+    }
+  ],
+  "qualification_complete": false,
+  "owned_process_groups_absent": true,
+  "remaining": [],
+  "verified_unix": 1792664040.32616
+}

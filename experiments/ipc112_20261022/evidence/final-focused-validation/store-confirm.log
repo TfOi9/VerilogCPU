@@ -1,0 +1,65 @@
+PASS directed-1-1-0 {'checks': 21, 'confirmations': 1}
+PASS directed-1-1-1 {'checks': 21, 'confirmations': 1}
+PASS directed-1-2-0 {'checks': 21, 'confirmations': 1}
+PASS directed-1-2-1 {'checks': 21, 'confirmations': 1}
+PASS directed-1-8-0 {'checks': 17, 'confirmations': 0}
+PASS directed-1-8-1 {'checks': 17, 'confirmations': 0}
+PASS directed-1-64-0 {'checks': 17, 'confirmations': 0}
+PASS directed-1-64-1 {'checks': 17, 'confirmations': 0}
+PASS directed-2-1-0 {'checks': 25, 'confirmations': 1}
+PASS directed-2-1-1 {'checks': 25, 'confirmations': 1}
+PASS directed-2-2-0 {'checks': 25, 'confirmations': 1}
+PASS directed-2-2-1 {'checks': 25, 'confirmations': 1}
+PASS directed-2-8-0 {'checks': 21, 'confirmations': 0}
+PASS directed-2-8-1 {'checks': 21, 'confirmations': 0}
+PASS directed-2-64-0 {'checks': 21, 'confirmations': 0}
+PASS directed-2-64-1 {'checks': 21, 'confirmations': 0}
+PASS directed-3-1-0 {'checks': 29, 'confirmations': 1}
+PASS directed-3-1-1 {'checks': 29, 'confirmations': 1}
+PASS directed-3-2-0 {'checks': 29, 'confirmations': 1}
+PASS directed-3-2-1 {'checks': 29, 'confirmations': 1}
+PASS directed-3-8-0 {'checks': 25, 'confirmations': 0}
+PASS directed-3-8-1 {'checks': 25, 'confirmations': 0}
+PASS directed-3-64-0 {'checks': 25, 'confirmations': 0}
+PASS directed-3-64-1 {'checks': 25, 'confirmations': 0}
+PASS directed-4-1-0 {'checks': 33, 'confirmations': 1}
+PASS directed-4-1-1 {'checks': 33, 'confirmations': 1}
+PASS directed-4-2-0 {'checks': 33, 'confirmations': 1}
+PASS directed-4-2-1 {'checks': 33, 'confirmations': 1}
+PASS directed-4-8-0 {'checks': 29, 'confirmations': 0}
+PASS directed-4-8-1 {'checks': 29, 'confirmations': 0}
+PASS directed-4-64-0 {'checks': 29, 'confirmations': 0}
+PASS directed-4-64-1 {'checks': 29, 'confirmations': 0}
+PASS large-64 {'checks': 25, 'confirmations': 1}
+PASS large-128 {'checks': 25, 'confirmations': 1}
+PASS large-256 {'checks': 25, 'confirmations': 1}
+PASS hum-1-1-1 {'checks': 428, 'confirmations': 16}
+PASS hum-1-1-2 {'checks': 428, 'confirmations': 15}
+PASS hum-1-1-7 {'checks': 428, 'confirmations': 14}
+PASS hum-1-1-42 {'checks': 428, 'confirmations': 14}
+PASS hum-1-2-1 {'checks': 428, 'confirmations': 11}
+PASS hum-1-2-2 {'checks': 428, 'confirmations': 11}
+PASS hum-1-2-7 {'checks': 428, 'confirmations': 10}
+PASS hum-1-2-42 {'checks': 428, 'confirmations': 10}
+PASS hum-1-64-1 {'checks': 428, 'confirmations': 1}
+PASS hum-1-64-2 {'checks': 428, 'confirmations': 1}
+PASS hum-1-64-7 {'checks': 428, 'confirmations': 1}
+PASS hum-1-64-42 {'checks': 428, 'confirmations': 2}
+PASS hum-2-1-1 {'checks': 429, 'confirmations': 31}
+PASS hum-2-1-2 {'checks': 429, 'confirmations': 34}
+PASS hum-2-1-7 {'checks': 429, 'confirmations': 35}
+PASS hum-2-1-42 {'checks': 429, 'confirmations': 35}
+PASS hum-2-2-1 {'checks': 429, 'confirmations': 24}
+PASS hum-2-2-2 {'checks': 429, 'confirmations': 26}
+PASS hum-2-2-7 {'checks': 429, 'confirmations': 25}
+PASS hum-2-2-42 {'checks': 429, 'confirmations': 27}
+PASS hum-2-64-1 {'checks': 429, 'confirmations': 0}
+PASS hum-2-64-2 {'checks': 429, 'confirmations': 1}
+PASS hum-2-64-7 {'checks': 429, 'confirmations': 1}
+PASS hum-2-64-42 {'checks': 429, 'confirmations': 2}
+PASS integration {}
+PASS identity-0 {}
+PASS identity-1 {}
+PASS identity-2 {}
+PASS identity-3 {}
+PASS Store confirmation 64 configurations /private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression/build/store-confirm-unit

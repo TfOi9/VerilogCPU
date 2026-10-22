@@ -1,0 +1,14 @@
+{
+  "original_directory": "/private/tmp/verilogcpu-memory-opt-20261022/final-focused-regression",
+  "files_sha256": {
+    "memory.log": "deeeb740ba0ec6a5378ec02b32fe6430dc8ae7558d65ae55017e987ec984b5f5",
+    "run_focused.py": "d63b4000afce22afbd57ad933270641efc99676cd15d12c8664fc14ccde9639a",
+    "tier3.log": "8637dc21a3bfb08a1e9c3a1d77c1d6d20603d7cc904e89aac58573e56ae5a31d",
+    "handoff.log": "1b98406b9d66e22f3cdcacf401f6721d440a23a793e2ac5c7f7b408e1d77b10a",
+    "results.json": "860555d8393ca7d711e51a4614a96937ef8366c96f960c32517747d0d209459c",
+    "store-confirm.log": "957c3a31b72d20c42bf6fd9a4d997e90fefc75e3564dedb0fd89033e43a3a7a7",
+    "driver.log": "8ee583e889dae9c553bb91395e4ee2c47bada8f7f7bdafde85cde82168463d3e",
+    "source-receipt.json": "ac817294ac7bb9b60a06572fd33abf165915418773c88f83fe3e27e1a7bac038",
+    "deep.log": "b32b00436f77abdc36acddeecd65f391a02af51eb8ba920d94e1d444af9dab26"
+  }
+}

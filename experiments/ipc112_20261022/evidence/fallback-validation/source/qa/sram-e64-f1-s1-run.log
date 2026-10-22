@@ -1,0 +1,2 @@
+PASS fetch_line_buffer FE=1 BE=4 entries=64 checks=117
+/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/tb/rv32_fetch_sram_buffer_tb.v:256: $finish called at 867000 (1ps)

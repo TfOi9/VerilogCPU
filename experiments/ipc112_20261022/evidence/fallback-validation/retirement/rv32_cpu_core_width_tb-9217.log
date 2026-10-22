@@ -1,0 +1,5 @@
+PASS core FE=4 BE=4 PHYS=59 ROB=32 seed=9217 cycles=6383 retired=917 max_sources=5 late_response=1 discarded_data=1 stale_mdu=1
+- /private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/tb/rv32_cpu_core_width_tb.v:291: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.050 2026-07-01
+- Verilator: $finish at 64us; walltime 0.069 s; speed 925.177 us/s
+- Verilator: cpu 0.068 s on 1 threads; allocated 3 MB

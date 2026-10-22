@@ -463,7 +463,9 @@ module rv32_l1_data_cache #(
     assign pipeline_read_accept = pipeline_run && !refill_install && !s2_blocking_miss &&
         s1_can_advance && s0_valid && !array_read_conflict;
     assign array_read_enable = !reset_i &&
-        (MSHR_ENTRIES > 1 ? !refill_install : (pipeline_run && !refill_install) ||
+        (MSHR_ENTRIES > 1 ? (!refill_install ||
+            (NUM_SETS >= 4 && s1_set[BANK_BITS-1:0] != miss_index[BANK_BITS-1:0])) :
+            (pipeline_run && !refill_install) ||
             (((MSHR_ENTRIES > 1 && m_replay) || mode == REPLAY) && s1_valid));
     assign s0_ready = !s0_valid ||
         (s1_can_advance && !array_read_conflict);
@@ -1155,7 +1157,9 @@ module rv32_l1_data_cache #(
                 m_tail[m_index] <= 0;
             end
         end else if (MSHR_ENTRIES > 1) begin
-            m_replay <= m_delivery && m_last;
+            m_replay <= m_delivery && m_last &&
+                (m_delivery_error || (s1_valid && (NUM_SETS < 4 ||
+                    s1_set[BANK_BITS-1:0] == miss_index[BANK_BITS-1:0])));
             if (m_delivery) m_delivery_next <= m_delivery_slot + 1'b1;
             if (memory_request_valid_o && memory_request_ready_i) begin
                 m_request_locked <= 1'b0;

@@ -1,0 +1,17 @@
+Synthesis mode: opt (flattened and optimized)
+
+Total area:           35,744.738 um^2
+  Combinational:      21,362.660 um^2
+  Sequential:         7,486.247 um^2
+  SRAM:               6,895.832 um^2
+
+Estimated frequency:  401.41 MHz
+Minimum period:       2.4912 ns
+Clock target:         2.000 ns
+Worst setup slack:    -0.4911 ns
+
+Critical path:
+  _595605_/QN
+    -> _594093_/D
+
+Reports: /private/tmp/verilogcpu-ipc112-20261022/resume-final-error-prf56/ppa/opt/report.txt, report.json, timing.rpt

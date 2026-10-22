@@ -31,16 +31,7 @@ module rv32_issue_arbiter #(
             wire [3:0] count_tree [1:15];
             assign age[candidate] = age_from_tag(
                 candidate_tag_i[candidate*ROB_TAG_WIDTH +: ROB_TAG_WIDTH], rob_head_index_i);
-            if (candidate >= BE_WIDTH+2) begin: memory_candidate
-                localparam OTHER_MEMORY = candidate == BE_WIDTH+2 ? BE_WIDTH+3 : BE_WIDTH+2;
-                wire older_memory = candidate_valid_i[OTHER_MEMORY] && candidate_ready_i[OTHER_MEMORY] &&
-                    (age[OTHER_MEMORY] < age[candidate] ||
-                        (age[OTHER_MEMORY] == age[candidate] && OTHER_MEMORY < candidate));
-                assign eligible[candidate] = !hold_i && candidate_valid_i[candidate] &&
-                    candidate_ready_i[candidate] && !older_memory;
-            end else begin: execution_candidate
-                assign eligible[candidate] = !hold_i && candidate_valid_i[candidate] && candidate_ready_i[candidate];
-            end
+            assign eligible[candidate] = !hold_i && candidate_valid_i[candidate] && candidate_ready_i[candidate];
             for (other = 0; other < CANDIDATES; other = other + 1) begin: compare_age
                 assign older[other] = eligible[other] &&
                     (age[other] < age[candidate] || (age[other] == age[candidate] && other < candidate));

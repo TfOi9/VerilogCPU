@@ -1,0 +1,11 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "1200",
+  "/private/tmp/verilogcpu-ipc112-20261022/final-error-replay-prf56/official/sim",
+  "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026-Testcases/correctness_array_test1/program.data",
+  "123",
+  "30000000",
+  "10"
+]

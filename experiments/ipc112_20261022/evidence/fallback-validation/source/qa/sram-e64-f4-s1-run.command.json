@@ -1,0 +1,9 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "45",
+  "vvp",
+  "-N",
+  "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/source/qa/sram-e64-f4-s1"
+]

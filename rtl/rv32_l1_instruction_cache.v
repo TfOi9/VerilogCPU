@@ -194,12 +194,12 @@ module rv32_l1_instruction_cache #(
             sram_fakeram #(
                 .DEPTH(NUM_SETS),
                 .WIDTH(128),
-                .WRITE_GRANULARITY(8)
+                .WRITE_GRANULARITY(128)
             ) data_array (
                 .clk(clk_i),
                 .en(data_ram_enable[way_gen]),
                 .we(data_ram_write[way_gen]),
-                .wmask(data_ram_write[way_gen] ? 16'hffff : 16'd0),
+                .wmask(data_ram_write[way_gen]),
                 .addr(data_ram_address[way_gen]),
                 .wdata(data_ram_write_data[way_gen]),
                 .rdata(data_ram_read[way_gen])

@@ -1,0 +1,16 @@
+{
+  "completed": true,
+  "passed": true,
+  "qualification_complete": false,
+  "scope": "Audit identity tests, not CPU qualification",
+  "tests_run": 12,
+  "failures": 0,
+  "errors": 0,
+  "input_evidence_sha256": {
+    "/private/tmp/verilogcpu-ipc112-20261022/final-error-replay-prf56-retirement/results.json": "dd6fdbe84d23631e47275e702152c70d7448fe1dee3db0db341f6da23efa0fa9",
+    "/private/tmp/verilogcpu-ipc112-20261022/fetch-bypass-credit-line128-audit/retirement/results.json": "87b2b3a6611334ce749d844d80504d0cbd070525c9621a5c90cfd0a4d22d6d48",
+    "/private/tmp/verilogcpu-ipc112-20261022/resume-final-error-prf56/snapshot.json": "5bb9eab13a68a7be1b4ccace0eb25560c42854b0752100946a1014112e857961",
+    "/private/tmp/verilogcpu-ipc112-20261022/resume-final-error-prf56/suite-results.json": "30b14c84cec4a23d0f38f3da57052dbad585a1b4259a705a0cdefce25b1acccf"
+  },
+  "original_evidence_unchanged": true
+}
