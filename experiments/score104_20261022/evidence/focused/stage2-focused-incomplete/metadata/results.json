@@ -1,0 +1,528 @@
+{
+  "completed": false,
+  "passed": false,
+  "reference_revision": "0d429af01dccd8ff480f55966cfc4e136d78a88c",
+  "reference_sha256": "ba0e3fca67a1de53e007768c98e2d4016ceaf14d21c56d2dccaac65986e66076",
+  "source_sha256": {
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_load_store_queue.v": "a80a2f9d6cca3e2f91fd07c7220f385c2704074f890f3ca266236a3e74f104bf",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_lsq_response_decode_tb.v": "c57415be5094e023bc2a89231448e21101d6eb1ee8519e40b9756059757a7af6",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_lsq_handoff_tb.v": "f3b706f228944e060101bc2402854c65f896d82b00fe89ddaa6632d858c85dab",
+    "/private/tmp/verilogcpu-score104-stage2-work/tools/test_lsq_response_decode.py": "dede97ce0df24efe7129d05a9962ff093f89caab818b8b39fbb87e2b22b9bdec",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32im_defs.vh": "f53bfa40d9f8847dd83af31ba01553722820e7f238f04fb9eb4b6fdba4312432",
+    "/private/tmp/verilogcpu-score104-stage2-work/evidence/reference-lsq.v": "ba0e3fca67a1de53e007768c98e2d4016ceaf14d21c56d2dccaac65986e66076"
+  },
+  "tests": [
+    {
+      "name": "four-state-n1-f0-t0-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 1,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f0-t0-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f0-t0-b0-run.log": "164446e0e31f7195c14b5aed5b6715e6b91651b6bf834e42eb05821ea7640df0"
+      }
+    },
+    {
+      "name": "four-state-n1-f0-t0-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 1,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f0-t0-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f0-t0-b1-run.log": "759ecd9598710a26cf6ed9eb2a2f1f9c5a236e7bbb1ac264717d5aac9c8c3ae8"
+      }
+    },
+    {
+      "name": "four-state-n1-f0-t1-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 1,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f0-t1-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f0-t1-b0-run.log": "164446e0e31f7195c14b5aed5b6715e6b91651b6bf834e42eb05821ea7640df0"
+      }
+    },
+    {
+      "name": "four-state-n1-f0-t1-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 1,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f0-t1-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f0-t1-b1-run.log": "759ecd9598710a26cf6ed9eb2a2f1f9c5a236e7bbb1ac264717d5aac9c8c3ae8"
+      }
+    },
+    {
+      "name": "four-state-n1-f1-t0-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 1,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f1-t0-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f1-t0-b0-run.log": "a3ade7c84b97c1866abb629e6bbe09b3d2991ceff93df3aa11d0e03ea2c8b8ce"
+      }
+    },
+    {
+      "name": "four-state-n1-f1-t0-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 1,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f1-t0-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f1-t0-b1-run.log": "94d1964b99daff3af627317b2763dd19f4d47dd259499f982139e20e100a75b9"
+      }
+    },
+    {
+      "name": "four-state-n1-f1-t1-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 1,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f1-t1-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f1-t1-b0-run.log": "a3ade7c84b97c1866abb629e6bbe09b3d2991ceff93df3aa11d0e03ea2c8b8ce"
+      }
+    },
+    {
+      "name": "four-state-n1-f1-t1-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 1,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f1-t1-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n1-f1-t1-b1-run.log": "94d1964b99daff3af627317b2763dd19f4d47dd259499f982139e20e100a75b9"
+      }
+    },
+    {
+      "name": "four-state-n2-f0-t0-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 2,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f0-t0-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f0-t0-b0-run.log": "31944a14db62f09d62d472838bef47ba855a9c5831510d50f885b5a7f1ec9229"
+      }
+    },
+    {
+      "name": "four-state-n2-f0-t0-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 2,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f0-t0-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f0-t0-b1-run.log": "afdd7f22e1ff4040c53e132ade9c663de65d34e9505ff58916a8ff64817c02c3"
+      }
+    },
+    {
+      "name": "four-state-n2-f0-t1-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 2,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f0-t1-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f0-t1-b0-run.log": "31944a14db62f09d62d472838bef47ba855a9c5831510d50f885b5a7f1ec9229"
+      }
+    },
+    {
+      "name": "four-state-n2-f0-t1-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 2,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f0-t1-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f0-t1-b1-run.log": "afdd7f22e1ff4040c53e132ade9c663de65d34e9505ff58916a8ff64817c02c3"
+      }
+    },
+    {
+      "name": "four-state-n2-f1-t0-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 2,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f1-t0-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f1-t0-b0-run.log": "47c32e97ddda6f78c612566487b7d2855f5a9d37068cde5513e52c30011d2d5b"
+      }
+    },
+    {
+      "name": "four-state-n2-f1-t0-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 2,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f1-t0-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f1-t0-b1-run.log": "80ef02ee475c9a28d593342ebfcc8feabf7691326429349f19145c5d34ce68aa"
+      }
+    },
+    {
+      "name": "four-state-n2-f1-t1-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 2,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f1-t1-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f1-t1-b0-run.log": "47c32e97ddda6f78c612566487b7d2855f5a9d37068cde5513e52c30011d2d5b"
+      }
+    },
+    {
+      "name": "four-state-n2-f1-t1-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 2,
+        "ID_WIDTH": 1,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f1-t1-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n2-f1-t1-b1-run.log": "80ef02ee475c9a28d593342ebfcc8feabf7691326429349f19145c5d34ce68aa"
+      }
+    },
+    {
+      "name": "four-state-n4-f0-t0-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 4,
+        "ID_WIDTH": 2,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f0-t0-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f0-t0-b0-run.log": "facb0c69cdfbd1c589c8c6afca5d769358576c0bc7753df51a3deb646199b904"
+      }
+    },
+    {
+      "name": "four-state-n4-f0-t0-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 4,
+        "ID_WIDTH": 2,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f0-t0-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f0-t0-b1-run.log": "196418f6cfa19fa0009e39e49478f0aa8d75c0b3285a6eb6a8f645fb8b30b40f"
+      }
+    },
+    {
+      "name": "four-state-n4-f0-t1-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 4,
+        "ID_WIDTH": 2,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f0-t1-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f0-t1-b0-run.log": "facb0c69cdfbd1c589c8c6afca5d769358576c0bc7753df51a3deb646199b904"
+      }
+    },
+    {
+      "name": "four-state-n4-f0-t1-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 4,
+        "ID_WIDTH": 2,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f0-t1-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f0-t1-b1-run.log": "196418f6cfa19fa0009e39e49478f0aa8d75c0b3285a6eb6a8f645fb8b30b40f"
+      }
+    },
+    {
+      "name": "four-state-n4-f1-t0-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 4,
+        "ID_WIDTH": 2,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f1-t0-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f1-t0-b0-run.log": "8ae3f4f24e2828b29d588c3109f58025362ba2c6f30b8909f164aecae513b287"
+      }
+    },
+    {
+      "name": "four-state-n4-f1-t0-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 4,
+        "ID_WIDTH": 2,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f1-t0-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f1-t0-b1-run.log": "373484034b4a5c5769b769ccaf8df8f9106df3ce80eb5cd642cdfabbb3f56bfe"
+      }
+    },
+    {
+      "name": "four-state-n4-f1-t1-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 4,
+        "ID_WIDTH": 2,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f1-t1-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f1-t1-b0-run.log": "8ae3f4f24e2828b29d588c3109f58025362ba2c6f30b8909f164aecae513b287"
+      }
+    },
+    {
+      "name": "four-state-n4-f1-t1-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 4,
+        "ID_WIDTH": 2,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f1-t1-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n4-f1-t1-b1-run.log": "373484034b4a5c5769b769ccaf8df8f9106df3ce80eb5cd642cdfabbb3f56bfe"
+      }
+    },
+    {
+      "name": "four-state-n8-f0-t0-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 8,
+        "ID_WIDTH": 3,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f0-t0-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f0-t0-b0-run.log": "d0b004d6db39578dc33928e723d3afeece0b749ecf069c001a95e216db3833c0"
+      }
+    },
+    {
+      "name": "four-state-n8-f0-t0-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 8,
+        "ID_WIDTH": 3,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f0-t0-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f0-t0-b1-run.log": "6a3292129b5463d8f9be5748d2efc7ab5a41123d1c4da925844f3bc9e38af12e"
+      }
+    },
+    {
+      "name": "four-state-n8-f0-t1-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 8,
+        "ID_WIDTH": 3,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f0-t1-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f0-t1-b0-run.log": "d0b004d6db39578dc33928e723d3afeece0b749ecf069c001a95e216db3833c0"
+      }
+    },
+    {
+      "name": "four-state-n8-f0-t1-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 8,
+        "ID_WIDTH": 3,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f0-t1-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f0-t1-b1-run.log": "6a3292129b5463d8f9be5748d2efc7ab5a41123d1c4da925844f3bc9e38af12e"
+      }
+    },
+    {
+      "name": "four-state-n8-f1-t0-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 8,
+        "ID_WIDTH": 3,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f1-t0-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f1-t0-b0-run.log": "3757ad7c2d7da7ad89a8ca3ae1b968da3ccd254d6ab4c1d3db75c4653fa3f52c"
+      }
+    },
+    {
+      "name": "four-state-n8-f1-t0-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 8,
+        "ID_WIDTH": 3,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f1-t0-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f1-t0-b1-run.log": "6e6044ab3b2a0a2c1e8a5354f2ec6a9c997d7c55c86f31b908aadbdc0ed28ff3"
+      }
+    },
+    {
+      "name": "four-state-n8-f1-t1-b0",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 8,
+        "ID_WIDTH": 3,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 0
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f1-t1-b0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f1-t1-b0-run.log": "3757ad7c2d7da7ad89a8ca3ae1b968da3ccd254d6ab4c1d3db75c4653fa3f52c"
+      }
+    },
+    {
+      "name": "four-state-n8-f1-t1-b1",
+      "passed": true,
+      "expected_rejection": false,
+      "parameters": {
+        "MAX_INFLIGHT": 8,
+        "ID_WIDTH": 3,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1,
+        "FALLTHROUGH": 1
+      },
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f1-t1-b1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/focused-v1/four-state-n8-f1-t1-b1-run.log": "6e6044ab3b2a0a2c1e8a5354f2ec6a9c997d7c55c86f31b908aadbdc0ed28ff3"
+      }
+    }
+  ]
+}

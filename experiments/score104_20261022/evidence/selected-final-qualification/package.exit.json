@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "-B",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+    "--run",
+    "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic",
+    "--out",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/evidence/selected-final-qualification.partial-bd81b011/frozen-run",
+    "--require-ipc-area"
+  ],
+  "returncode": 0,
+  "timeout_seconds": 180,
+  "elapsed_seconds": 0.5088079159613699,
+  "script_sha256": "ef501dc7e2cbc7a649f0615e16a1b80d577b949eacde582625af6b0cc8626706",
+  "log_sha256": "6ce7bdf50948578fb753be8179279c7f4f09d859ac11fa0996a68cc28d63d51c"
+}

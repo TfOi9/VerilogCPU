@@ -1,0 +1,1865 @@
+{
+  "original_root": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay",
+  "status": "recorded_pass",
+  "scope": "Independent line128 component evidence; exact snapshot and scope retained in original result",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage4-error-replay/raw-evidence.tar.gz",
+    "sha256": "7a255372456a0803074b4a9bb89be30ff23093a8f09dc14e53cb2233601449a8",
+    "bytes": 33202
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e0-build.log",
+      "path": "held-negative-m2-w1-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e0-run.log",
+      "path": "held-negative-m2-w1-s2-e0-run.log",
+      "bytes": 1145,
+      "sha256": "0792312e82e7a6cb476289c8174604301fc74b5b51eb5ba65c2ebb9f36c04549"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e1-build.log",
+      "path": "held-negative-m2-w1-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e1-run.log",
+      "path": "held-negative-m2-w1-s2-e1-run.log",
+      "bytes": 1092,
+      "sha256": "d534945ceaae3790711d843357983d1ab84d02fd43ae4c59f8480eaf566ee040"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e0-build.log",
+      "path": "held-negative-m2-w1-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e0-run.log",
+      "path": "held-negative-m2-w1-s4-e0-run.log",
+      "bytes": 1145,
+      "sha256": "1c3299a099b71bfd6f433bd680ed27a845b22ee3be5945d2ccdb247aa4661e6d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e1-build.log",
+      "path": "held-negative-m2-w1-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e1-run.log",
+      "path": "held-negative-m2-w1-s4-e1-run.log",
+      "bytes": 1092,
+      "sha256": "01dfe41c0a9ed301ff7260ad2947607d7d6e6005555e180faefc417c39bc651e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e0-build.log",
+      "path": "held-negative-m2-w1-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e0-run.log",
+      "path": "held-negative-m2-w1-s8-e0-run.log",
+      "bytes": 1145,
+      "sha256": "4aa46c555c0294d2568fb8edb263a52d58ac718b492ea0c628c118cbbe89d40a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e1-build.log",
+      "path": "held-negative-m2-w1-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e1-run.log",
+      "path": "held-negative-m2-w1-s8-e1-run.log",
+      "bytes": 1092,
+      "sha256": "ad6eb07b35f987df2da2e3315a76d9e5b9a3fb85251a4cb5e2612b3fc84de4fe"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e0-build.log",
+      "path": "held-negative-m2-w2-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e0-run.log",
+      "path": "held-negative-m2-w2-s2-e0-run.log",
+      "bytes": 1153,
+      "sha256": "5ce50fc7cbb798d07167537d14a26cbee6d21d8362fe910e9b285e2b5b25a1cd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e1-build.log",
+      "path": "held-negative-m2-w2-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e1-run.log",
+      "path": "held-negative-m2-w2-s2-e1-run.log",
+      "bytes": 1100,
+      "sha256": "22ae2d14ffb0c5d4ec4d84640e88b2d2c6c80d152ab491f8f3befba73729bfaa"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e0-build.log",
+      "path": "held-negative-m2-w2-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e0-run.log",
+      "path": "held-negative-m2-w2-s4-e0-run.log",
+      "bytes": 1153,
+      "sha256": "463bb83908eb6b97bb0086c4965389ac90110442d806a019696dddec0a5c6563"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e1-build.log",
+      "path": "held-negative-m2-w2-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e1-run.log",
+      "path": "held-negative-m2-w2-s4-e1-run.log",
+      "bytes": 1100,
+      "sha256": "230b7c50f742e047adcb31d4f6bb05068952cf5f93f04c1370a25094516246c2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e0-build.log",
+      "path": "held-negative-m2-w2-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e0-run.log",
+      "path": "held-negative-m2-w2-s8-e0-run.log",
+      "bytes": 1153,
+      "sha256": "c0e3b49ba9292c0fe5e8d8c5703ebf0fbe26d7520260e0155938acf170ba2fa3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e1-build.log",
+      "path": "held-negative-m2-w2-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e1-run.log",
+      "path": "held-negative-m2-w2-s8-e1-run.log",
+      "bytes": 1100,
+      "sha256": "84dde5fbe97e4d98da0e14bef15dca7e741b7889e369a1e69d4b8d53e629d7f4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e0-build.log",
+      "path": "held-negative-m4-w1-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e0-run.log",
+      "path": "held-negative-m4-w1-s2-e0-run.log",
+      "bytes": 1145,
+      "sha256": "0792312e82e7a6cb476289c8174604301fc74b5b51eb5ba65c2ebb9f36c04549"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e1-build.log",
+      "path": "held-negative-m4-w1-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e1-run.log",
+      "path": "held-negative-m4-w1-s2-e1-run.log",
+      "bytes": 1092,
+      "sha256": "d534945ceaae3790711d843357983d1ab84d02fd43ae4c59f8480eaf566ee040"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e0-build.log",
+      "path": "held-negative-m4-w1-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e0-run.log",
+      "path": "held-negative-m4-w1-s4-e0-run.log",
+      "bytes": 1145,
+      "sha256": "1c3299a099b71bfd6f433bd680ed27a845b22ee3be5945d2ccdb247aa4661e6d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e1-build.log",
+      "path": "held-negative-m4-w1-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e1-run.log",
+      "path": "held-negative-m4-w1-s4-e1-run.log",
+      "bytes": 1092,
+      "sha256": "01dfe41c0a9ed301ff7260ad2947607d7d6e6005555e180faefc417c39bc651e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e0-build.log",
+      "path": "held-negative-m4-w1-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e0-run.log",
+      "path": "held-negative-m4-w1-s8-e0-run.log",
+      "bytes": 1145,
+      "sha256": "4aa46c555c0294d2568fb8edb263a52d58ac718b492ea0c628c118cbbe89d40a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e1-build.log",
+      "path": "held-negative-m4-w1-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e1-run.log",
+      "path": "held-negative-m4-w1-s8-e1-run.log",
+      "bytes": 1092,
+      "sha256": "ad6eb07b35f987df2da2e3315a76d9e5b9a3fb85251a4cb5e2612b3fc84de4fe"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e0-build.log",
+      "path": "held-negative-m4-w2-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e0-run.log",
+      "path": "held-negative-m4-w2-s2-e0-run.log",
+      "bytes": 1153,
+      "sha256": "5ce50fc7cbb798d07167537d14a26cbee6d21d8362fe910e9b285e2b5b25a1cd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e1-build.log",
+      "path": "held-negative-m4-w2-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e1-run.log",
+      "path": "held-negative-m4-w2-s2-e1-run.log",
+      "bytes": 1100,
+      "sha256": "22ae2d14ffb0c5d4ec4d84640e88b2d2c6c80d152ab491f8f3befba73729bfaa"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e0-build.log",
+      "path": "held-negative-m4-w2-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e0-run.log",
+      "path": "held-negative-m4-w2-s4-e0-run.log",
+      "bytes": 1153,
+      "sha256": "463bb83908eb6b97bb0086c4965389ac90110442d806a019696dddec0a5c6563"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e1-build.log",
+      "path": "held-negative-m4-w2-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e1-run.log",
+      "path": "held-negative-m4-w2-s4-e1-run.log",
+      "bytes": 1100,
+      "sha256": "230b7c50f742e047adcb31d4f6bb05068952cf5f93f04c1370a25094516246c2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e0-build.log",
+      "path": "held-negative-m4-w2-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e0-run.log",
+      "path": "held-negative-m4-w2-s8-e0-run.log",
+      "bytes": 1153,
+      "sha256": "c0e3b49ba9292c0fe5e8d8c5703ebf0fbe26d7520260e0155938acf170ba2fa3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e1-build.log",
+      "path": "held-negative-m4-w2-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e1-run.log",
+      "path": "held-negative-m4-w2-s8-e1-run.log",
+      "bytes": 1100,
+      "sha256": "84dde5fbe97e4d98da0e14bef15dca7e741b7889e369a1e69d4b8d53e629d7f4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e0-build.log",
+      "path": "held-positive-m2-w1-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e0-run.log",
+      "path": "held-positive-m2-w1-s2-e0-run.log",
+      "bytes": 867,
+      "sha256": "c3f87123cc37ba9804c45d32ce1cbf3a1be2d3199aaa14a494914f1e454d5a10"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e1-build.log",
+      "path": "held-positive-m2-w1-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e1-run.log",
+      "path": "held-positive-m2-w1-s2-e1-run.log",
+      "bytes": 867,
+      "sha256": "07c10852b1c3d546338e72d6c4edd8ee9e9402a3e0e43ee13e662b2bdf2c9a4d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e0-build.log",
+      "path": "held-positive-m2-w1-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e0-run.log",
+      "path": "held-positive-m2-w1-s4-e0-run.log",
+      "bytes": 867,
+      "sha256": "13c3ee4dc7876d1fb057c77746f8438579f783f1ee66fc35d88b7fdb308e05e2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e1-build.log",
+      "path": "held-positive-m2-w1-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e1-run.log",
+      "path": "held-positive-m2-w1-s4-e1-run.log",
+      "bytes": 867,
+      "sha256": "5094fe2328384f73c400fecd7cffcb63646a4afa311235fe116efe80bd770101"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e0-build.log",
+      "path": "held-positive-m2-w1-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e0-run.log",
+      "path": "held-positive-m2-w1-s8-e0-run.log",
+      "bytes": 867,
+      "sha256": "6bdfa288e23236c9d81e871790e35b73dc63eb80bfedaafb53e873551c08dbc5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e1-build.log",
+      "path": "held-positive-m2-w1-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e1-run.log",
+      "path": "held-positive-m2-w1-s8-e1-run.log",
+      "bytes": 867,
+      "sha256": "692f9a6da7623cf1aeceb6535cda82ce265fb2e5737eef8e66a8c75d721c9ce6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e0-build.log",
+      "path": "held-positive-m2-w2-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e0-run.log",
+      "path": "held-positive-m2-w2-s2-e0-run.log",
+      "bytes": 874,
+      "sha256": "8a1a58f57685ecc9e1d70f3259782b990fb045dfe8407434433d29eb3e810e53"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e1-build.log",
+      "path": "held-positive-m2-w2-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e1-run.log",
+      "path": "held-positive-m2-w2-s2-e1-run.log",
+      "bytes": 874,
+      "sha256": "889afa5a1c60761864378c1528727c342013259c6d2f75181e6cb351153d9aaa"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e0-build.log",
+      "path": "held-positive-m2-w2-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e0-run.log",
+      "path": "held-positive-m2-w2-s4-e0-run.log",
+      "bytes": 874,
+      "sha256": "1ff754336abe9872ddcd582add1ea1930e17ac61073347913d2d74b7bf15eb3d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e1-build.log",
+      "path": "held-positive-m2-w2-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e1-run.log",
+      "path": "held-positive-m2-w2-s4-e1-run.log",
+      "bytes": 874,
+      "sha256": "7832ce8daf87d7f47255db6f13d01a7e6902682eb21f7d00f752316966125ecf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e0-build.log",
+      "path": "held-positive-m2-w2-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e0-run.log",
+      "path": "held-positive-m2-w2-s8-e0-run.log",
+      "bytes": 874,
+      "sha256": "7617ffa7698b212997ef4dbfe7826283ce2ea00312c04050ef38053ba42e946d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e1-build.log",
+      "path": "held-positive-m2-w2-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e1-run.log",
+      "path": "held-positive-m2-w2-s8-e1-run.log",
+      "bytes": 874,
+      "sha256": "621981acbc36ceee3da3f82d05938059ac6077fd30b57a9e7ccbb13631c83923"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e0-build.log",
+      "path": "held-positive-m4-w1-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e0-run.log",
+      "path": "held-positive-m4-w1-s2-e0-run.log",
+      "bytes": 867,
+      "sha256": "c3f87123cc37ba9804c45d32ce1cbf3a1be2d3199aaa14a494914f1e454d5a10"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e1-build.log",
+      "path": "held-positive-m4-w1-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e1-run.log",
+      "path": "held-positive-m4-w1-s2-e1-run.log",
+      "bytes": 867,
+      "sha256": "07c10852b1c3d546338e72d6c4edd8ee9e9402a3e0e43ee13e662b2bdf2c9a4d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e0-build.log",
+      "path": "held-positive-m4-w1-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e0-run.log",
+      "path": "held-positive-m4-w1-s4-e0-run.log",
+      "bytes": 867,
+      "sha256": "13c3ee4dc7876d1fb057c77746f8438579f783f1ee66fc35d88b7fdb308e05e2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e1-build.log",
+      "path": "held-positive-m4-w1-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e1-run.log",
+      "path": "held-positive-m4-w1-s4-e1-run.log",
+      "bytes": 867,
+      "sha256": "5094fe2328384f73c400fecd7cffcb63646a4afa311235fe116efe80bd770101"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e0-build.log",
+      "path": "held-positive-m4-w1-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e0-run.log",
+      "path": "held-positive-m4-w1-s8-e0-run.log",
+      "bytes": 867,
+      "sha256": "6bdfa288e23236c9d81e871790e35b73dc63eb80bfedaafb53e873551c08dbc5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e1-build.log",
+      "path": "held-positive-m4-w1-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e1-run.log",
+      "path": "held-positive-m4-w1-s8-e1-run.log",
+      "bytes": 867,
+      "sha256": "692f9a6da7623cf1aeceb6535cda82ce265fb2e5737eef8e66a8c75d721c9ce6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e0-build.log",
+      "path": "held-positive-m4-w2-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e0-run.log",
+      "path": "held-positive-m4-w2-s2-e0-run.log",
+      "bytes": 874,
+      "sha256": "8a1a58f57685ecc9e1d70f3259782b990fb045dfe8407434433d29eb3e810e53"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e1-build.log",
+      "path": "held-positive-m4-w2-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e1-run.log",
+      "path": "held-positive-m4-w2-s2-e1-run.log",
+      "bytes": 874,
+      "sha256": "889afa5a1c60761864378c1528727c342013259c6d2f75181e6cb351153d9aaa"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e0-build.log",
+      "path": "held-positive-m4-w2-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e0-run.log",
+      "path": "held-positive-m4-w2-s4-e0-run.log",
+      "bytes": 874,
+      "sha256": "1ff754336abe9872ddcd582add1ea1930e17ac61073347913d2d74b7bf15eb3d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e1-build.log",
+      "path": "held-positive-m4-w2-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e1-run.log",
+      "path": "held-positive-m4-w2-s4-e1-run.log",
+      "bytes": 874,
+      "sha256": "7832ce8daf87d7f47255db6f13d01a7e6902682eb21f7d00f752316966125ecf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e0-build.log",
+      "path": "held-positive-m4-w2-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e0-run.log",
+      "path": "held-positive-m4-w2-s8-e0-run.log",
+      "bytes": 874,
+      "sha256": "7617ffa7698b212997ef4dbfe7826283ce2ea00312c04050ef38053ba42e946d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e1-build.log",
+      "path": "held-positive-m4-w2-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e1-run.log",
+      "path": "held-positive-m4-w2-s8-e1-run.log",
+      "bytes": 874,
+      "sha256": "621981acbc36ceee3da3f82d05938059ac6077fd30b57a9e7ccbb13631c83923"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+      "path": "missing-error.v",
+      "bytes": 61177,
+      "sha256": "87e803eff36c4dcd3e94ce0f3343b0197831df3eddf994442c5bb7916519ce1b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e0-build.log",
+      "path": "new-negative-m2-w1-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e0-run.log",
+      "path": "new-negative-m2-w1-s2-e0-run.log",
+      "bytes": 1224,
+      "sha256": "be1760d98b13d5c231598e6f11ce3528b827765800a71ded6f099fc5d60fbe4b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e1-build.log",
+      "path": "new-negative-m2-w1-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e1-run.log",
+      "path": "new-negative-m2-w1-s2-e1-run.log",
+      "bytes": 1172,
+      "sha256": "76e3e52d4742e0e19769eaacb92e6c8f55a4a588e5ec4a4af83f5a401fa0c330"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e0-build.log",
+      "path": "new-negative-m2-w1-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e0-run.log",
+      "path": "new-negative-m2-w1-s4-e0-run.log",
+      "bytes": 1224,
+      "sha256": "b4e6a307e50064f724cb063e95c5d80c9640d1c9d0800f6c301f76c9801ac907"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e1-build.log",
+      "path": "new-negative-m2-w1-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e1-run.log",
+      "path": "new-negative-m2-w1-s4-e1-run.log",
+      "bytes": 1172,
+      "sha256": "25b66fea319432da8d0a7112a93cc0b8576e51a37622681fdf71e830e1505d7e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e0-build.log",
+      "path": "new-negative-m2-w1-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e0-run.log",
+      "path": "new-negative-m2-w1-s8-e0-run.log",
+      "bytes": 1224,
+      "sha256": "419da465667d5f23af06c0b4b3708018c4f54b57de5ba6269d176976fcbf56bb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e1-build.log",
+      "path": "new-negative-m2-w1-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e1-run.log",
+      "path": "new-negative-m2-w1-s8-e1-run.log",
+      "bytes": 1172,
+      "sha256": "f8903bdc50fe5e72d444f2ca20d4cc8cf7142b49f51712f1bf98d96c79e3bb96"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e0-build.log",
+      "path": "new-negative-m2-w2-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e0-run.log",
+      "path": "new-negative-m2-w2-s2-e0-run.log",
+      "bytes": 1232,
+      "sha256": "27c2ba2eb0e6d04ca386d2b29cc2f85e3fe8996f3b8764ece57b7f2dbe29505d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e1-build.log",
+      "path": "new-negative-m2-w2-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e1-run.log",
+      "path": "new-negative-m2-w2-s2-e1-run.log",
+      "bytes": 1180,
+      "sha256": "4d108cc0889848cf9d996d05a1c70173a14729542724355b6bef960b3a8d61f8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e0-build.log",
+      "path": "new-negative-m2-w2-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e0-run.log",
+      "path": "new-negative-m2-w2-s4-e0-run.log",
+      "bytes": 1232,
+      "sha256": "a5f950416322859a1b7cc8a7011696606c084b930040263c895847a4f2024949"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e1-build.log",
+      "path": "new-negative-m2-w2-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e1-run.log",
+      "path": "new-negative-m2-w2-s4-e1-run.log",
+      "bytes": 1180,
+      "sha256": "d3e190163c91b8dcc2d56404e7cc94c148e219ad37a61a1125dfd4ab60ee37a9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e0-build.log",
+      "path": "new-negative-m2-w2-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e0-run.log",
+      "path": "new-negative-m2-w2-s8-e0-run.log",
+      "bytes": 1232,
+      "sha256": "3a4007fe2c8cc4535de7b1b1f5edab9d6c1be250f4cd261775f7853944e1990d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e1-build.log",
+      "path": "new-negative-m2-w2-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e1-run.log",
+      "path": "new-negative-m2-w2-s8-e1-run.log",
+      "bytes": 1180,
+      "sha256": "4e68d3047340e0ed7971664ee74acc7e4a6ac1d43d29e4f6d0afc26b9264fcc6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e0-build.log",
+      "path": "new-negative-m4-w1-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e0-run.log",
+      "path": "new-negative-m4-w1-s2-e0-run.log",
+      "bytes": 1224,
+      "sha256": "be1760d98b13d5c231598e6f11ce3528b827765800a71ded6f099fc5d60fbe4b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e1-build.log",
+      "path": "new-negative-m4-w1-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e1-run.log",
+      "path": "new-negative-m4-w1-s2-e1-run.log",
+      "bytes": 1172,
+      "sha256": "76e3e52d4742e0e19769eaacb92e6c8f55a4a588e5ec4a4af83f5a401fa0c330"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e0-build.log",
+      "path": "new-negative-m4-w1-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e0-run.log",
+      "path": "new-negative-m4-w1-s4-e0-run.log",
+      "bytes": 1224,
+      "sha256": "b4e6a307e50064f724cb063e95c5d80c9640d1c9d0800f6c301f76c9801ac907"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e1-build.log",
+      "path": "new-negative-m4-w1-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e1-run.log",
+      "path": "new-negative-m4-w1-s4-e1-run.log",
+      "bytes": 1172,
+      "sha256": "25b66fea319432da8d0a7112a93cc0b8576e51a37622681fdf71e830e1505d7e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e0-build.log",
+      "path": "new-negative-m4-w1-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e0-run.log",
+      "path": "new-negative-m4-w1-s8-e0-run.log",
+      "bytes": 1224,
+      "sha256": "419da465667d5f23af06c0b4b3708018c4f54b57de5ba6269d176976fcbf56bb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e1-build.log",
+      "path": "new-negative-m4-w1-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e1-run.log",
+      "path": "new-negative-m4-w1-s8-e1-run.log",
+      "bytes": 1172,
+      "sha256": "f8903bdc50fe5e72d444f2ca20d4cc8cf7142b49f51712f1bf98d96c79e3bb96"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e0-build.log",
+      "path": "new-negative-m4-w2-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e0-run.log",
+      "path": "new-negative-m4-w2-s2-e0-run.log",
+      "bytes": 1232,
+      "sha256": "27c2ba2eb0e6d04ca386d2b29cc2f85e3fe8996f3b8764ece57b7f2dbe29505d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e1-build.log",
+      "path": "new-negative-m4-w2-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e1-run.log",
+      "path": "new-negative-m4-w2-s2-e1-run.log",
+      "bytes": 1180,
+      "sha256": "4d108cc0889848cf9d996d05a1c70173a14729542724355b6bef960b3a8d61f8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e0-build.log",
+      "path": "new-negative-m4-w2-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e0-run.log",
+      "path": "new-negative-m4-w2-s4-e0-run.log",
+      "bytes": 1232,
+      "sha256": "a5f950416322859a1b7cc8a7011696606c084b930040263c895847a4f2024949"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e1-build.log",
+      "path": "new-negative-m4-w2-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e1-run.log",
+      "path": "new-negative-m4-w2-s4-e1-run.log",
+      "bytes": 1180,
+      "sha256": "d3e190163c91b8dcc2d56404e7cc94c148e219ad37a61a1125dfd4ab60ee37a9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e0-build.log",
+      "path": "new-negative-m4-w2-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e0-run.log",
+      "path": "new-negative-m4-w2-s8-e0-run.log",
+      "bytes": 1232,
+      "sha256": "3a4007fe2c8cc4535de7b1b1f5edab9d6c1be250f4cd261775f7853944e1990d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e1-build.log",
+      "path": "new-negative-m4-w2-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e1-run.log",
+      "path": "new-negative-m4-w2-s8-e1-run.log",
+      "bytes": 1180,
+      "sha256": "4e68d3047340e0ed7971664ee74acc7e4a6ac1d43d29e4f6d0afc26b9264fcc6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e0-build.log",
+      "path": "new-positive-m2-w1-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e0-run.log",
+      "path": "new-positive-m2-w1-s2-e0-run.log",
+      "bytes": 946,
+      "sha256": "ffd51c487bd64b33e3f2dbbeab570d4a392126d41464442d7ba54a3b3c5dd1ee"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e1-build.log",
+      "path": "new-positive-m2-w1-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e1-run.log",
+      "path": "new-positive-m2-w1-s2-e1-run.log",
+      "bytes": 946,
+      "sha256": "8809821cfd0bc3810879de3822bf5bba5afb12b8ae93a78e3638a82a80f73a82"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e0-build.log",
+      "path": "new-positive-m2-w1-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e0-run.log",
+      "path": "new-positive-m2-w1-s4-e0-run.log",
+      "bytes": 946,
+      "sha256": "ada5f8f65a651a973b8d38c5e3bcc4d72baaa1baa6411e29a9b5bbaee8429e1b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e1-build.log",
+      "path": "new-positive-m2-w1-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e1-run.log",
+      "path": "new-positive-m2-w1-s4-e1-run.log",
+      "bytes": 946,
+      "sha256": "2576876a97df09162d33f5d54178d9da8c5a9bff1ba69dda738a8811f50bbb48"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e0-build.log",
+      "path": "new-positive-m2-w1-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e0-run.log",
+      "path": "new-positive-m2-w1-s8-e0-run.log",
+      "bytes": 946,
+      "sha256": "932e897c52f98b5cc61b1bccfb77769b20ad480fd39c49016195bfebe2bc155e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e1-build.log",
+      "path": "new-positive-m2-w1-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e1-run.log",
+      "path": "new-positive-m2-w1-s8-e1-run.log",
+      "bytes": 946,
+      "sha256": "1ab62aa5384d9146313a17647dd30b1ae6671d86bfb713ee03acea6cd58abfb0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e0-build.log",
+      "path": "new-positive-m2-w2-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e0-run.log",
+      "path": "new-positive-m2-w2-s2-e0-run.log",
+      "bytes": 953,
+      "sha256": "d8a5c99c3796ee50a5e1df0b62c81947ad13941097511728f37649607dbe5ff9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e1-build.log",
+      "path": "new-positive-m2-w2-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e1-run.log",
+      "path": "new-positive-m2-w2-s2-e1-run.log",
+      "bytes": 953,
+      "sha256": "81598ec891036e2ca6582881b9cb7569af6560239357ec93d1f72e067ebaaf1c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e0-build.log",
+      "path": "new-positive-m2-w2-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e0-run.log",
+      "path": "new-positive-m2-w2-s4-e0-run.log",
+      "bytes": 953,
+      "sha256": "ed8bc5d64b21920264630adc500fae45c8ba77b6d08bef3df7b7ca7e6ac43985"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e1-build.log",
+      "path": "new-positive-m2-w2-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e1-run.log",
+      "path": "new-positive-m2-w2-s4-e1-run.log",
+      "bytes": 953,
+      "sha256": "ffc1c6256fac5aadfd3094b84946b4779c55df448b579d65f95b5c176e6eb3ce"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e0-build.log",
+      "path": "new-positive-m2-w2-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e0-run.log",
+      "path": "new-positive-m2-w2-s8-e0-run.log",
+      "bytes": 953,
+      "sha256": "6d443137ba3adbb448420d391c0b4d31bf0413ae25b46b509effab120b61d423"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e1-build.log",
+      "path": "new-positive-m2-w2-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e1-run.log",
+      "path": "new-positive-m2-w2-s8-e1-run.log",
+      "bytes": 953,
+      "sha256": "f9d026b11167a999c86c731bb2e6514761e2760e2c8330ac8755081205cf8d29"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e0-build.log",
+      "path": "new-positive-m4-w1-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e0-run.log",
+      "path": "new-positive-m4-w1-s2-e0-run.log",
+      "bytes": 946,
+      "sha256": "ffd51c487bd64b33e3f2dbbeab570d4a392126d41464442d7ba54a3b3c5dd1ee"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e1-build.log",
+      "path": "new-positive-m4-w1-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e1-run.log",
+      "path": "new-positive-m4-w1-s2-e1-run.log",
+      "bytes": 946,
+      "sha256": "8809821cfd0bc3810879de3822bf5bba5afb12b8ae93a78e3638a82a80f73a82"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e0-build.log",
+      "path": "new-positive-m4-w1-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e0-run.log",
+      "path": "new-positive-m4-w1-s4-e0-run.log",
+      "bytes": 946,
+      "sha256": "ada5f8f65a651a973b8d38c5e3bcc4d72baaa1baa6411e29a9b5bbaee8429e1b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e1-build.log",
+      "path": "new-positive-m4-w1-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e1-run.log",
+      "path": "new-positive-m4-w1-s4-e1-run.log",
+      "bytes": 946,
+      "sha256": "2576876a97df09162d33f5d54178d9da8c5a9bff1ba69dda738a8811f50bbb48"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e0-build.log",
+      "path": "new-positive-m4-w1-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e0-run.log",
+      "path": "new-positive-m4-w1-s8-e0-run.log",
+      "bytes": 946,
+      "sha256": "932e897c52f98b5cc61b1bccfb77769b20ad480fd39c49016195bfebe2bc155e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e1-build.log",
+      "path": "new-positive-m4-w1-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e1-run.log",
+      "path": "new-positive-m4-w1-s8-e1-run.log",
+      "bytes": 946,
+      "sha256": "1ab62aa5384d9146313a17647dd30b1ae6671d86bfb713ee03acea6cd58abfb0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e0-build.log",
+      "path": "new-positive-m4-w2-s2-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e0-run.log",
+      "path": "new-positive-m4-w2-s2-e0-run.log",
+      "bytes": 953,
+      "sha256": "d8a5c99c3796ee50a5e1df0b62c81947ad13941097511728f37649607dbe5ff9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e1-build.log",
+      "path": "new-positive-m4-w2-s2-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e1-run.log",
+      "path": "new-positive-m4-w2-s2-e1-run.log",
+      "bytes": 953,
+      "sha256": "81598ec891036e2ca6582881b9cb7569af6560239357ec93d1f72e067ebaaf1c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e0-build.log",
+      "path": "new-positive-m4-w2-s4-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e0-run.log",
+      "path": "new-positive-m4-w2-s4-e0-run.log",
+      "bytes": 953,
+      "sha256": "ed8bc5d64b21920264630adc500fae45c8ba77b6d08bef3df7b7ca7e6ac43985"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e1-build.log",
+      "path": "new-positive-m4-w2-s4-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e1-run.log",
+      "path": "new-positive-m4-w2-s4-e1-run.log",
+      "bytes": 953,
+      "sha256": "ffc1c6256fac5aadfd3094b84946b4779c55df448b579d65f95b5c176e6eb3ce"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e0-build.log",
+      "path": "new-positive-m4-w2-s8-e0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e0-run.log",
+      "path": "new-positive-m4-w2-s8-e0-run.log",
+      "bytes": 953,
+      "sha256": "6d443137ba3adbb448420d391c0b4d31bf0413ae25b46b509effab120b61d423"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e1-build.log",
+      "path": "new-positive-m4-w2-s8-e1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e1-run.log",
+      "path": "new-positive-m4-w2-s8-e1-run.log",
+      "bytes": 953,
+      "sha256": "f9d026b11167a999c86c731bb2e6514761e2760e2c8330ac8755081205cf8d29"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+      "path": "old-s1-valid.v",
+      "bytes": 61223,
+      "sha256": "3efb5ab950bba4b63f5efb16689ce87392623dcf76c126d4a426c1485f281437"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/results.json",
+      "path": "results.json",
+      "bytes": 185444,
+      "sha256": "a06f6a2a29fd8e171d990219653dc9e4a6ed3ee10d508bf3b9e15af39615f3cb"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e0",
+      "path": "held-negative-m2-w1-s2-e0",
+      "bytes": 236951,
+      "sha256": "2867a1f01591eaf1b50b80fbd298c0ed28d4bde12075e3e51fcd68b69b835385",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e1",
+      "path": "held-negative-m2-w1-s2-e1",
+      "bytes": 236951,
+      "sha256": "9891adbc2635585a8c23dcb47273c9b25a2f0743531e0817bb6ce94100cd5bac",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e0",
+      "path": "held-negative-m2-w1-s4-e0",
+      "bytes": 253906,
+      "sha256": "d06d273ebdd2ff0427980ec6ede43922e9dd902a6cce3dc1d559a1293118a4b3",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e1",
+      "path": "held-negative-m2-w1-s4-e1",
+      "bytes": 253906,
+      "sha256": "f2ab42dcfe81a5efc22c8ef0b4879fd1d57b2f216100073496ee83d0f675873a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e0",
+      "path": "held-negative-m2-w1-s8-e0",
+      "bytes": 273906,
+      "sha256": "2069cd2be41b6b2162d5d25bbee8820fa9b715920c53e90f48c5e3620947bc0d",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e1",
+      "path": "held-negative-m2-w1-s8-e1",
+      "bytes": 273906,
+      "sha256": "02dbe6a35a8ce74e1819878ef79676fea9026a33a1888db626e50f3e1f4b0023",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e0",
+      "path": "held-negative-m2-w2-s2-e0",
+      "bytes": 246538,
+      "sha256": "a2cd62fd7d964d0196550067232c080fdb439d9e1fb1e8bdc610a8fe90146993",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e1",
+      "path": "held-negative-m2-w2-s2-e1",
+      "bytes": 246538,
+      "sha256": "75c41b29ba97196b5894ed4ca1484b4bd4b458f99f716466740949155c9e5dd3",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e0",
+      "path": "held-negative-m2-w2-s4-e0",
+      "bytes": 279330,
+      "sha256": "4acc437f0e403120f0c2118a9d554bffdc6aa147e0ccd01eeb53451589cf7e22",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e1",
+      "path": "held-negative-m2-w2-s4-e1",
+      "bytes": 279330,
+      "sha256": "569a773a65b0549adac4500e909d30515c4cfe3ffd38657b1b3826b84af5d6f0",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e0",
+      "path": "held-negative-m2-w2-s8-e0",
+      "bytes": 319368,
+      "sha256": "657a06468154dea5eac04cd028296a20a684078ed4fe6a5e848824d66ad14fd8",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e1",
+      "path": "held-negative-m2-w2-s8-e1",
+      "bytes": 319368,
+      "sha256": "7018c285e9f3a574de117b5f4199211306b539ac2b267774266bbb34dc40e38d",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e0",
+      "path": "held-negative-m4-w1-s2-e0",
+      "bytes": 243274,
+      "sha256": "9a420e18b1ddb1ecec5b1de78065950d9a2dce649d2a57e6ab33b2b5600808c0",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e1",
+      "path": "held-negative-m4-w1-s2-e1",
+      "bytes": 243274,
+      "sha256": "4605abcaf833c248bd1f5e59e82ed06bf7fb2336e69f46ecc0aedd159d099f96",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e0",
+      "path": "held-negative-m4-w1-s4-e0",
+      "bytes": 260233,
+      "sha256": "af911b3b4c0d6b02632374f6e0c6683a53e9eeea5b1b56118b6e854f7a6354c8",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e1",
+      "path": "held-negative-m4-w1-s4-e1",
+      "bytes": 260233,
+      "sha256": "8aceeb6b48c7a4643db0812d07c04b5229b88e346758983261cf946297f2f150",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e0",
+      "path": "held-negative-m4-w1-s8-e0",
+      "bytes": 280232,
+      "sha256": "052c6e2ae81fef8ef278173c106b2169d71b9f50bd112ef8a4b298944f3bea3c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e1",
+      "path": "held-negative-m4-w1-s8-e1",
+      "bytes": 280232,
+      "sha256": "4069750bf73bef37facbe4fd9ebc20aecd843bd1e044d3900347ce9ebccc395f",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e0",
+      "path": "held-negative-m4-w2-s2-e0",
+      "bytes": 252861,
+      "sha256": "cc008e219f961022d59bc6f3ce58137d9630f16bf9702a8e8b2a874c4d9c5b74",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e1",
+      "path": "held-negative-m4-w2-s2-e1",
+      "bytes": 252861,
+      "sha256": "c593091ce36ba57b70beb42e7ad7e49d26354200bcd2f4c0ca9738a09a0c6c3b",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e0",
+      "path": "held-negative-m4-w2-s4-e0",
+      "bytes": 285656,
+      "sha256": "76855b54fb141de6bec80f42c249f00d6fbaf129239cf51b855480bd430aa5c5",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e1",
+      "path": "held-negative-m4-w2-s4-e1",
+      "bytes": 285656,
+      "sha256": "d4faf1bbfcce2c6ba0e3b6ef5075b9eab31022f34daf8fe8163c98fad2f1f1c4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e0",
+      "path": "held-negative-m4-w2-s8-e0",
+      "bytes": 325700,
+      "sha256": "edd2ae79aa726f842db716a19ba334b80b0b251dde44d9ae043c7a410fd69499",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e1",
+      "path": "held-negative-m4-w2-s8-e1",
+      "bytes": 325700,
+      "sha256": "46cc635b2db0172a676c59c8174892d949bbee074e4f3146634bd1204683c524",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e0",
+      "path": "held-positive-m2-w1-s2-e0",
+      "bytes": 237185,
+      "sha256": "ceb01586e3e63c5cf748acf5ccddcd69df77424a9be6c39d50e78e58e9f5eaa9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e1",
+      "path": "held-positive-m2-w1-s2-e1",
+      "bytes": 237185,
+      "sha256": "c5eb5188f544a6309f8bec7bc14769ae28e6fe6dce3cb59aa9daa9864735649a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e0",
+      "path": "held-positive-m2-w1-s4-e0",
+      "bytes": 254140,
+      "sha256": "c3ebf11868409271e93dc91ad095ed0d7e418370982df1a23d0433130044a972",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e1",
+      "path": "held-positive-m2-w1-s4-e1",
+      "bytes": 254140,
+      "sha256": "6d66b432fde8a0121b1ae2edac597cdedcd63c6b2bb0642c567250e7755154f3",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e0",
+      "path": "held-positive-m2-w1-s8-e0",
+      "bytes": 274140,
+      "sha256": "58611253c705c9dee5e9d0b1492c9ae1f6bb8a2bae8e41fe3a2512cba3fb49ca",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e1",
+      "path": "held-positive-m2-w1-s8-e1",
+      "bytes": 274140,
+      "sha256": "f613555bf45e191cbdc1404f3f190f555593ad3009a57f6fb7449830e9a773b9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e0",
+      "path": "held-positive-m2-w2-s2-e0",
+      "bytes": 246772,
+      "sha256": "2f976061bd0bdcf88c8e41f6db6ec7d73c5b7ceb87109556216048f1c49e9715",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e1",
+      "path": "held-positive-m2-w2-s2-e1",
+      "bytes": 246772,
+      "sha256": "6e534260ffe7c860af74fe891eb4b3c308bb7c7170140b36c47708878b4c4b9b",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e0",
+      "path": "held-positive-m2-w2-s4-e0",
+      "bytes": 279564,
+      "sha256": "098f8b1762cfb6b0481a2cbda1d44b0793e19b27f0a948f941fe729432be8580",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e1",
+      "path": "held-positive-m2-w2-s4-e1",
+      "bytes": 279564,
+      "sha256": "8b01ddc3d1fdfa58ec9705b6b1ac57f18bc6f34b9618704206c4132cbfb9fc4e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e0",
+      "path": "held-positive-m2-w2-s8-e0",
+      "bytes": 319602,
+      "sha256": "b596ab14b6eb781c616ea493b2443813c6d31777eca0f810ee6207686a58f6bc",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e1",
+      "path": "held-positive-m2-w2-s8-e1",
+      "bytes": 319602,
+      "sha256": "f2ccf9d1ef6d409c74a05d782c80a20ddec310c6bf16842782a666c517a9a53c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e0",
+      "path": "held-positive-m4-w1-s2-e0",
+      "bytes": 243508,
+      "sha256": "1117d4ee6d6b250cd6e36468d2300e79826c3fcf2ec44ed9d3e42a7cd3add90e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e1",
+      "path": "held-positive-m4-w1-s2-e1",
+      "bytes": 243508,
+      "sha256": "d0bb1de85f5df6ef8d074bef94d60cfc0bd0b1c90ca2280c8a5058f6020b871c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e0",
+      "path": "held-positive-m4-w1-s4-e0",
+      "bytes": 260467,
+      "sha256": "8f460f7a19dc5c3e90b6df87cfcaa0d14a3ee1da7b65795cc08ecdbe2948fd92",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e1",
+      "path": "held-positive-m4-w1-s4-e1",
+      "bytes": 260467,
+      "sha256": "549969490ff77aad87a8275ec715f314f6587d489700459cddc96c334c35ab82",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e0",
+      "path": "held-positive-m4-w1-s8-e0",
+      "bytes": 280466,
+      "sha256": "6cd25102ab8322bf7dcdea23da0f78e03b084e7c0331d4800a728c47be7b7736",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e1",
+      "path": "held-positive-m4-w1-s8-e1",
+      "bytes": 280466,
+      "sha256": "d405ecb72b6a8a253b817f232205659b53d120d4a58e6fa2d90fee175e22b106",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e0",
+      "path": "held-positive-m4-w2-s2-e0",
+      "bytes": 253095,
+      "sha256": "aeb279388247bf4a9c5c338df46f8357033b6dc1ac841feb66e178e0699240e6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e1",
+      "path": "held-positive-m4-w2-s2-e1",
+      "bytes": 253095,
+      "sha256": "0d3b0297f82b880f2598efc3d8f1a14956509f0d0cdbe76fa5f9b6db9ae78747",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e0",
+      "path": "held-positive-m4-w2-s4-e0",
+      "bytes": 285890,
+      "sha256": "2167f3439bb40271c2a1dd7b949446c8f493ae2a08d771f6f8f5a3deffa2eea6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e1",
+      "path": "held-positive-m4-w2-s4-e1",
+      "bytes": 285890,
+      "sha256": "8cf3f6b7967ab87b0224ee1b2ff81af29a6d6d328dcc203bc97b4fb656d47020",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e0",
+      "path": "held-positive-m4-w2-s8-e0",
+      "bytes": 325934,
+      "sha256": "84b5b8ce24a1afd8a9872afb93ccb525fe443117917f63c85a24351ab15184de",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e1",
+      "path": "held-positive-m4-w2-s8-e1",
+      "bytes": 325934,
+      "sha256": "b203f37dd9dcc1a97bf6b0e33bb31c4c5f102489902788cce5359b4284869cd1",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e0",
+      "path": "new-negative-m2-w1-s2-e0",
+      "bytes": 248070,
+      "sha256": "c22364668531ece6288895a5dd0b7e589cdccbb164320671f9867cfe98f9310d",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e1",
+      "path": "new-negative-m2-w1-s2-e1",
+      "bytes": 248070,
+      "sha256": "ae4577172274851c433d829a5bd26299c8d96364bb5b23e6ed251d4fb6006e31",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e0",
+      "path": "new-negative-m2-w1-s4-e0",
+      "bytes": 264842,
+      "sha256": "3ebd36b3df6b5ceabdb3d29fc6c266c177461175edf9a50f6211c3cdbc41aa2c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e1",
+      "path": "new-negative-m2-w1-s4-e1",
+      "bytes": 264842,
+      "sha256": "b7817f2a5668966e76b0d0b2ea13b4de62b84e3b2c14ec09b9508472fbdaef47",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e0",
+      "path": "new-negative-m2-w1-s8-e0",
+      "bytes": 284844,
+      "sha256": "8e6669cb2ae9534053358c6f64c4efbbecf84d4f0a556c3481a4f4b1e249f57c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e1",
+      "path": "new-negative-m2-w1-s8-e1",
+      "bytes": 284844,
+      "sha256": "e5c0586ee055d999a77666296ece5a4e8083c00575a6176acf0b9bd00f99a5dd",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e0",
+      "path": "new-negative-m2-w2-s2-e0",
+      "bytes": 257657,
+      "sha256": "db099c89dd4533fdfea268abf8bbfd4fe7417889ab3f280c17bf3986d65993fa",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e1",
+      "path": "new-negative-m2-w2-s2-e1",
+      "bytes": 257657,
+      "sha256": "bbeba66960870420b39b195d1dffbb0754f4475c0ce82b4931160450e0ae78fb",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e0",
+      "path": "new-negative-m2-w2-s4-e0",
+      "bytes": 290268,
+      "sha256": "e32909e86b9adca503e726a83440c2612361de9b6808809fc2da6e44d4b9f8f7",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e1",
+      "path": "new-negative-m2-w2-s4-e1",
+      "bytes": 290268,
+      "sha256": "77f6fa2eb8c90854a301c09880724083ba038acbc9d2ae7b3a6475478f802fa2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e0",
+      "path": "new-negative-m2-w2-s8-e0",
+      "bytes": 330306,
+      "sha256": "d7951b11c4ffc814fb35ee5d8cf8c50e769cd2617fe4581a796199316707268d",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e1",
+      "path": "new-negative-m2-w2-s8-e1",
+      "bytes": 330306,
+      "sha256": "84bc1ad415d6694f006eea2f8f666bfa27635f002b9b1f0b5b9862ecc0e3b533",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e0",
+      "path": "new-negative-m4-w1-s2-e0",
+      "bytes": 254393,
+      "sha256": "856f5946219d62ff8d80da6dd8dfcc2484fb841986edf9cbde5fc2ed8f0f48df",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e1",
+      "path": "new-negative-m4-w1-s2-e1",
+      "bytes": 254393,
+      "sha256": "a17acadff48fb5164361a7e57c0a1db963303ba012dbd9f2ef7deee1b50cec30",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e0",
+      "path": "new-negative-m4-w1-s4-e0",
+      "bytes": 271169,
+      "sha256": "c92f8b3c7eeba87cec22bddf192072d83e85c212b48991f40a9b92358d86291d",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e1",
+      "path": "new-negative-m4-w1-s4-e1",
+      "bytes": 271169,
+      "sha256": "a4583a8d731e3386b5685392978fff869e3c8527cf46edcfd92939822d2146cd",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e0",
+      "path": "new-negative-m4-w1-s8-e0",
+      "bytes": 291170,
+      "sha256": "dd208babf421130286dee7faad37d51d59bd8e51c8f9826582b62f280191408c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e1",
+      "path": "new-negative-m4-w1-s8-e1",
+      "bytes": 291170,
+      "sha256": "244784544db1ad2f1271b9eb07a3588e62bc553eb517bb986696b73110ed01cc",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e0",
+      "path": "new-negative-m4-w2-s2-e0",
+      "bytes": 263980,
+      "sha256": "f55942857291ef8d80c038d90dbb0ef33b3ce063b61ca04ff4d810fc425e4751",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e1",
+      "path": "new-negative-m4-w2-s2-e1",
+      "bytes": 263980,
+      "sha256": "59c7830dd6d01d2d391a741f3873571808e8870489d49c051e90db8d4dd8f273",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e0",
+      "path": "new-negative-m4-w2-s4-e0",
+      "bytes": 296594,
+      "sha256": "9eabbf86fac7827d7fb5888e61d8191b2518df0a56c3623af8aafad01573b604",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e1",
+      "path": "new-negative-m4-w2-s4-e1",
+      "bytes": 296594,
+      "sha256": "c0aaa624b3032c4716c6d2784b18a719110bb3d82ce8b7bf739a9dd4db2c85d2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e0",
+      "path": "new-negative-m4-w2-s8-e0",
+      "bytes": 336638,
+      "sha256": "147b51d5ca740572cdb79018fe6471cfd8c29fcf7509909a98c7dea719bc32a6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e1",
+      "path": "new-negative-m4-w2-s8-e1",
+      "bytes": 336638,
+      "sha256": "7d388f8737f1dc961b81f3ee0c241922cbad8d429af888bfe817b74c87b74181",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e0",
+      "path": "new-positive-m2-w1-s2-e0",
+      "bytes": 247902,
+      "sha256": "ee7c450e2937a42e6e85cbd35b12b77100cd697b4a945ad998f1c2d5d864520b",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e1",
+      "path": "new-positive-m2-w1-s2-e1",
+      "bytes": 247902,
+      "sha256": "8fa1a23434b6cf7d7ab6cbaa956603fa469fa4f4ca865fea609b43269440056b",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e0",
+      "path": "new-positive-m2-w1-s4-e0",
+      "bytes": 264855,
+      "sha256": "2b9e6b26f70c852a965b546405020d93b2929c5d6faf7651c57a3237c2011107",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e1",
+      "path": "new-positive-m2-w1-s4-e1",
+      "bytes": 264855,
+      "sha256": "501ee9a349f978073a0cf55cfbe424fbf01e3d546b03daaab89057822c179657",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e0",
+      "path": "new-positive-m2-w1-s8-e0",
+      "bytes": 284857,
+      "sha256": "5a3d7b39e69d668108f5b179db1478b9d381aae5f5eefd78d1c95871f931bfeb",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e1",
+      "path": "new-positive-m2-w1-s8-e1",
+      "bytes": 284857,
+      "sha256": "d90d896f105e6233f71b713cfe0a2006af44463292235c1e294587298e7d787e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e0",
+      "path": "new-positive-m2-w2-s2-e0",
+      "bytes": 257489,
+      "sha256": "9d4a019f4f5238daa74457f9a1f0889a725ad1572c6712414d5a4025ff473ee9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e1",
+      "path": "new-positive-m2-w2-s2-e1",
+      "bytes": 257489,
+      "sha256": "9823bb2afd3877aeda5cf4556f880351064d8bf0f29da397a22df22f232c1a3a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e0",
+      "path": "new-positive-m2-w2-s4-e0",
+      "bytes": 290281,
+      "sha256": "7e9e040fd809fcd6363b97bbde76a2803ee0ea755568b0f5a790788920d605ff",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e1",
+      "path": "new-positive-m2-w2-s4-e1",
+      "bytes": 290281,
+      "sha256": "552ddb6d8a58f48bf3c607d83ed13e88e4e08ff0e657460e1a66ea58ef9ae900",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e0",
+      "path": "new-positive-m2-w2-s8-e0",
+      "bytes": 330319,
+      "sha256": "efdc476f7eaf495cf9123076fd032cc70fa616d3715d7275512dc1938bd72d68",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e1",
+      "path": "new-positive-m2-w2-s8-e1",
+      "bytes": 330319,
+      "sha256": "4f8469fdf0cf116318b7c8946a9b0d53de6f796ced24bedb417cdb14550c12eb",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e0",
+      "path": "new-positive-m4-w1-s2-e0",
+      "bytes": 254225,
+      "sha256": "ae7f79e8421c56bcbf14d0910915de61fd6cb55d3f1c67997c2592230452d69c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e1",
+      "path": "new-positive-m4-w1-s2-e1",
+      "bytes": 254225,
+      "sha256": "8cc1801bdb5591b8009ef1aeb3aaef8316fe8826cb7e6640c90de169f65efcdd",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e0",
+      "path": "new-positive-m4-w1-s4-e0",
+      "bytes": 271182,
+      "sha256": "e86cd2819a8e0b8a484fee7774de93d1ebc826a6316bf4fc7b102702f7c19bcb",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e1",
+      "path": "new-positive-m4-w1-s4-e1",
+      "bytes": 271182,
+      "sha256": "a50c9b2ffe42f6a944fb3b5d2eac4b132f91c92847639c90232238d49c352626",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e0",
+      "path": "new-positive-m4-w1-s8-e0",
+      "bytes": 291183,
+      "sha256": "0459b92ed00f52b5e30ac76dbc91b1b44c9332fe6cba225a7b8d270ffba6fb44",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e1",
+      "path": "new-positive-m4-w1-s8-e1",
+      "bytes": 291183,
+      "sha256": "41d00ee0f1deea592c976b68e1ca6917723cf7d9cadffa0ca7660fa7c5e5c2b1",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e0",
+      "path": "new-positive-m4-w2-s2-e0",
+      "bytes": 263812,
+      "sha256": "4f9a5e3a8023865615fe11f01f0596e09c2bcceec76179ee88458fa09611c156",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e1",
+      "path": "new-positive-m4-w2-s2-e1",
+      "bytes": 263812,
+      "sha256": "4e881ef73c660ba9b9a4b1d6588782d4a90425307fd5f960aca681fda31ff49e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e0",
+      "path": "new-positive-m4-w2-s4-e0",
+      "bytes": 296607,
+      "sha256": "5daf0508676c5a3638fc79ad2640ca767ff6b6ce407ae0402cbed4aaf00003e6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e1",
+      "path": "new-positive-m4-w2-s4-e1",
+      "bytes": 296607,
+      "sha256": "5f8382c63551370b793006982649835de20d8abe3e251b0259523dc93e44cbc2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e0",
+      "path": "new-positive-m4-w2-s8-e0",
+      "bytes": 336651,
+      "sha256": "d900c6a05f999e9b415b7baf9fc3db234239ac9d16331949be05c4f38831edca",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e1",
+      "path": "new-positive-m4-w2-s8-e1",
+      "bytes": 336651,
+      "sha256": "86adc35cf69a2045087bf658f1d5a9c10ee3cc4949c2fb6373b9e5f24694bf9c",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/results.json",
+      "archive_path": "focused/stage4-error-replay/metadata/results.json",
+      "sha256": "a06f6a2a29fd8e171d990219653dc9e4a6ed3ee10d508bf3b9e15af39615f3cb"
+    }
+  ]
+}

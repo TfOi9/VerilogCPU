@@ -1,0 +1,91 @@
+{
+  "original_root": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration",
+  "status": "recorded_pass",
+  "scope": "Existing supported buffered completion integration checks",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage1-supported-integration/raw-evidence.tar.gz",
+    "sha256": "47b21ebf9bb8f5b56191a03cd7af4115c7b89a3315dcace48a8565b4c38ee7c5",
+    "bytes": 1100
+  },
+  "files": [
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-2x4-build.command.json",
+      "path": "integration-2x4-build.command.json",
+      "bytes": 757,
+      "sha256": "38f8d3d550b2fbd723f3028860f81d3f3479aa172830865ab19250c8c68b6740"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-2x4-build.log",
+      "path": "integration-2x4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-2x4-run.command.json",
+      "path": "integration-2x4-run.command.json",
+      "bytes": 175,
+      "sha256": "4a8b1653d901d099109fe63a7a0203f4f4372ad3d574f501783536e1f02d04ff"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-2x4-run.log",
+      "path": "integration-2x4-run.log",
+      "bytes": 52,
+      "sha256": "b5bc75cc7feec5042fef09fe5e98c32f53e979809b83b7c18fa48bef61459ba9"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-4x7-build.command.json",
+      "path": "integration-4x7-build.command.json",
+      "bytes": 757,
+      "sha256": "181eca3f53c42ce2c30581065e1518405d477017d6963129fb3beb868e216bf1"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-4x7-build.log",
+      "path": "integration-4x7-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-4x7-run.command.json",
+      "path": "integration-4x7-run.command.json",
+      "bytes": 175,
+      "sha256": "a0635b15cd0ec696712eeb90942f98af678c5aed7f399328497a372c55df45b7"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-4x7-run.log",
+      "path": "integration-4x7-run.log",
+      "bytes": 52,
+      "sha256": "1d31e504a07d73d19d76974aabebd63c87363d2a9c64aac777ae209649349b5a"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/results.json",
+      "path": "results.json",
+      "bytes": 1592,
+      "sha256": "8a5b64127b518875e1c51ef7e94cfafe6c143c85c8b8889882d1e3b14c37eba0"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-2x4.vvp",
+      "path": "integration-2x4.vvp",
+      "bytes": 1068749,
+      "sha256": "e3198ea9a31c69bbcbfa6c823ff6314656dac8403575f64d2b79120a80f2f165",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/integration-4x7.vvp",
+      "path": "integration-4x7.vvp",
+      "bytes": 2152789,
+      "sha256": "8c7359f0756b697cdf34701bb878ae772f0255ae909e448c65de7fb9775ca176",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/supported-integration/results.json",
+      "archive_path": "focused/stage1-supported-integration/metadata/results.json",
+      "sha256": "8a5b64127b518875e1c51ef7e94cfafe6c143c85c8b8889882d1e3b14c37eba0"
+    }
+  ]
+}

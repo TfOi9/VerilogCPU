@@ -1,0 +1,5 @@
+{
+  "exit_code": 124,
+  "timeout_seconds": 300,
+  "note": "Analysis-only pre-ABC reconstruction exceeded the initial timeout. Historical same-flow reconstruction needed 425 seconds. Original logs kept; retry runs in a fresh subdirectory with 900 seconds."
+}

@@ -1,0 +1,799 @@
+{
+  "completed": false,
+  "passed": false,
+  "tests": [
+    {
+      "name": "000-rv32_l1_data_cache_tb",
+      "params": {},
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_l1_data_cache_tb",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/000-rv32_l1_data_cache_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_main_memory.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_l1_data_cache_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.045883625047281384,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/000-rv32_l1_data_cache_tb-build.log",
+          "log_sha256": "83b291e001131407bc59abf6a65d6f3bd0b32050584c6a5837822948b861157f"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/000-rv32_l1_data_cache_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.8429376250132918,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/000-rv32_l1_data_cache_tb-run.log",
+          "log_sha256": "37047d74005f77739933e945de9a36bf522273ec10e61254f317935ce87b5d78"
+        }
+      ]
+    },
+    {
+      "name": "001-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 2,
+        "WAYS": 1,
+        "LATENCY": 1,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/001-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.041900791926309466,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/001-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/001-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.5590674579143524,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/001-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "0e8ef72c720c0a0588a0971d3d813ff6b78468e1c24061093329d8971757af3a"
+        }
+      ]
+    },
+    {
+      "name": "002-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 2,
+        "WAYS": 1,
+        "LATENCY": 31,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=31",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/002-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04693087516352534,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/002-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/002-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.0420308748725802,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/002-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "d3f78366076cbc201834b34570f3c46500860ba421bfbd3371110e4330c014ae"
+        }
+      ]
+    },
+    {
+      "name": "003-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 2,
+        "WAYS": 2,
+        "LATENCY": 1,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/003-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.05208329111337662,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/003-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/003-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.6446189170237631,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/003-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "acb4503a76dd98acbb45bfb426901510d13c00749fb0ee5420cb99e1d2c6897f"
+        }
+      ]
+    },
+    {
+      "name": "004-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 2,
+        "WAYS": 2,
+        "LATENCY": 31,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=31",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/004-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.05125883291475475,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/004-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/004-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.1579603340942413,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/004-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "f855845a9b5cb972a653ef424126bb71eaea202ee46d73d7dd87459fbe42b4d9"
+        }
+      ]
+    },
+    {
+      "name": "005-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 4,
+        "WAYS": 1,
+        "LATENCY": 1,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=4",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/005-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.06534383399412036,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/005-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/005-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.5841666248161346,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/005-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "8636d1a4f3b54ae6c80480d8745ef98790ed4197a44a6aa91dfd3a17be535918"
+        }
+      ]
+    },
+    {
+      "name": "006-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 4,
+        "WAYS": 1,
+        "LATENCY": 31,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=4",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=31",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/006-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04748141695745289,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/006-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/006-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.0285637921188027,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/006-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "baffa2aa2153784522d6e80775f2b8eba037af503c073cd69436449ba3f02cb1"
+        }
+      ]
+    },
+    {
+      "name": "007-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 4,
+        "WAYS": 2,
+        "LATENCY": 1,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=4",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/007-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.05849508289247751,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/007-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/007-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.6319779590703547,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/007-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "ba3c249d96cea1d711597b18fe2a2d3f45e69e33a48b652f8a46e0f6656c6674"
+        }
+      ]
+    },
+    {
+      "name": "008-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 4,
+        "WAYS": 2,
+        "LATENCY": 31,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=4",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=31",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/008-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.051869583083316684,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/008-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/008-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.0609470419585705,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/008-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "56863e2c07e4917fc6638f06f3f7d123ea7b0d27562b8c6be78079f6455b2982"
+        }
+      ]
+    },
+    {
+      "name": "009-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 8,
+        "WAYS": 1,
+        "LATENCY": 1,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=8",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/009-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04937474988400936,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/009-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/009-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.5142282079905272,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/009-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "11a84d7a5c501f41f9459784376e755d734f8bb10dc06a0db5c5e33c08f55729"
+        }
+      ]
+    },
+    {
+      "name": "010-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 8,
+        "WAYS": 1,
+        "LATENCY": 31,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=8",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=31",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/010-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.048442832892760634,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/010-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/010-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.8996150000020862,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/010-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "4624d165bf25c6f348d8577ad5e6fa69197660962cc68969c7555cdc912f638b"
+        }
+      ]
+    },
+    {
+      "name": "011-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 8,
+        "WAYS": 2,
+        "LATENCY": 1,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=8",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=1",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/011-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.05151541577652097,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/011-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/011-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.5974365840665996,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/011-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "392953934fa5d1dcb82a8e6b9a783011a5dd228fd46dfb453f949b448f47ae43"
+        }
+      ]
+    },
+    {
+      "name": "012-rv32_cache_multi_mshr_tb",
+      "params": {
+        "MSHRS": 2,
+        "SETS": 8,
+        "WAYS": 2,
+        "LATENCY": 31,
+        "WAITERS": 2
+      },
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "iverilog",
+            "-g2012",
+            "-I",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl",
+            "-s",
+            "rv32_cache_multi_mshr_tb",
+            "-P",
+            "rv32_cache_multi_mshr_tb.MSHRS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.SETS=8",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAYS=2",
+            "-P",
+            "rv32_cache_multi_mshr_tb.LATENCY=31",
+            "-P",
+            "rv32_cache_multi_mshr_tb.WAITERS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/012-rv32_cache_multi_mshr_tb",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_multi_mshr_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.052823917008936405,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/012-rv32_cache_multi_mshr_tb-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "45",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/012-rv32_cache_multi_mshr_tb"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 1.1825470419134945,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/012-rv32_cache_multi_mshr_tb-run.log",
+          "log_sha256": "98daa86b9b21d829996e55da7c80548ccc95c7a48acbd48c2b938e3519cbff5c"
+        }
+      ]
+    }
+  ],
+  "compared_output_ports": 21,
+  "equivalence_kind": "cycle-exact simulation"
+}

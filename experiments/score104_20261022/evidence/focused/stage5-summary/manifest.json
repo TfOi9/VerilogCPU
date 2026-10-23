@@ -1,0 +1,95 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage5-work",
+  "status": "summary_only",
+  "scope": "Original way-aware Store-hint candidate delivery and existing regressions",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage5-summary/raw-evidence.tar.gz",
+    "sha256": "facdbbbf161578dcb8102e49e2265c3f9e31faf7074abc7a5749ece868ffb65c",
+    "bytes": 22076
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/baseline-rv32_l1_data_cache.v",
+      "path": "baseline-rv32_l1_data_cache.v",
+      "bytes": 61305,
+      "sha256": "81c8011c7161dbbc6fffe1d227193dccb563ee142249b0c15ec3acc1c70e4ea4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/baseline.json",
+      "path": "baseline.json",
+      "bytes": 215,
+      "sha256": "377b0426d387ad9520d59ee786464797238fa0b679b00fb08901fe657ab26cc2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/dcache-unit-lint.log",
+      "path": "dcache-unit-lint.log",
+      "bytes": 7494,
+      "sha256": "decc1438a62a7417d0f7791a9ff9f28989a025fa1b9d613cb08b873822b2da10"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/deep-unit.log",
+      "path": "deep-unit.log",
+      "bytes": 1050,
+      "sha256": "d226414f8c62b7a7208d44ca665b809c5711e2d6b4dd78a42ee7e29f190d217c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/stage5-final-results.json",
+      "path": "stage5-final-results.json",
+      "bytes": 2553,
+      "sha256": "47b7077c709fe38b8116e8d6a1e48d46ba74b5effd711c760ebc890c8d685a82"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/stage5-freeze.json",
+      "path": "stage5-freeze.json",
+      "bytes": 890,
+      "sha256": "3cb250c55c6275913d2e540b2773c5a8c5dd9cfec6337157d9fa700781be8e84"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/stage5-full.patch",
+      "path": "stage5-full.patch",
+      "bytes": 31343,
+      "sha256": "33600f5f658033480793fd2990a9e15f8251ccc4e4d539949962d313be70b416"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/stage5-rtl.patch",
+      "path": "stage5-rtl.patch",
+      "bytes": 4454,
+      "sha256": "feb3dcfd189088255b8cb115746bd3dbabef866653cb364f0d58af728df5d7e5"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/baseline-Makefile",
+      "path": "baseline-Makefile",
+      "bytes": 74751,
+      "sha256": "df9c6a916db31ae3e8eba46f7d80997fe073f307942bc8c9ea2459c1a6bd9fbb",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/first.vvp",
+      "path": "first.vvp",
+      "bytes": 340981,
+      "sha256": "fd66bbe34c878f59fa53ed0876c8ca119178aa53fa157aaa48506c1f06c42d3e",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/baseline.json",
+      "archive_path": "focused/stage5-summary/metadata/baseline.json",
+      "sha256": "377b0426d387ad9520d59ee786464797238fa0b679b00fb08901fe657ab26cc2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/stage5-final-results.json",
+      "archive_path": "focused/stage5-summary/metadata/stage5-final-results.json",
+      "sha256": "47b7077c709fe38b8116e8d6a1e48d46ba74b5effd711c760ebc890c8d685a82"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/stage5-freeze.json",
+      "archive_path": "focused/stage5-summary/metadata/stage5-freeze.json",
+      "sha256": "3cb250c55c6275913d2e540b2773c5a8c5dd9cfec6337157d9fa700781be8e84"
+    }
+  ]
+}

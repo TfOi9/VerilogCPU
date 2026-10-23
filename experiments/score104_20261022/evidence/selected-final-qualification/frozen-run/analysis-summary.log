@@ -1,0 +1,32 @@
+{
+  "ppa": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic/ppa/opt",
+  "area_margin_um2": 11.557259037581389,
+  "timing": {
+    "clock_port": "clock",
+    "clock_period_ns": 2.0,
+    "input_delay_ns": 0.2,
+    "output_delay_ns": 0.2,
+    "input_transition_ns": 0.05,
+    "clock_transition_ns": 0.05,
+    "clock_uncertainty_ns": 0.05,
+    "output_load_ff": 5.0,
+    "reset_value": 0,
+    "clock_model": "ideal",
+    "interconnect": "no_parasitics",
+    "frequency_resolution_ns": 0.001,
+    "minimum_period_ns": 2.4443359375,
+    "estimated_fmax_mhz": 409.1090691170595,
+    "worst_setup_slack_ns": -0.443379,
+    "timing_analyzed": true
+  },
+  "required_period_reduction_ps": {
+    "400": 0,
+    "500": 444.3359375
+  },
+  "cell_area_um2": 35988.442741
+}
+_609384_/QN -> _607990_/D 66 arcs {'cell': 'NAND4xp25_ASAP7_75t_R', 'pin': '_415550_/Y', 'delay_ns': 0.07200000000000029}
+_609384_/QN -> _607926_/D 66 arcs {'cell': 'NAND4xp25_ASAP7_75t_R', 'pin': '_415550_/Y', 'delay_ns': 0.07200000000000029}
+_609384_/QN -> _608304_/D 67 arcs {'cell': 'NAND5xp2_ASAP7_75t_R', 'pin': '_365132_/Y', 'delay_ns': 0.06500000000000017}
+_609384_/QN -> _600487_/D 66 arcs {'cell': 'NAND5xp2_ASAP7_75t_R', 'pin': '_365132_/Y', 'delay_ns': 0.06500000000000017}
+_609384_/QN -> _603840_/D 66 arcs {'cell': 'NAND5xp2_ASAP7_75t_R', 'pin': '_365132_/Y', 'delay_ns': 0.06500000000000017}

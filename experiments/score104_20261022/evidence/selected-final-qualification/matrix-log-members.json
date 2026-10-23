@@ -1,0 +1,3122 @@
+{
+  "1x1-p48-r16/core-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/core-build.log",
+    "sha256": "bd360fde50971ed3be6b3a803631984ec6e205352b989f64f44d51ec91dcacd2",
+    "bytes": 19455
+  },
+  "1x1-p48-r16/functional.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/functional.log",
+    "sha256": "0f2083690c8ca5f5d66866525aab7452780c385e0de5fbd345193425dd26b260",
+    "bytes": 7851
+  },
+  "1x1-p48-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_add_to_100.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_add_to_100.log",
+    "sha256": "7ba1335f1149f45659d2321893f60c26bc38ac3c10702910040fb3b46d0a5d6a",
+    "bytes": 24
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_array_test1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_array_test1.log",
+    "sha256": "fdda938052481af44d10605d0539917d29d88e9cad32d78d869c9d248b66e4e7",
+    "bytes": 23
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_array_test2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_array_test2.log",
+    "sha256": "c9ac85d677068be579bdc2d0355f7ad9498e4e0d3b0050dee13b7b7ab9001f68",
+    "bytes": 22
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_basicopt1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_basicopt1.log",
+    "sha256": "d01382b518bc1696aeedd8dfdefd6d0b802e5ac3582063f357535057e60da509",
+    "bytes": 25
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_bulgarian.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_bulgarian.log",
+    "sha256": "7f344b19b26daa13dacfc3df828bc45c78d7a7a367a5c6761a155db6da7a589c",
+    "bytes": 26
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_expr.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_expr.log",
+    "sha256": "dc45029ee6d99a10d4514cceaf27b37287d62753e813386d3fb6dd39bccd2dad",
+    "bytes": 23
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_gcd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_gcd.log",
+    "sha256": "d3d83d1bd1cba34f17d06cae9944a4f628eb3366dad99100cec8475edf2e0b1e",
+    "bytes": 23
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_hanoi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_hanoi.log",
+    "sha256": "eabd8140f979548dc51a8646ecd437565ae860cbe2ba6e3bebc7ff081f628efa",
+    "bytes": 24
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_lvalue2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_lvalue2.log",
+    "sha256": "12945a0f4fe0224422b1690ef7efffa8e75b41967c598321cfebf4eb612ffaf5",
+    "bytes": 23
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_magic.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_magic.log",
+    "sha256": "ddbfc4e57e1c9dae424bebbd4c2b43729e53dec609831b13e0a0264657d60a6a",
+    "bytes": 26
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_manyarguments.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_manyarguments.log",
+    "sha256": "308ad1e1cfaf72354e6eeef4c4736e2176ab102e19dd9daee6fb059338c3a6c4",
+    "bytes": 22
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_multiarray.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_multiarray.log",
+    "sha256": "822c076bd3b949e970623b83200133c9dc5db258e2f4e24610ae3f740149d545",
+    "bytes": 24
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_naive.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_naive.log",
+    "sha256": "90736421e5f1b5c05a52164882b6ceb53b321312a9dfc8a5a4670c3c5da80023",
+    "bytes": 22
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_pi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_pi.log",
+    "sha256": "f3f02ffe2f55b9936076b05b25e5fcf0c6bd91e10e2390321d66421d5d9b48f1",
+    "bytes": 28
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_qsort.log",
+    "sha256": "ff768c28e10c2ea0336a3c6b3f5bdf174dd9f8e6e5d16c7ee65b8ccca166aa35",
+    "bytes": 26
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_queens.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_queens.log",
+    "sha256": "eed245c0fa8ee64e5e351c622719bd6925a13484855e8d5ece047b6dedcf5596",
+    "bytes": 26
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_statement_test.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_statement_test.log",
+    "sha256": "26ca8ff519a292e507cb75823fbe776532d2f2c6684d9f99e6560bde9afa367c",
+    "bytes": 23
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_superloop.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_superloop.log",
+    "sha256": "5254a79e90062f3a159051f77dda7fe9af2b2831e3dc4395044da7cf77fa726e",
+    "bytes": 26
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/correctness_tak.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/correctness_tak.log",
+    "sha256": "3582cae6d0150201ad5618bec09b5a52ebe2b165a72c26cd80bea61ad86edcab",
+    "bytes": 27
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/perf_median.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/perf_median.log",
+    "sha256": "6df6e28890f16cff3dde424dbfd85dc0091080e579a0abcd81e653bed834bb03",
+    "bytes": 23
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/perf_multiply.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/perf_multiply.log",
+    "sha256": "a389ebb5eafe62563d7bb156901926bfc93bb1a5cb7596b23cdb8a0dda822e3a",
+    "bytes": 23
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/perf_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/perf_qsort.log",
+    "sha256": "67ac2a3bb52a7d934d7f7dcd8e9d97c0a0ba4168dd8889a37d6479fdcaf5f479",
+    "bytes": 24
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/perf_rsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/perf_rsort.log",
+    "sha256": "06a92b64c8c8300c97a200673c2d86b55fec042bb79c40d51334ebb679f735a1",
+    "bytes": 24
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/perf_towers.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/perf_towers.log",
+    "sha256": "e224c4badfe23fde3fc3439c41855d249c2c40268fbe13f37f33efcd2234e83e",
+    "bytes": 22
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/perf_vvadd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/perf_vvadd.log",
+    "sha256": "796c61ecd5b0ae5e3fe749d2c887d37971bbe66746a75a2926bd469583dcc61e",
+    "bytes": 22
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/smoke_accumulate.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/smoke_accumulate.log",
+    "sha256": "3fe688554f0a442fa1bd9d80febee661452ee354727d6deb9123bfd7f58b0aa9",
+    "bytes": 24
+  },
+  "1x1-p48-r16/official-1x1-p48-r16/smoke_core_ooo.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-1x1-p48-r16/smoke_core_ooo.log",
+    "sha256": "a117c53d6ed9c531319fdea028c56d18671371dd9ab5476c593fe2f16ee592a7",
+    "bytes": 22
+  },
+  "1x1-p48-r16/official-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/official-build.log",
+    "sha256": "8a4a30cf47fe285e3d3a05b80c18cb01f14143fb4c3a19a570de17dc831d0d07",
+    "bytes": 23873
+  },
+  "1x1-p48-r16/retirement-9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/retirement-9217.log",
+    "sha256": "0fd5203b4f6185b74c8a7fce6cf581fe54943822b7c4248cd9212d8a5e56b0b4",
+    "bytes": 362
+  },
+  "1x1-p48-r16/retirement-9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/retirement-9218.log",
+    "sha256": "b6b239ab9ef5525721e022e58f743c6a91493b6bac1226a70a0abea46887f524",
+    "bytes": 362
+  },
+  "1x1-p48-r16/retirement-9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/retirement-9219.log",
+    "sha256": "bbf4f4fc5d435157e2c6ce3ad3a0c5ee6e27342bd6e1d61c67caa7c692f8e7aa",
+    "bytes": 362
+  },
+  "1x1-p48-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p48-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/verilator.log",
+    "sha256": "87555e85f713abc043cd9eb152607d086cfe4a8eb5641ed2ca7e04c2fedec6b5",
+    "bytes": 307
+  },
+  "1x1-p48-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r16/yosys.log",
+    "sha256": "635a0b14f8444fdccb18937ef352e5a6c23a9483550160542fac969a8fd0cc7a",
+    "bytes": 6850038
+  },
+  "1x1-p48-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p48-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p48-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r32/verilator.log",
+    "sha256": "47651704044198385d107a759c86ca34f6600018925fddeef890ba9c83503db2",
+    "bytes": 307
+  },
+  "1x1-p48-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r32/yosys.log",
+    "sha256": "9d812e4e54bb7efe82a6b9f5edb0d8dc90803129d2c398b1a4f0bf4c3dccb79a",
+    "bytes": 6988125
+  },
+  "1x1-p48-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p48-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p48-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r64/verilator.log",
+    "sha256": "1ea82314766b8cb6b3294efa0021e75bca72fe68453a46969b4544c81a81d643",
+    "bytes": 307
+  },
+  "1x1-p48-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p48-r64/yosys.log",
+    "sha256": "146a6e7912ae8241a25a848b6edd04c79df77c2a481ed0d328af277645aeecc4",
+    "bytes": 7258738
+  },
+  "1x1-p64-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p64-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p64-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r16/verilator.log",
+    "sha256": "35072e00a6cdd999a9645ec1bcfd69dd786dc348be30a9d540fb203d21531260",
+    "bytes": 307
+  },
+  "1x1-p64-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r16/yosys.log",
+    "sha256": "c7459dfc1b38cdd063901a16b810fc2b74fe1590e21c9da47be2df5d4bf6a219",
+    "bytes": 7140413
+  },
+  "1x1-p64-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p64-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p64-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r32/verilator.log",
+    "sha256": "63eaf391b34f9cb460a346337eac48160b63468eba2a74faf058eed49167fb01",
+    "bytes": 307
+  },
+  "1x1-p64-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r32/yosys.log",
+    "sha256": "3f00681a809e2682053f949c1c4bb494b48f34aa47c4d61258f41ba1a6974f6a",
+    "bytes": 7275723
+  },
+  "1x1-p64-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p64-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p64-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r64/verilator.log",
+    "sha256": "53c9ba787fcb380220efe5ac811eceb8a3b8a38b0584d6d4076e1afdef69335f",
+    "bytes": 307
+  },
+  "1x1-p64-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p64-r64/yosys.log",
+    "sha256": "fc2ae9360a654b387953bf7fca56e9f2b521df625c269656cadb9b88783937ee",
+    "bytes": 7549250
+  },
+  "1x1-p96-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p96-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p96-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r16/verilator.log",
+    "sha256": "3bacaa5301adc1311e2ffbc23cf360883a0f78b00e7100e84db5264ede9b3809",
+    "bytes": 307
+  },
+  "1x1-p96-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r16/yosys.log",
+    "sha256": "c97f2566ad9c56859a8fc66041f443034647e30f4b9bad502cd721bcd6fa1f44",
+    "bytes": 7353296
+  },
+  "1x1-p96-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p96-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p96-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r32/verilator.log",
+    "sha256": "0df23af30fdcb8bab5b70498363d626a91572c4739badb2729188db1f45522d7",
+    "bytes": 307
+  },
+  "1x1-p96-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r32/yosys.log",
+    "sha256": "859e1be32965ce059fba51ddaa582fd67a9cfdac2bca5d5292bcaad36657370b",
+    "bytes": 7492169
+  },
+  "1x1-p96-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p96-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x1-p96-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r64/verilator.log",
+    "sha256": "465bd4cc096db0e5931cc6ff25b1eeea7f5bc9385d0511ebc787a3a54fa962f2",
+    "bytes": 307
+  },
+  "1x1-p96-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x1-p96-r64/yosys.log",
+    "sha256": "12e35f13c74d4bb473a21d136da08c7f1f029041e9915ce7ee2b52dd2fcdf24c",
+    "bytes": 7762620
+  },
+  "1x2-p48-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p48-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p48-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r16/verilator.log",
+    "sha256": "44a050f31101ac471c4ac4ff2d0c0e613fbceb84b98d001af49b3107ca1a38f9",
+    "bytes": 307
+  },
+  "1x2-p48-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r16/yosys.log",
+    "sha256": "ca671b1c5cd062024fd1fb9667bcafc7c603f1d333e1e9218987aa9739554222",
+    "bytes": 7776513
+  },
+  "1x2-p48-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p48-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p48-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r32/verilator.log",
+    "sha256": "43137b3646d6363decf311f5c1ba364ac24d6eae65d6e0a8fd613617753c7ee4",
+    "bytes": 307
+  },
+  "1x2-p48-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r32/yosys.log",
+    "sha256": "9b7d7c6736f16f025015abacfb68ef1d69562297038181a5cc57f50b10eab52b",
+    "bytes": 7909541
+  },
+  "1x2-p48-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p48-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p48-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r64/verilator.log",
+    "sha256": "48ade1d740276a3b9b8972faa8a32f626c6d0a803f39abb51c05579dbd176f1f",
+    "bytes": 307
+  },
+  "1x2-p48-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p48-r64/yosys.log",
+    "sha256": "6cd5a8dfa2e6c670a471459e530559566e3d869f410c664f01d19b40fd307f25",
+    "bytes": 8185647
+  },
+  "1x2-p64-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p64-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p64-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r16/verilator.log",
+    "sha256": "fa0e5da28b08e856d973dd69d260f68ffb82b3ce13b96c04ffb41cfaa9a902c2",
+    "bytes": 307
+  },
+  "1x2-p64-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r16/yosys.log",
+    "sha256": "eedd3b073710d2313fdc60adb739c4eb59d4d35e9c071f7b3605c53274702ebc",
+    "bytes": 8122996
+  },
+  "1x2-p64-r32/core-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/core-build.log",
+    "sha256": "0a65689c1b3806d35fc52bb1ec1a6f7350c8f6a94395e900b0b52fc1bd672f65",
+    "bytes": 20387
+  },
+  "1x2-p64-r32/functional.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/functional.log",
+    "sha256": "54525711a9463933e4a638e19d5142dd6a87b5dc6a55aeeca98294f63a4e1da1",
+    "bytes": 7850
+  },
+  "1x2-p64-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p64-r32/official-1x2/correctness_add_to_100.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_add_to_100.log",
+    "sha256": "7ba1335f1149f45659d2321893f60c26bc38ac3c10702910040fb3b46d0a5d6a",
+    "bytes": 24
+  },
+  "1x2-p64-r32/official-1x2/correctness_array_test1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_array_test1.log",
+    "sha256": "d11675245d9051c85921f9dda48237589409ed77ca63d51bf9708b88a095e33d",
+    "bytes": 23
+  },
+  "1x2-p64-r32/official-1x2/correctness_array_test2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_array_test2.log",
+    "sha256": "fca0dec7993a5f4ce74271dd9db85262fc0bff04702f05d779a78128377cdf75",
+    "bytes": 22
+  },
+  "1x2-p64-r32/official-1x2/correctness_basicopt1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_basicopt1.log",
+    "sha256": "8642651f2228988d9d7c9b4a9bf25ade7e98ee76b53fd2aa00c19de16a074caa",
+    "bytes": 25
+  },
+  "1x2-p64-r32/official-1x2/correctness_bulgarian.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_bulgarian.log",
+    "sha256": "0e90e90903eef6582e526f07a94c7a0e154702e4439f1426ec59e04e703ecc87",
+    "bytes": 26
+  },
+  "1x2-p64-r32/official-1x2/correctness_expr.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_expr.log",
+    "sha256": "b11762cb5ef3d9708632a0badee620171e1c0864f222af0090fa611a01e698ab",
+    "bytes": 23
+  },
+  "1x2-p64-r32/official-1x2/correctness_gcd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_gcd.log",
+    "sha256": "1ac4e3b1b799481bc43735e06862f6d1f225695d26653188b9ef9ab2f5ca3686",
+    "bytes": 23
+  },
+  "1x2-p64-r32/official-1x2/correctness_hanoi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_hanoi.log",
+    "sha256": "67cac8cb065737970fd7ffd5af11b75bbec7d5e4edea9647b212ac0edd8da7bf",
+    "bytes": 24
+  },
+  "1x2-p64-r32/official-1x2/correctness_lvalue2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_lvalue2.log",
+    "sha256": "6ef20dd9f7183cd96260a6904f508120480777e34497af8667b6a85a1799c0ad",
+    "bytes": 23
+  },
+  "1x2-p64-r32/official-1x2/correctness_magic.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_magic.log",
+    "sha256": "772a2752f52421a0514891b70b5d5c33e2f31cd4e2f35f92138430dd84c5c501",
+    "bytes": 26
+  },
+  "1x2-p64-r32/official-1x2/correctness_manyarguments.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_manyarguments.log",
+    "sha256": "75b295d5003cd81967dc3e86e6c0e516d0981078606298ddcc80be131c2c8536",
+    "bytes": 22
+  },
+  "1x2-p64-r32/official-1x2/correctness_multiarray.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_multiarray.log",
+    "sha256": "f114a8a6326fe53e1a8504ea99241b9c307a41c41741e068ecba2036af25ba4d",
+    "bytes": 24
+  },
+  "1x2-p64-r32/official-1x2/correctness_naive.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_naive.log",
+    "sha256": "cbf7247d9f2761ec505e68f1ad357520990d591b3765ef72c755ecf7259e9c5b",
+    "bytes": 22
+  },
+  "1x2-p64-r32/official-1x2/correctness_pi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_pi.log",
+    "sha256": "db5781bae866ebe9378086d89aed750fb855d6f11dc1419025bd0d026b54d3f8",
+    "bytes": 28
+  },
+  "1x2-p64-r32/official-1x2/correctness_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_qsort.log",
+    "sha256": "b0c176a2ea85c43d6c63b7e302b1ae5ab0f74632470f5cf9feb3839e46023ae2",
+    "bytes": 26
+  },
+  "1x2-p64-r32/official-1x2/correctness_queens.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_queens.log",
+    "sha256": "95109b7f1d3fdb21f905f11328d4d20627ce97d5a257ce3e0ed11651f5afacad",
+    "bytes": 26
+  },
+  "1x2-p64-r32/official-1x2/correctness_statement_test.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_statement_test.log",
+    "sha256": "6d34affc5e3696aa4ecb364b30fa7442bce795160b6869863878b0873f6b1161",
+    "bytes": 23
+  },
+  "1x2-p64-r32/official-1x2/correctness_superloop.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_superloop.log",
+    "sha256": "d0ee12ff005f58e4bbc5e20d21ab44cf372f86bf2ae4c1df8029065cc0141cf4",
+    "bytes": 26
+  },
+  "1x2-p64-r32/official-1x2/correctness_tak.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/correctness_tak.log",
+    "sha256": "62622df84aff96de31f66243f3ad2197851a236aa931fc837b8887bc9e53a65d",
+    "bytes": 27
+  },
+  "1x2-p64-r32/official-1x2/perf_median.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/perf_median.log",
+    "sha256": "34f553ba862beca7402019feace9a2e6a99f0f49b52557133b6f3cb52fe22f49",
+    "bytes": 22
+  },
+  "1x2-p64-r32/official-1x2/perf_multiply.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/perf_multiply.log",
+    "sha256": "0edf9ab73a0a617abe6cce9ad53973cf7ad61ec481350ebbcf97c24a2d3c8590",
+    "bytes": 23
+  },
+  "1x2-p64-r32/official-1x2/perf_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/perf_qsort.log",
+    "sha256": "b3c474f3dc318609e8105874164be25c58039b0942a3051457b8d35835df2d79",
+    "bytes": 24
+  },
+  "1x2-p64-r32/official-1x2/perf_rsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/perf_rsort.log",
+    "sha256": "906214b76371aabbc06f73f9a88a8f67cb441c961ddd6834bcbe3448582de7cb",
+    "bytes": 24
+  },
+  "1x2-p64-r32/official-1x2/perf_towers.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/perf_towers.log",
+    "sha256": "fa12e0934234ae8c4d4c2d8cf6c180bafad314a202a517020c11ade6d500c5ae",
+    "bytes": 22
+  },
+  "1x2-p64-r32/official-1x2/perf_vvadd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/perf_vvadd.log",
+    "sha256": "6c63779a5eb2bbdb082425e8a8d724edce5f7dd3889f8274cb945ce332ef4c37",
+    "bytes": 22
+  },
+  "1x2-p64-r32/official-1x2/smoke_accumulate.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/smoke_accumulate.log",
+    "sha256": "3fe688554f0a442fa1bd9d80febee661452ee354727d6deb9123bfd7f58b0aa9",
+    "bytes": 24
+  },
+  "1x2-p64-r32/official-1x2/smoke_core_ooo.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-1x2/smoke_core_ooo.log",
+    "sha256": "a117c53d6ed9c531319fdea028c56d18671371dd9ab5476c593fe2f16ee592a7",
+    "bytes": 22
+  },
+  "1x2-p64-r32/official-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/official-build.log",
+    "sha256": "f423b4d271c6aa193ab3e5386e26d8d39e64d30070aed4be0dcb7e94af80ba86",
+    "bytes": 23873
+  },
+  "1x2-p64-r32/retirement-9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/retirement-9217.log",
+    "sha256": "a4eab2499ae93d57aedeb6a248ec733132fae492bc14962d253b3522ed7f83f3",
+    "bytes": 362
+  },
+  "1x2-p64-r32/retirement-9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/retirement-9218.log",
+    "sha256": "12010e6b9dc8201002fc9c15ec45789827858dc454a2267ada6bbdf9b2f454be",
+    "bytes": 362
+  },
+  "1x2-p64-r32/retirement-9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/retirement-9219.log",
+    "sha256": "eaa9a23b925560803dc8c487a272682ea59b0492e50e47f92d446f7a55e66f96",
+    "bytes": 362
+  },
+  "1x2-p64-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p64-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/verilator.log",
+    "sha256": "159d57a60939335771108e54e576323524d4f0e60addaa238de747d2995c0d97",
+    "bytes": 307
+  },
+  "1x2-p64-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r32/yosys.log",
+    "sha256": "5713e1ec482e598c88fd957c7c1df978ec7286307e998145ae2897b5e3652951",
+    "bytes": 8256210
+  },
+  "1x2-p64-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p64-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p64-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r64/verilator.log",
+    "sha256": "6db03d93692178aba6e0cde2abbc42ba84028f08ca0b6d0be148e4672fae0fbf",
+    "bytes": 307
+  },
+  "1x2-p64-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p64-r64/yosys.log",
+    "sha256": "f20fbffb5e9e74700855f88dd4c13f597c7ecc8f4b493c22ed3e508fa0535a42",
+    "bytes": 8532302
+  },
+  "1x2-p96-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p96-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p96-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r16/verilator.log",
+    "sha256": "ce98a260225ec761b61f66c86ff4e14cc8ae6a63fb8278b4aa9d838dd3b6efd9",
+    "bytes": 307
+  },
+  "1x2-p96-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r16/yosys.log",
+    "sha256": "90ef31c299a857911d65797cdcf612705859b1be692bbd3c2fafd120fff8ff31",
+    "bytes": 8587935
+  },
+  "1x2-p96-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p96-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p96-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r32/verilator.log",
+    "sha256": "4900d8a45133d95f8fc59178895ffd66402ebad6f253c279b1ce31e9784fa836",
+    "bytes": 307
+  },
+  "1x2-p96-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r32/yosys.log",
+    "sha256": "009c6ce99d0cefd80cf24fb3f0db51f5f888632c49428fcd41ee07a59b1fd0d0",
+    "bytes": 8721247
+  },
+  "1x2-p96-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p96-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x2-p96-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r64/verilator.log",
+    "sha256": "1a089f22c5be558567dc91179eba4f951dbfe24e275b0ad18e594acfdda21ce6",
+    "bytes": 307
+  },
+  "1x2-p96-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x2-p96-r64/yosys.log",
+    "sha256": "02bbe7e1d93fb6d36dfbcab8f56955117b3fdf1fc8a4ad17bc32c3de4b283365",
+    "bytes": 8997908
+  },
+  "1x4-p48-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p48-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p48-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r16/verilator.log",
+    "sha256": "17fa58ff057f6a95d515c7d086deb2b5c961852f416143350c237f2671928b40",
+    "bytes": 308
+  },
+  "1x4-p48-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r16/yosys.log",
+    "sha256": "bd59b91138108324ac8d45caef5e7afb53a49747053469d5cfd5a38d3197fb67",
+    "bytes": 9661171
+  },
+  "1x4-p48-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p48-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p48-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r32/verilator.log",
+    "sha256": "0ec46a0f1f1712ae80c93f7db4e18af3e157e11271b42f37fcca34b33c83ae31",
+    "bytes": 308
+  },
+  "1x4-p48-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r32/yosys.log",
+    "sha256": "1d38fa3f85d4e0f5b15cdac2f9ea678b1fa5891a0704d729549bb64367bddde6",
+    "bytes": 9795011
+  },
+  "1x4-p48-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p48-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p48-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r64/verilator.log",
+    "sha256": "50f8dfe3fbc0f17749214464e9afb4a72cc2a285f54fb7e60b73e5d8f37d2e4c",
+    "bytes": 308
+  },
+  "1x4-p48-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p48-r64/yosys.log",
+    "sha256": "c86bfdd993bbe378012db7354a14e4c70484922d854f69347f54c0fcbcb1e6d1",
+    "bytes": 10070425
+  },
+  "1x4-p64-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p64-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p64-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r16/verilator.log",
+    "sha256": "3aa114fa9831cff81b7c122a82cc179e1d8be109815b4a35837c16fa7b18093b",
+    "bytes": 308
+  },
+  "1x4-p64-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r16/yosys.log",
+    "sha256": "9dee318c3dfc14dc002aa561a815b1a740230d95476ea8894da9e2ab1666cf0e",
+    "bytes": 9842900
+  },
+  "1x4-p64-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p64-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p64-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r32/verilator.log",
+    "sha256": "68bc8b261ac01b0d47e80912d3c39ed254def84b82abda57aa03ce11b8e3c0aa",
+    "bytes": 308
+  },
+  "1x4-p64-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r32/yosys.log",
+    "sha256": "257fdd5b88a9737a8eb0780ba964bbc06cdd6ac26d2ac248ea069d2d791fd968",
+    "bytes": 9977392
+  },
+  "1x4-p64-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p64-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p64-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r64/verilator.log",
+    "sha256": "949706f595856e0ebf94f0cdcb6603ed5edcaf95e6c3f68afbf31a588d865df2",
+    "bytes": 308
+  },
+  "1x4-p64-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p64-r64/yosys.log",
+    "sha256": "d629d2c00055efd937d6bde61fc90f02e0bb0684f2353327084782247ae1cd82",
+    "bytes": 10252184
+  },
+  "1x4-p96-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p96-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p96-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r16/verilator.log",
+    "sha256": "c0520e49ad4b95d84d81ee51eb0e202ba325c6ac1375ab39310feadf235c2271",
+    "bytes": 308
+  },
+  "1x4-p96-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r16/yosys.log",
+    "sha256": "d350f397ca158dde53c2e4a430337742bb5ee6f2e009c4875d19f71b9e9a60e6",
+    "bytes": 11134185
+  },
+  "1x4-p96-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p96-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p96-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r32/verilator.log",
+    "sha256": "65eb6410532f530bf379f8f0ce430b28ee846c5b46ed454350e9819083d46c70",
+    "bytes": 308
+  },
+  "1x4-p96-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r32/yosys.log",
+    "sha256": "e7677f85ffa4421c3896610e4d1672efb9659768f3919c9c8c147ff79b53aadf",
+    "bytes": 11269670
+  },
+  "1x4-p96-r64/core-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/core-build.log",
+    "sha256": "1b9412a04907779ceda8156f7c6a444d7988f57a90157f5df471f62c302e961b",
+    "bytes": 16659
+  },
+  "1x4-p96-r64/functional.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/functional.log",
+    "sha256": "da55da36f40d9f28730e086a33348dfc6d22c4d0e6c48066f8cd76c84f136448",
+    "bytes": 7850
+  },
+  "1x4-p96-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_add_to_100.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_add_to_100.log",
+    "sha256": "7ba1335f1149f45659d2321893f60c26bc38ac3c10702910040fb3b46d0a5d6a",
+    "bytes": 24
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_array_test1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_array_test1.log",
+    "sha256": "f1febf5dca5845721d3b610027e8e44477bce94e67e6228734c2d64f34eb23f3",
+    "bytes": 23
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_array_test2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_array_test2.log",
+    "sha256": "a9e5158291cd9273ad1ea740ed0657b450b0d640cafae0738434db35f4413b51",
+    "bytes": 22
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_basicopt1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_basicopt1.log",
+    "sha256": "6bc38b0b81e11fd2fd6b919b945dde7d208b7ab303916d7c3b281757c4539c28",
+    "bytes": 25
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_bulgarian.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_bulgarian.log",
+    "sha256": "71bd02eeeebdbb926322b142fadb41b1d753fb841a7fb8cdd1d9d6d0b15e4168",
+    "bytes": 26
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_expr.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_expr.log",
+    "sha256": "2c1ff465db45be8427c0bcd86b0277476980580ee0fb479c59f5d0e420ed20e5",
+    "bytes": 23
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_gcd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_gcd.log",
+    "sha256": "f94e2238cc7018a9f7aca42c3dffdb5f31d67bfed967d3d0b7312503bf944e6e",
+    "bytes": 23
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_hanoi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_hanoi.log",
+    "sha256": "d98bf9dd6c45b0ec75d891cb0ee9d6fe61e8bfb6bd90d848b39ae0bf3927fb61",
+    "bytes": 24
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_lvalue2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_lvalue2.log",
+    "sha256": "7605418b856d4a6a0e364e0adbab44c87ddba03d0422b36488e171dcd9ee53db",
+    "bytes": 23
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_magic.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_magic.log",
+    "sha256": "1e53c682f4b9141f78fbb91347176d74b88ef3454a6b36ca01c452a86d4d5229",
+    "bytes": 26
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_manyarguments.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_manyarguments.log",
+    "sha256": "f398d4b0be1dd19cca786fcf72e504dcf6b5a6fc39e9332cee96e8da685fb1d6",
+    "bytes": 22
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_multiarray.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_multiarray.log",
+    "sha256": "cc8a175e366de5b7c132627d7b68e85a5467d2511f12ebc56b942227bce1d5ce",
+    "bytes": 24
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_naive.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_naive.log",
+    "sha256": "62a8828f1c81447b0462c6da330d184af5b8bba99edc870d4b982a34c24bd4f3",
+    "bytes": 22
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_pi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_pi.log",
+    "sha256": "1be638edfe7012f60724db362f185f38dc0cf35a684d3a5f44b3c23cc4993bbd",
+    "bytes": 28
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_qsort.log",
+    "sha256": "3fab8dc9cf939c93fa5e846a7b70904f2d9309bbef109f82f85896205623cbfa",
+    "bytes": 26
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_queens.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_queens.log",
+    "sha256": "9dfa53bc1c5b9055fe8f8e4dcaa075f6f919f8a451ceab6e7337b23be0e7964a",
+    "bytes": 26
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_statement_test.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_statement_test.log",
+    "sha256": "04e7f7cadd7fbfbfa3d48156a881b4f09931c5e40ad5e58ac7b3b54a554f104e",
+    "bytes": 23
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_superloop.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_superloop.log",
+    "sha256": "fb3b00350255ba67e6d34e2765ae0175a8b773a51b39d3808ee8a0b093b9a726",
+    "bytes": 26
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/correctness_tak.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/correctness_tak.log",
+    "sha256": "9fb16ea875415a6f762687c66e65be2c9dfc3cd4664808d6297c72b0499228db",
+    "bytes": 27
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/perf_median.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/perf_median.log",
+    "sha256": "c8eb830ff5c1102156f2acf184d737c1ede124b028e27f7e65b448240dca6d95",
+    "bytes": 22
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/perf_multiply.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/perf_multiply.log",
+    "sha256": "0edf9ab73a0a617abe6cce9ad53973cf7ad61ec481350ebbcf97c24a2d3c8590",
+    "bytes": 23
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/perf_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/perf_qsort.log",
+    "sha256": "8c2a3f8c7197e12e95fde4ea8813baf520b3e6ca5087e21caaefec019abf023b",
+    "bytes": 24
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/perf_rsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/perf_rsort.log",
+    "sha256": "90cce39f3c266807669d86f7213119a0fb4c6054d2807112abe0b3b1688a6bd3",
+    "bytes": 24
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/perf_towers.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/perf_towers.log",
+    "sha256": "e47deb013ca1db6a0ff7e93c30036607677ff702f5cdcb91d1ee2d36796419f4",
+    "bytes": 22
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/perf_vvadd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/perf_vvadd.log",
+    "sha256": "5b3d68f89644aa2b3fb0291ac1d1626c1328af9fb71c7a0b58c0ab15a220f710",
+    "bytes": 22
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/smoke_accumulate.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/smoke_accumulate.log",
+    "sha256": "3fe688554f0a442fa1bd9d80febee661452ee354727d6deb9123bfd7f58b0aa9",
+    "bytes": 24
+  },
+  "1x4-p96-r64/official-1x4-p96-r64/smoke_core_ooo.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-1x4-p96-r64/smoke_core_ooo.log",
+    "sha256": "a117c53d6ed9c531319fdea028c56d18671371dd9ab5476c593fe2f16ee592a7",
+    "bytes": 22
+  },
+  "1x4-p96-r64/official-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/official-build.log",
+    "sha256": "bbb409d367e535adc6caf8b1c6c72b60c6cf207e9263d97be8365519441b3c09",
+    "bytes": 20278
+  },
+  "1x4-p96-r64/retirement-9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/retirement-9217.log",
+    "sha256": "65cfb8fe3a0288d63085eb1d68006e52c006703040a1c2b54e59e7ec09d1330b",
+    "bytes": 364
+  },
+  "1x4-p96-r64/retirement-9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/retirement-9218.log",
+    "sha256": "0741de85d4aac9d915c83c2368c97fd37d3383d52f0f19905dd0323dc9406d68",
+    "bytes": 362
+  },
+  "1x4-p96-r64/retirement-9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/retirement-9219.log",
+    "sha256": "c942695ec65a827fa50596c69771b4f6169a4b2b2a54fef06a223f007cb86bae",
+    "bytes": 362
+  },
+  "1x4-p96-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "1x4-p96-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/verilator.log",
+    "sha256": "a32789da03da90d05dc6a6a9e86353908b7260271a776138ece0f54d2d6db23c",
+    "bytes": 308
+  },
+  "1x4-p96-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/1x4-p96-r64/yosys.log",
+    "sha256": "698af1e72320916d3c6f2503dd2317990d17af479ca431b376bff56c9474063a",
+    "bytes": 11545569
+  },
+  "2x1-p48-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p48-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p48-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r16/verilator.log",
+    "sha256": "723b9d082c1373378c912bd146a2137ea6a41cf17814d55b7557306123660ede",
+    "bytes": 307
+  },
+  "2x1-p48-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r16/yosys.log",
+    "sha256": "f7aa4566ec176068286bd56b4fd3fd83ce40b9d86c523ade61eca42a531b2980",
+    "bytes": 6915024
+  },
+  "2x1-p48-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p48-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p48-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r32/verilator.log",
+    "sha256": "0a938e07809f5530a3292fc38d18253a143d2d99340789b89fb6463d206163f7",
+    "bytes": 307
+  },
+  "2x1-p48-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r32/yosys.log",
+    "sha256": "79f4e093569bff7d9ff2d03cddc295bd3ee7ebef9f039b8b16a44676545a2d7f",
+    "bytes": 7049617
+  },
+  "2x1-p48-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p48-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p48-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r64/verilator.log",
+    "sha256": "8818ed281fbd787955048c15bbe851206930fa2dc1d9dd96aefa047e7fe9af4e",
+    "bytes": 307
+  },
+  "2x1-p48-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p48-r64/yosys.log",
+    "sha256": "afe2e67ae9c0d3a4f280e3a1c1178a1fb65aa5faac60a8242b411faf398e4ba6",
+    "bytes": 7326151
+  },
+  "2x1-p64-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p64-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p64-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r16/verilator.log",
+    "sha256": "09d60d1108bd67be50defc1ea1a37c68eb1a56be6b637fd31e7e9830afb02016",
+    "bytes": 307
+  },
+  "2x1-p64-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r16/yosys.log",
+    "sha256": "5bf2f8106aa3e2ce03fea816c6eff21c48b5dc11c86317e0f8e2d0403388ac20",
+    "bytes": 7206911
+  },
+  "2x1-p64-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p64-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p64-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r32/verilator.log",
+    "sha256": "4f4d7ed76f5f25df581e3f91d23f71a6ca3c9614490867c48b6a357222325aa0",
+    "bytes": 307
+  },
+  "2x1-p64-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r32/yosys.log",
+    "sha256": "14cc1bdbf068119534ffd11d0807c6af1b8ff3c9a2bac003486051884425e7f4",
+    "bytes": 7337029
+  },
+  "2x1-p64-r64/core-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/core-build.log",
+    "sha256": "ba27db4b01d0477cef41ddfb59b660a353099435f65938281bf0201f81071df7",
+    "bytes": 19455
+  },
+  "2x1-p64-r64/functional.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/functional.log",
+    "sha256": "a15b3a9b7d3909f7fdbceb06f54bb0498d7653651e50ef9bfbbcefc8d77dc4d7",
+    "bytes": 7851
+  },
+  "2x1-p64-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_add_to_100.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_add_to_100.log",
+    "sha256": "d504fbb9b1b895e7590ee648061dc8e968d22e7f63ab0e26cdd7cfbe1f686610",
+    "bytes": 24
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_array_test1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_array_test1.log",
+    "sha256": "c12b0f1526f93af0d515faae6417121b557dc303024fc2ba45f5bebd9c0c485b",
+    "bytes": 23
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_array_test2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_array_test2.log",
+    "sha256": "69cff3c07135fd3144484baf8963e983c2aa859f0d115f2cd08f50170d0552d6",
+    "bytes": 22
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_basicopt1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_basicopt1.log",
+    "sha256": "8982952b348f17e18b1d82215e9e152cf19b8c31da44ff5e0dabbf926a494cef",
+    "bytes": 25
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_bulgarian.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_bulgarian.log",
+    "sha256": "ae309774c1e00b3802df3ff72e8a5793f152f8be2c7407fc56ae2454521badde",
+    "bytes": 26
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_expr.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_expr.log",
+    "sha256": "746fb079b20943bf6ad2f8402f38fdefd7fc4a99018c8eb8bbec405666278b20",
+    "bytes": 23
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_gcd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_gcd.log",
+    "sha256": "99e96a863b3c70256f09a686d9b17bd81cacb990904def2e88ab1e2b1d960243",
+    "bytes": 23
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_hanoi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_hanoi.log",
+    "sha256": "294e0ff7e31e1ffc65b704194d1ec5736799fd9961aa7bf96210eadc6ca1d719",
+    "bytes": 24
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_lvalue2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_lvalue2.log",
+    "sha256": "f470281419b2a3c94a64aac644a4bbedaa9b2acc3086f5c38849db4e7fc77d56",
+    "bytes": 23
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_magic.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_magic.log",
+    "sha256": "79c16403661f73b94b4e7cbe96733844117b1047d1a2557f23cb786a5af7c99f",
+    "bytes": 26
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_manyarguments.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_manyarguments.log",
+    "sha256": "1c3e60a32209a513e6235312547a5f57aaa831982f493f4d2f5a966c2a4bb73f",
+    "bytes": 22
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_multiarray.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_multiarray.log",
+    "sha256": "79641a90ba65d22c2773ce0d39669ce9bc59ea9c0e55ca2f6f1dfeff82c555f5",
+    "bytes": 24
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_naive.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_naive.log",
+    "sha256": "82440bc41bd032f4aa1ae5287e657cd8a83b52311e9b8e2b539853ec0724fe89",
+    "bytes": 22
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_pi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_pi.log",
+    "sha256": "42eafb4e8e060042d0b2aefd4e13db1d07ba4552aa238acc7ec13ae1b29f84db",
+    "bytes": 28
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_qsort.log",
+    "sha256": "b2e084d152f8976b0826f7b5302ec63b736dfec0ec2c42ca7b55177295c3f57f",
+    "bytes": 26
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_queens.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_queens.log",
+    "sha256": "1ce4de73a338b50e4ad3142e262893304fa30fb330a289d3c434df84ffaa62f7",
+    "bytes": 26
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_statement_test.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_statement_test.log",
+    "sha256": "09b6f0ce64aadc9fc2c242e08cc33b40ef2cc0415efc6e13b312cad4e4a84cfa",
+    "bytes": 23
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_superloop.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_superloop.log",
+    "sha256": "3bd976c1a76e3be62528c21ba54470ec8507e7565a0f8d0fcd5bab7fba3c5cb5",
+    "bytes": 26
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/correctness_tak.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/correctness_tak.log",
+    "sha256": "9bbb65a30bfb92a64a1e1e4a1e43cfcbf7bca84b06a6c927f6c049f7032832c4",
+    "bytes": 27
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/perf_median.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/perf_median.log",
+    "sha256": "532f1796a464a5b75639ed7910e92d865c9c7a69f3062d51fac6e2210e3f459d",
+    "bytes": 23
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/perf_multiply.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/perf_multiply.log",
+    "sha256": "205df5fd98de9f5a8f4becb57655d2524ae23a320065e92759ef5592cd079e17",
+    "bytes": 23
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/perf_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/perf_qsort.log",
+    "sha256": "b99436437106eebcb3f999ee468c4afd98c4b87140c5a485c42a01f41923a377",
+    "bytes": 24
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/perf_rsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/perf_rsort.log",
+    "sha256": "bfd33b530d5e81a16f92b425dd9bff1a3ff8ab062f3ba37d266f74bf6ade4fb4",
+    "bytes": 24
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/perf_towers.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/perf_towers.log",
+    "sha256": "8a9171500a34e766d7d3d93b5d308a385d8a864b8d2168f2bc737d16604f23b6",
+    "bytes": 22
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/perf_vvadd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/perf_vvadd.log",
+    "sha256": "05a5587c34b6dc3b590502ccde2059f3d6290de9ee1c8e6ead2c59e1596eae16",
+    "bytes": 22
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/smoke_accumulate.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/smoke_accumulate.log",
+    "sha256": "fedeec4df05c831a61474011ecc385d208f2eaa2c8f4b3102ce3d42d5aadf348",
+    "bytes": 24
+  },
+  "2x1-p64-r64/official-2x1-p64-r64/smoke_core_ooo.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-2x1-p64-r64/smoke_core_ooo.log",
+    "sha256": "4ef5c271afbf3e2f4c01d44871a733ce7d2a4b358e3ca0daae1a85e42bfbb3b6",
+    "bytes": 22
+  },
+  "2x1-p64-r64/official-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/official-build.log",
+    "sha256": "6211250e8538d9125ed0ce46dc2db31cf49fb44fbefb2249260ae9c3a0f38208",
+    "bytes": 23873
+  },
+  "2x1-p64-r64/retirement-9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/retirement-9217.log",
+    "sha256": "866d5a917446cffe265532fc2a8aeeee3f21d5b90f5d53e251721fd61fe0030e",
+    "bytes": 362
+  },
+  "2x1-p64-r64/retirement-9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/retirement-9218.log",
+    "sha256": "814f83c91a0becf8dd091ae4500b8743338c8f372f2282524dceaa730728c8dd",
+    "bytes": 362
+  },
+  "2x1-p64-r64/retirement-9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/retirement-9219.log",
+    "sha256": "fddce14cf4e5842320301bee20751a68947cc5c854ed186a9ee3317679b71538",
+    "bytes": 362
+  },
+  "2x1-p64-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p64-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/verilator.log",
+    "sha256": "987402e195b1389ffdff273c13af205d9f149afea2b12306422bf9f545d4d233",
+    "bytes": 307
+  },
+  "2x1-p64-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p64-r64/yosys.log",
+    "sha256": "e6e9603fb72f738f72eaa3c91b712e6dc6c96f865c6a4806c3ddc30ec55d6782",
+    "bytes": 7615418
+  },
+  "2x1-p96-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p96-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p96-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r16/verilator.log",
+    "sha256": "80efa3567501c8b354352e978ac88b56b84a5150de5a08e20d94005ad6bc53b3",
+    "bytes": 307
+  },
+  "2x1-p96-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r16/yosys.log",
+    "sha256": "7546cafec055b513145182570f73bc549d212f623fba977e6068632d95126e9a",
+    "bytes": 7420811
+  },
+  "2x1-p96-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p96-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p96-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r32/verilator.log",
+    "sha256": "3b48c1a59c891492e4a7869dc11972a2052ac718b05e7e594dd618a0ea3ac87a",
+    "bytes": 307
+  },
+  "2x1-p96-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r32/yosys.log",
+    "sha256": "2f6bbae3219e89770f05445a87623c20adfc6123da4ff3a1ee67b21149a93c08",
+    "bytes": 7554510
+  },
+  "2x1-p96-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p96-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x1-p96-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r64/verilator.log",
+    "sha256": "78d4f704842971058330fc6c5b6fc51cf1ce3583dbab3925043f73046263b13b",
+    "bytes": 307
+  },
+  "2x1-p96-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x1-p96-r64/yosys.log",
+    "sha256": "79c94a1731d92cc7302c6b6eec47aa8e717b99e524b2e2e6d6e51c85ef029d29",
+    "bytes": 7831368
+  },
+  "2x2-p48-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p48-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p48-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r16/verilator.log",
+    "sha256": "7e3eddb0ed534c1dc1788f1bf5fa614a4e33720f7ae7160a994865423d0462db",
+    "bytes": 307
+  },
+  "2x2-p48-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r16/yosys.log",
+    "sha256": "c3b3636dd7f3f2eef2af6b995172d0c383b71550df7dff873be4620bdebbdd48",
+    "bytes": 7841655
+  },
+  "2x2-p48-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p48-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p48-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r32/verilator.log",
+    "sha256": "c0932522a637186ba8d46738d42bd3bcc64ea7187180405206e8953eabbba164",
+    "bytes": 307
+  },
+  "2x2-p48-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r32/yosys.log",
+    "sha256": "1b929bedcc09c240bb20ca417fc8990a9adf9bd28030e31a3b6b036f0ea7cb2b",
+    "bytes": 7974792
+  },
+  "2x2-p48-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p48-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p48-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r64/verilator.log",
+    "sha256": "9e7ee545c23d0007db56a6a5a6799080bc10328cc63c132ef724ee317b8e6bd8",
+    "bytes": 307
+  },
+  "2x2-p48-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p48-r64/yosys.log",
+    "sha256": "229806a486b1f096f043f86521121e2437cb5777d34074e3b9c31f5fc5b4ecf5",
+    "bytes": 8250819
+  },
+  "2x2-p64-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p64-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p64-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r16/verilator.log",
+    "sha256": "124fc3a9b937ab165918c16b6e1368b708803dc394ba28cbee8875e11ad9b658",
+    "bytes": 307
+  },
+  "2x2-p64-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r16/yosys.log",
+    "sha256": "da2e7f44c493e934b642fe26df053f62775b7f05ee3c806b6dc2495bb1de47bf",
+    "bytes": 8188360
+  },
+  "2x2-p64-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p64-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p64-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r32/verilator.log",
+    "sha256": "b82a84e7c8c963c9a8a5e884204f0565bcac8a7940ec2d4f03a0019017e09da5",
+    "bytes": 307
+  },
+  "2x2-p64-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r32/yosys.log",
+    "sha256": "f98d22ad0742799ff80d22ffde34ee752b1993bc2a7a74f2c6c4fb4ed5d944fb",
+    "bytes": 8321444
+  },
+  "2x2-p64-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p64-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p64-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r64/verilator.log",
+    "sha256": "0af924d7114dfc847608d585cfdbf6995a527b72c1993e5976211a1377959a4a",
+    "bytes": 307
+  },
+  "2x2-p64-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p64-r64/yosys.log",
+    "sha256": "aec0df2c0374bec51de9fec99f317f0c661ab4f893d1aaaf85787abeb32b7ea4",
+    "bytes": 8597531
+  },
+  "2x2-p96-r16/core-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/core-build.log",
+    "sha256": "bf551ae7bfd86faf19ef2f13a842321bee6c542412fe9f24d5da4de3d25ed3c7",
+    "bytes": 20387
+  },
+  "2x2-p96-r16/functional.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/functional.log",
+    "sha256": "dcfccdd0050ef62b5510c4ce2d54e6e0d3e7faa2dbaff09a079f5cd1f4eae11c",
+    "bytes": 7849
+  },
+  "2x2-p96-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_add_to_100.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_add_to_100.log",
+    "sha256": "60f3f61aacceabec3f469028e423cf52736d5fb2cf633b860bd9815a6cc525c0",
+    "bytes": 24
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_array_test1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_array_test1.log",
+    "sha256": "07b6b0d9aff6601577c15e2924eee0e546ab580376f5908d0a3182fb781dd56f",
+    "bytes": 23
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_array_test2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_array_test2.log",
+    "sha256": "80eaa8f9d1c158960d057c09bb9c5d4554fe4d2a4011c0fe2f11d5204fd8cc49",
+    "bytes": 22
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_basicopt1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_basicopt1.log",
+    "sha256": "3fe87356dc245b62a6b5de66e49158489fbfcdc597038045b44d38d9dceede12",
+    "bytes": 25
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_bulgarian.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_bulgarian.log",
+    "sha256": "822fd742b645023ee25e31342b8a5c27768e49753e29b931764f756cdb6842c1",
+    "bytes": 26
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_expr.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_expr.log",
+    "sha256": "c55cd003669ca1e6460f87c25558af83790de22b4b7fa120c7691b6763855b53",
+    "bytes": 23
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_gcd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_gcd.log",
+    "sha256": "3af9f102b0cf8f9c65b3ecb74fe6ddcb4e0bfdb4316e301ee0395d91db280b00",
+    "bytes": 23
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_hanoi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_hanoi.log",
+    "sha256": "d0281f61102a00bf5e98ce6419108bef6a7b1506e9f916f814a8cdab039cb31f",
+    "bytes": 24
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_lvalue2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_lvalue2.log",
+    "sha256": "ed9139d6b70a4af527aa613525d07f059b995e2e7ef8c704aad36a81307c5be3",
+    "bytes": 23
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_magic.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_magic.log",
+    "sha256": "df0e24a81ba8485e68d901cc4118d21ca4390eb21a7170bf77c4d0837c8d33ef",
+    "bytes": 26
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_manyarguments.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_manyarguments.log",
+    "sha256": "e65b87726996aabf1e7fcf662f56312b399d7f6ee2a7a53b4dbcc2055fc5ac08",
+    "bytes": 22
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_multiarray.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_multiarray.log",
+    "sha256": "5aa06b62cd0a2c243124d11d79c8ba7464ac35943e5b18561b0628498f8c28d4",
+    "bytes": 24
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_naive.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_naive.log",
+    "sha256": "26b8b9e9604164ddf18737bb19571c78d3507430aae4c13c537d0e72af8db8cc",
+    "bytes": 22
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_pi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_pi.log",
+    "sha256": "c73b3979b1530c2a9d31ecb2c2898af2a0cc6a0eee5e33aefaf9ebb6f464b95b",
+    "bytes": 28
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_qsort.log",
+    "sha256": "5b490a37a036ec2f198cfaf7484b3874f9c240ed2afe9ed719591d9dc8034fef",
+    "bytes": 25
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_queens.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_queens.log",
+    "sha256": "ebc194134030583f3b9f56be749ea66f0b804ebb91831c7f4270783845b0187f",
+    "bytes": 26
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_statement_test.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_statement_test.log",
+    "sha256": "778b890e79522546848644eb15fb94a5bfc92b8a0761b12519ab56af8a2a7f14",
+    "bytes": 23
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_superloop.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_superloop.log",
+    "sha256": "efd14431fd0aa1cc466ecb71cc029c424ff402c592015fe38aab47899f96fc98",
+    "bytes": 26
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/correctness_tak.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/correctness_tak.log",
+    "sha256": "b1b7cf4f68f5f87228fd97ca44be5b46f51a8205e4de36f50e9026292f481ba4",
+    "bytes": 27
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/perf_median.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/perf_median.log",
+    "sha256": "358e8ed413881f53ab1b80147eb1b6c604e3bfafc5740e4f343df4eed0066cf6",
+    "bytes": 22
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/perf_multiply.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/perf_multiply.log",
+    "sha256": "9bc2df0cd82be56401f590dbabd0468ebc248aecd035eacaefdff941761637d1",
+    "bytes": 23
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/perf_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/perf_qsort.log",
+    "sha256": "868ec5640210736ef7949def4ecb59d9a833b398f29cf6a8bfe9a2380f4c1654",
+    "bytes": 24
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/perf_rsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/perf_rsort.log",
+    "sha256": "b170ae8dfe61afa2d4309e5c3265ccf16450a21f29846f4ee59a74ae48369fa2",
+    "bytes": 24
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/perf_towers.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/perf_towers.log",
+    "sha256": "136d944841f5c93cabb97d5c9fb16ee8399ee922503ed10bcc3af659ccdb2639",
+    "bytes": 22
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/perf_vvadd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/perf_vvadd.log",
+    "sha256": "8750f7ce97664eb54a518e1993482d760c265de87f2e022a57ab4fd9b4cc6bf4",
+    "bytes": 22
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/smoke_accumulate.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/smoke_accumulate.log",
+    "sha256": "fedeec4df05c831a61474011ecc385d208f2eaa2c8f4b3102ce3d42d5aadf348",
+    "bytes": 24
+  },
+  "2x2-p96-r16/official-2x2-p96-r16/smoke_core_ooo.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-2x2-p96-r16/smoke_core_ooo.log",
+    "sha256": "4ef5c271afbf3e2f4c01d44871a733ce7d2a4b358e3ca0daae1a85e42bfbb3b6",
+    "bytes": 22
+  },
+  "2x2-p96-r16/official-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/official-build.log",
+    "sha256": "17c70c760e6ba0cd096b264f289632b08ee59d46328c4147fc59dd136ef55c9e",
+    "bytes": 24773
+  },
+  "2x2-p96-r16/retirement-9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/retirement-9217.log",
+    "sha256": "2b3072ede3a64e2dc18d6b47fd025009258e9b7a5556df176cb6503cf0f0718c",
+    "bytes": 362
+  },
+  "2x2-p96-r16/retirement-9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/retirement-9218.log",
+    "sha256": "d0f690b15ab966c3758aee6b523992437a4fd58abe805df57ce0aac64ca80697",
+    "bytes": 362
+  },
+  "2x2-p96-r16/retirement-9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/retirement-9219.log",
+    "sha256": "210ed5b3d12547a688147ccd610cefc7ea552fa2ac56d0144afb95c413e16508",
+    "bytes": 362
+  },
+  "2x2-p96-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p96-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/verilator.log",
+    "sha256": "613faf2a2e46b9874ac9254389f57c149e3b27e27a6f139484e31e10ebd99aa0",
+    "bytes": 307
+  },
+  "2x2-p96-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r16/yosys.log",
+    "sha256": "cd482e7461fb2a3f8d468e559215a0fdd0c647c24146b4e80847c4bb8b290c41",
+    "bytes": 8653109
+  },
+  "2x2-p96-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p96-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p96-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r32/verilator.log",
+    "sha256": "7e06b57543e30b5d9cc62fee289d8c179d283b540895acbeb914670a56a7a8ac",
+    "bytes": 307
+  },
+  "2x2-p96-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r32/yosys.log",
+    "sha256": "9836fd9c01a2749c4ca8b53cbc386fd0c4f801e1ef06a73f39379620f335bd5b",
+    "bytes": 8786480
+  },
+  "2x2-p96-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p96-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x2-p96-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r64/verilator.log",
+    "sha256": "8d3fd118c0dfbb5238ec48c0c483cf95893cc09ce695847878cb5b0f13bb0674",
+    "bytes": 307
+  },
+  "2x2-p96-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x2-p96-r64/yosys.log",
+    "sha256": "cb70dd55d13c169754d6e6bac57afac8f13c934d0b3ae3f30080d405937ee3ca",
+    "bytes": 9063072
+  },
+  "2x4-p48-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p48-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p48-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r16/verilator.log",
+    "sha256": "edbf5c7cc507da09735bfc21ced2a088e3206c57ff9fd20964f5ac8eb53f5caa",
+    "bytes": 308
+  },
+  "2x4-p48-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r16/yosys.log",
+    "sha256": "1ac9e4b103632ff88e433a555ea4c9db788348b7c2c4b3d3c24a4fe226548d36",
+    "bytes": 9722118
+  },
+  "2x4-p48-r32/core-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/core-build.log",
+    "sha256": "e7a4ac923927bb64356d6092382228f10caf5acaeca90312a848c738a5c9654b",
+    "bytes": 21319
+  },
+  "2x4-p48-r32/functional.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/functional.log",
+    "sha256": "0cd6df0edb471e2f4dfb841c2d46254ba4f78b63f2961aff4c253573eedda4e2",
+    "bytes": 7849
+  },
+  "2x4-p48-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_add_to_100.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_add_to_100.log",
+    "sha256": "60f3f61aacceabec3f469028e423cf52736d5fb2cf633b860bd9815a6cc525c0",
+    "bytes": 24
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_array_test1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_array_test1.log",
+    "sha256": "c747479b85dcd47faeb085a6cc3ca7bba24bdd1cb64faed1c09b90c650964622",
+    "bytes": 23
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_array_test2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_array_test2.log",
+    "sha256": "84892e84f30c487ec90fda30026a23d1cc075b16c1cdabcfea79addb8bd9e569",
+    "bytes": 22
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_basicopt1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_basicopt1.log",
+    "sha256": "481d19476d373f84c74c18ef4af11060c83c923caf6faaf8a2ae7b0b1a6e25a7",
+    "bytes": 25
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_bulgarian.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_bulgarian.log",
+    "sha256": "9c25d03fbe5add5bbcae87e4e3f8be20eeef9852b79e2485dcfa55767bafa904",
+    "bytes": 26
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_expr.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_expr.log",
+    "sha256": "83b0e5bbe20e595333b346c5fa0a79a3b80d1494bc52fb0b3128cb7542831ce8",
+    "bytes": 23
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_gcd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_gcd.log",
+    "sha256": "6ee0aab3e67ff34ba98588d58d0367da61ee81028bd61582911bdeafff1d970e",
+    "bytes": 23
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_hanoi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_hanoi.log",
+    "sha256": "fd27683f5a964b0df869d82e59fd5e574b3d0fe5f0b7d27d73dd2d0b8a171ca8",
+    "bytes": 24
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_lvalue2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_lvalue2.log",
+    "sha256": "cf1f39e9ae1c94d4c721a11b61163f330a1e9406a4d774be85b8b99b4e30b9b6",
+    "bytes": 23
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_magic.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_magic.log",
+    "sha256": "8fc922a47c95d5fae41333266b83318980b4b5844a311c262c3ff6db32963561",
+    "bytes": 26
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_manyarguments.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_manyarguments.log",
+    "sha256": "a09928dae78e9c8cb52af747148defb2034b7e048979673b8b1251fbd56a70ef",
+    "bytes": 22
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_multiarray.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_multiarray.log",
+    "sha256": "ca810b678b52c8f0a18aafa3e38a19ff87ba8580389821a9c1167d4393104c74",
+    "bytes": 24
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_naive.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_naive.log",
+    "sha256": "c693afad5038d9bf15ba389febf58bb8bea7e43d212b920c9a1b93f319d5bec7",
+    "bytes": 22
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_pi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_pi.log",
+    "sha256": "c97431e2583940a97325b169b6cd2d6860300c562d9b578ecffb1b0f9ab82411",
+    "bytes": 28
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_qsort.log",
+    "sha256": "80ca1d0acc12cd447418d529829e53854ff39baba71935d175d7687820913125",
+    "bytes": 25
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_queens.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_queens.log",
+    "sha256": "c45bc18c0d999546ba6c733714f02dcb3d2ff0898c1d8ae48426a2b122f4ebb0",
+    "bytes": 26
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_statement_test.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_statement_test.log",
+    "sha256": "1ffcfc4601fec47ceefb96d9ad1fb80b026123b9ff359d52c5c35794c42605ac",
+    "bytes": 23
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_superloop.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_superloop.log",
+    "sha256": "e014f704a3671ff1e9acd4b6d21ce691b7e7479d096cbfa764016643673ccef4",
+    "bytes": 26
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/correctness_tak.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/correctness_tak.log",
+    "sha256": "ee8b6caf9fa8c3df58adad014eea5e15cc9bb35488da4533682cb14035d7aab6",
+    "bytes": 27
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/perf_median.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/perf_median.log",
+    "sha256": "c765c1311b612687a41a3d141fab2693a072d3643ab01647aa36a7dac6249b0b",
+    "bytes": 22
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/perf_multiply.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/perf_multiply.log",
+    "sha256": "09d552d16bac10ebf6bed7298ff01d88513ae6bafa78927ec67e24a812054c7a",
+    "bytes": 23
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/perf_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/perf_qsort.log",
+    "sha256": "f73fc6eded548fb53d3e6040b4b63686549f91f2a3b8e31e1fb6ce08adec1d1b",
+    "bytes": 24
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/perf_rsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/perf_rsort.log",
+    "sha256": "c4c556790f50813fefddc81e95aa281adeb01935471ccd88f623a30dca30c260",
+    "bytes": 24
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/perf_towers.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/perf_towers.log",
+    "sha256": "c08321bb2201dab2fc40f50b289e5d26969988051ee8ca412043700b2c91227e",
+    "bytes": 22
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/perf_vvadd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/perf_vvadd.log",
+    "sha256": "64437eeeb535ad57c722e37ddbbc2121f0eca15c8e90512ffc5978f87477807f",
+    "bytes": 22
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/smoke_accumulate.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/smoke_accumulate.log",
+    "sha256": "fedeec4df05c831a61474011ecc385d208f2eaa2c8f4b3102ce3d42d5aadf348",
+    "bytes": 24
+  },
+  "2x4-p48-r32/official-2x4-p48-r32/smoke_core_ooo.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-2x4-p48-r32/smoke_core_ooo.log",
+    "sha256": "4ef5c271afbf3e2f4c01d44871a733ce7d2a4b358e3ca0daae1a85e42bfbb3b6",
+    "bytes": 22
+  },
+  "2x4-p48-r32/official-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/official-build.log",
+    "sha256": "d5e13f6cc874f53562086a94307cd9ef90e9bec9d66a77e56357763abf9217d5",
+    "bytes": 20278
+  },
+  "2x4-p48-r32/retirement-9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/retirement-9217.log",
+    "sha256": "5dbe253e667829ee1b9cade7ca14b9a0a35d6d6ff0578b20aa0a017eb52c8c01",
+    "bytes": 362
+  },
+  "2x4-p48-r32/retirement-9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/retirement-9218.log",
+    "sha256": "97a29092b89dd9550e70dcdbda927737971e06ca60023c9147c35d8bfc723e0b",
+    "bytes": 362
+  },
+  "2x4-p48-r32/retirement-9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/retirement-9219.log",
+    "sha256": "4bb62d54da10b1aff26e1e8a34d4d0fde4b96ed17b3ed0ab38626db437af528e",
+    "bytes": 362
+  },
+  "2x4-p48-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p48-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/verilator.log",
+    "sha256": "cd77dedbf18ddb498bb464640ac9c71d2d81679da75f78998d8a9f2e6bf32b08",
+    "bytes": 308
+  },
+  "2x4-p48-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r32/yosys.log",
+    "sha256": "5d9e4ec9fe4ce0d6c47e3eddb1390b7347a3de398bc05a22f8e6df007fb4c1c2",
+    "bytes": 9856151
+  },
+  "2x4-p48-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p48-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p48-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r64/verilator.log",
+    "sha256": "f7e156af6d32f9fd3ce63dbc929dbd6b933d739a9acb43463ab4a8ff79a19f3e",
+    "bytes": 308
+  },
+  "2x4-p48-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p48-r64/yosys.log",
+    "sha256": "f7beae00057ebafd9685b4fd5f8f87d7b4c903143a601a1bc46e03768fd680d0",
+    "bytes": 10131382
+  },
+  "2x4-p64-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p64-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p64-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r16/verilator.log",
+    "sha256": "8e54d014d70fd6e08791dc70dac30bc9d49fd9e4c3e4460ded1a6fc7eb9dd662",
+    "bytes": 308
+  },
+  "2x4-p64-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r16/yosys.log",
+    "sha256": "e46cbf5ded80fc2654cf61011b0c60382440ae19e3a3048ace568d5f4619b902",
+    "bytes": 9903856
+  },
+  "2x4-p64-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p64-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p64-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r32/verilator.log",
+    "sha256": "2d612ef73f0fad44ceb3b8cbb3cd43f84d8a7e92695faedb6f2eb89174a838cf",
+    "bytes": 308
+  },
+  "2x4-p64-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r32/yosys.log",
+    "sha256": "a238398785fc034a029b23224b52399e39d8bfdc7bb607e4b7775dcf89c48107",
+    "bytes": 10038531
+  },
+  "2x4-p64-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p64-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p64-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r64/verilator.log",
+    "sha256": "b38621238bb95d9efedb1fd381fe4cd9b353e04fe96c86a34987c0525419fc69",
+    "bytes": 308
+  },
+  "2x4-p64-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p64-r64/yosys.log",
+    "sha256": "555afb7575108be522dcb8f9af9b7ff23137dc1a282d05913a483334ee25a774",
+    "bytes": 10313104
+  },
+  "2x4-p96-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p96-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p96-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r16/verilator.log",
+    "sha256": "937c1e119dd4a172d6be76c5c712e711d14756559fa912122bf9c498cae5ac3d",
+    "bytes": 308
+  },
+  "2x4-p96-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r16/yosys.log",
+    "sha256": "716c03bcf9b2dc586cb47bfb2c87df9cd08767d40390b6674aec65adea084544",
+    "bytes": 11195254
+  },
+  "2x4-p96-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p96-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p96-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r32/verilator.log",
+    "sha256": "148e2af21fe31e443a2517dca3e9f9b289f1463bb82f3321c3c4a3438651ab38",
+    "bytes": 308
+  },
+  "2x4-p96-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r32/yosys.log",
+    "sha256": "c12094a55bc843d34f5b470c0298bcf42c857eb021a5d9c6859666f84e5be783",
+    "bytes": 11330979
+  },
+  "2x4-p96-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p96-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "2x4-p96-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r64/verilator.log",
+    "sha256": "715f90935b968ea373ce41b4e81ca9dafa2ac98811983a3ee4ee7c8bfc4fa9a0",
+    "bytes": 308
+  },
+  "2x4-p96-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/2x4-p96-r64/yosys.log",
+    "sha256": "b764acbe2dad06fe49c8b2c82eb67efe34943d6ba78362cdab1b7762cc8725a6",
+    "bytes": 11606609
+  },
+  "4x1-p48-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p48-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p48-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r16/verilator.log",
+    "sha256": "a6544d0d24bc6e15eea89b286ae5aa2540f028b65b91dbee717f73b65885dff8",
+    "bytes": 307
+  },
+  "4x1-p48-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r16/yosys.log",
+    "sha256": "4073c0d441bc0495b66189958a2ddaf95c4cb10f3c6e3d5f0c49a256e1f858f2",
+    "bytes": 7045938
+  },
+  "4x1-p48-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p48-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p48-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r32/verilator.log",
+    "sha256": "e11474f71065f7359e066a5e04fe084d2f009c67e18c0005bca1ff14ca344bb7",
+    "bytes": 307
+  },
+  "4x1-p48-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r32/yosys.log",
+    "sha256": "38200ab8bfd833ea76d15dba43a44aef95d1c85e2c704d7eafa0c85551c3b893",
+    "bytes": 7180215
+  },
+  "4x1-p48-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p48-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p48-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r64/verilator.log",
+    "sha256": "bfa958a42fef8bd4381f7128c8b35ecc3ba5b14683433a2718b042c59eb06df2",
+    "bytes": 307
+  },
+  "4x1-p48-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p48-r64/yosys.log",
+    "sha256": "e1ae673b93b2149dace13efe3749efcb2987160c47a70b129d62a8602be119d2",
+    "bytes": 7456322
+  },
+  "4x1-p64-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p64-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p64-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r16/verilator.log",
+    "sha256": "e5aad2489ac7963e75b6ca9e69a6a547f7cd73bfcd09ec62daa9e6f691ff57a5",
+    "bytes": 307
+  },
+  "4x1-p64-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r16/yosys.log",
+    "sha256": "194c77c92e3a8267a6d2ec213b33176f2e634ceb157561157a53661219945e8a",
+    "bytes": 7337227
+  },
+  "4x1-p64-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p64-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p64-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r32/verilator.log",
+    "sha256": "cd99dd0c70af578bbb519fd3dcff03c9a94302dacb82bbcff07b37ae01669e34",
+    "bytes": 307
+  },
+  "4x1-p64-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r32/yosys.log",
+    "sha256": "06d4ca78ef3d094eede5d48c52d2933fbc82c003a95ef4ef5a384d80ddeca9b1",
+    "bytes": 7467724
+  },
+  "4x1-p64-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p64-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p64-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r64/verilator.log",
+    "sha256": "4d0c4f9f40564342c576e0e7f70614c631f4b8ea4d85a37f4e7a9cd7341960f9",
+    "bytes": 307
+  },
+  "4x1-p64-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p64-r64/yosys.log",
+    "sha256": "6320b65bf4bed52aa42a1d8c4fc2e8e482f7ebbb687284ffd313c2634883e919",
+    "bytes": 7745202
+  },
+  "4x1-p96-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p96-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p96-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r16/verilator.log",
+    "sha256": "7ac7872794f96f2554602cd265ed6e04e5c92508bb7d7f7a7adc7d794ceb2d80",
+    "bytes": 307
+  },
+  "4x1-p96-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r16/yosys.log",
+    "sha256": "2da76cd130169553240d9a02a891992b162a1f1b0ea8f0c86d1b70f89be0a7d8",
+    "bytes": 7550849
+  },
+  "4x1-p96-r32/core-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/core-build.log",
+    "sha256": "091661af7000c89c4ce05f3f63d1f1a7794982221e1a2871ffa4446b1c5a7394",
+    "bytes": 19455
+  },
+  "4x1-p96-r32/functional.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/functional.log",
+    "sha256": "c7e9e253dfaf037c611c66f97d18649736ed2de5e15163cae4e862f7dadf754d",
+    "bytes": 7851
+  },
+  "4x1-p96-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_add_to_100.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_add_to_100.log",
+    "sha256": "2b7fbca8fb1dca5195f613631d8725f0e9a9b2c93503cc6d098cf6d61ad1c606",
+    "bytes": 24
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_array_test1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_array_test1.log",
+    "sha256": "eb9eea7f4842103c6d2046dd0897eae41ffe72b9f87a3234627eb16ee340540f",
+    "bytes": 23
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_array_test2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_array_test2.log",
+    "sha256": "e771b3095a47dcec6811861aea0fa3a5c7c15aab19b61a037396beffdf591648",
+    "bytes": 22
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_basicopt1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_basicopt1.log",
+    "sha256": "0bbae80ded6c3e9e8db1410511a62789d54244b83e00318d9afc0b7bbad94ff4",
+    "bytes": 25
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_bulgarian.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_bulgarian.log",
+    "sha256": "b73670d241a79c40fecd182d74889dceb908423b17a2f77d4781a8a45a69b447",
+    "bytes": 26
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_expr.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_expr.log",
+    "sha256": "7f4672b8dc61c621e285d1e01d3d7fb1ab43ed5ca2fcfb96259615586c29c631",
+    "bytes": 23
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_gcd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_gcd.log",
+    "sha256": "99e96a863b3c70256f09a686d9b17bd81cacb990904def2e88ab1e2b1d960243",
+    "bytes": 23
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_hanoi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_hanoi.log",
+    "sha256": "78f2746c81f7770f1aa922a9a31d1070918145ce74f23546019df7de12773665",
+    "bytes": 24
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_lvalue2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_lvalue2.log",
+    "sha256": "cf1f39e9ae1c94d4c721a11b61163f330a1e9406a4d774be85b8b99b4e30b9b6",
+    "bytes": 23
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_magic.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_magic.log",
+    "sha256": "516075b766522cf1080c35dff6265956a4fe26ec5e7a818dce31df44725d449d",
+    "bytes": 26
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_manyarguments.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_manyarguments.log",
+    "sha256": "d815462bc827158720d980f77995db4cef2db26ee858bab860938fda85534b1c",
+    "bytes": 22
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_multiarray.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_multiarray.log",
+    "sha256": "5d12c76b90658518c855af6d2cea4f90466b0df89dd70869950f41a61980035f",
+    "bytes": 24
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_naive.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_naive.log",
+    "sha256": "26d42cdf0fdaa559564197b2a6032b4fc6ab183a8dbb4a955ae04d1d78e34dc8",
+    "bytes": 22
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_pi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_pi.log",
+    "sha256": "baff7399cf664a70731f379bec01ac32d3eec8939fa45a9779f246dbb22e55ed",
+    "bytes": 28
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_qsort.log",
+    "sha256": "1790246e8ca88aed2c76aa901b1c759ff5a950c529c936f42975db11d53e9165",
+    "bytes": 26
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_queens.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_queens.log",
+    "sha256": "655f0a5f2d6273dbf97705d53986294e31385388cd1c172bc16d4f5e5f52e7c6",
+    "bytes": 26
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_statement_test.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_statement_test.log",
+    "sha256": "f084672274632f2191ba10511272abd6b7db0e0201c19e06665c5ead53182b55",
+    "bytes": 23
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_superloop.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_superloop.log",
+    "sha256": "76a5ee3be9ab2829ea2633bdd953512bdfb92e9be9c11fafac32c5c4b3129c9a",
+    "bytes": 26
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/correctness_tak.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/correctness_tak.log",
+    "sha256": "f2b68b1d7ace2b1dd9e4df6831caa00ed97d6c33ea53f5299f1174c0f7b9c2d9",
+    "bytes": 27
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/perf_median.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/perf_median.log",
+    "sha256": "5031073de2b4ec7ef22d279d4919d3e826e7a2ab79f30e329581f26252f03c7a",
+    "bytes": 23
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/perf_multiply.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/perf_multiply.log",
+    "sha256": "89c8a93421a6a1a44f8f0910100ffe7f6048e4ef570a479844fa423a5f605f8f",
+    "bytes": 23
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/perf_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/perf_qsort.log",
+    "sha256": "167b200af50d97ec376c469b106fd6082c1c49f34340437715327981c1935cdb",
+    "bytes": 24
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/perf_rsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/perf_rsort.log",
+    "sha256": "2a28168d972198d695c635894b08ac22a84000fa488b79cc4b898dca5e43db68",
+    "bytes": 24
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/perf_towers.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/perf_towers.log",
+    "sha256": "1d3db1f439e8a8cffa8e09ec8dfce63a20dc28df042f2e93e1ebb0db68206715",
+    "bytes": 22
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/perf_vvadd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/perf_vvadd.log",
+    "sha256": "245da9fb6bca23b8cbc43edb07484203f75ec29ef668e6e6afc4f189c7a8fffc",
+    "bytes": 22
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/smoke_accumulate.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/smoke_accumulate.log",
+    "sha256": "7949acd8a17503bc8802237bd9dee838b384ef26e3fc38a5a8152c05b0cdca39",
+    "bytes": 24
+  },
+  "4x1-p96-r32/official-4x1-p96-r32/smoke_core_ooo.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-4x1-p96-r32/smoke_core_ooo.log",
+    "sha256": "689e2d3c82580291b70635e8d4f8e2fd1877c27d606772f2a7819221f71a70ee",
+    "bytes": 22
+  },
+  "4x1-p96-r32/official-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/official-build.log",
+    "sha256": "d2329e55eb7377d4c802c55a702d4a1dd64bec61a39c31406a8e68e8ddd3436a",
+    "bytes": 23873
+  },
+  "4x1-p96-r32/retirement-9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/retirement-9217.log",
+    "sha256": "bc55ecd64b3c44903244643156ef5ef1656cb359e910e1d2ecafe0ae0ab595c2",
+    "bytes": 362
+  },
+  "4x1-p96-r32/retirement-9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/retirement-9218.log",
+    "sha256": "29bf6f4d16ec5fd898dac5ed15e68f8e5ad46ddc7d4d30baa9fffa757b37451f",
+    "bytes": 362
+  },
+  "4x1-p96-r32/retirement-9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/retirement-9219.log",
+    "sha256": "d4543dd7f659fa0eb549f0a0864f121cfca514920aba36f94a409011d1a30efa",
+    "bytes": 362
+  },
+  "4x1-p96-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p96-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/verilator.log",
+    "sha256": "04c1c98fd8daa9059905411512dbfa39a75c1a65a05720f1926cb4fc47f47e45",
+    "bytes": 307
+  },
+  "4x1-p96-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r32/yosys.log",
+    "sha256": "bdcc9d7b358d444f95fba0f11c1fe819c336c4bcafa9705c8ddc9ecbc5c2f534",
+    "bytes": 7684271
+  },
+  "4x1-p96-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p96-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x1-p96-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r64/verilator.log",
+    "sha256": "7d6d72f6061e3b7881a3173f0e6303fc39490500d15d385d67f511b5f21ab17b",
+    "bytes": 307
+  },
+  "4x1-p96-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x1-p96-r64/yosys.log",
+    "sha256": "e8c562c1bd5af4dfe2e75f14656bb277648b2751fc8fae4bac8cf51cce8f701d",
+    "bytes": 7961962
+  },
+  "4x2-p48-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p48-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p48-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r16/verilator.log",
+    "sha256": "38ddb499df8716230095f5f1bf4a89ad3a3e4fde1d8515f921254144828fa519",
+    "bytes": 307
+  },
+  "4x2-p48-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r16/yosys.log",
+    "sha256": "a95cd32dc69db542753b92287d5b4654aacc588fc8ca156387f23da3ea6d437b",
+    "bytes": 7971713
+  },
+  "4x2-p48-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p48-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p48-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r32/verilator.log",
+    "sha256": "741244773370f702d9b7e9fc7a4efb67a9f95d53e64225158d60739f4dab32ed",
+    "bytes": 307
+  },
+  "4x2-p48-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r32/yosys.log",
+    "sha256": "dce4838dfe071f8da2edafe423c4dc269ee4d9b1ed25e7d0b0f4676684809d98",
+    "bytes": 8104803
+  },
+  "4x2-p48-r64/core-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/core-build.log",
+    "sha256": "cfa3a1735117c3cbbd79bd8ee9a9f4b68b5281fb4594ec020c70c18378759af7",
+    "bytes": 20387
+  },
+  "4x2-p48-r64/functional.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/functional.log",
+    "sha256": "31f9da96d8d5ef7ff0822a2634a1472d28cf5e7fa5a5746e3d8b8c4d2b122aea",
+    "bytes": 7849
+  },
+  "4x2-p48-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_add_to_100.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_add_to_100.log",
+    "sha256": "f58fadddab79b2be566caf2ec69de122d064cdf48a2109f3b67296e55b83e06e",
+    "bytes": 24
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_array_test1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_array_test1.log",
+    "sha256": "9c60c5d04323edb49a402167eb4710f869f70acb27f0241abe732fc574a8f748",
+    "bytes": 23
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_array_test2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_array_test2.log",
+    "sha256": "de7d910b3477f8a19a0601b642f9ee81df5aa04abd083e6e8b6c6ee340832dee",
+    "bytes": 22
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_basicopt1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_basicopt1.log",
+    "sha256": "2a9f0d33854705a079ef1a6a0a837e290aedc0522ed1d5b5650181326b86d606",
+    "bytes": 25
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_bulgarian.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_bulgarian.log",
+    "sha256": "8a68fffc1ecd9a13d5de3047022a7a6b7d441e23bd34401f88ac1d3ca99acb07",
+    "bytes": 26
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_expr.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_expr.log",
+    "sha256": "45ce137b3d5610eebc4286b7eb170224f558a660f51e65b37f00daea6b3947b8",
+    "bytes": 23
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_gcd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_gcd.log",
+    "sha256": "01d0944e7dc95ec09fe9bc9dd6f98cf713fccc927d4505b27556b67f4bed6689",
+    "bytes": 23
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_hanoi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_hanoi.log",
+    "sha256": "429e4cde7a603ca0071a8a774417addd83d833886211b29be0a26aea188e04e2",
+    "bytes": 24
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_lvalue2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_lvalue2.log",
+    "sha256": "b6e33e94630953a8651fd5e9dfc586b2f6fd95cd9328f33f0b8dfd3451fbac41",
+    "bytes": 23
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_magic.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_magic.log",
+    "sha256": "194c2d84f077690883301618174b560adf4e625c9c6e3ff0aaff315e8adbc330",
+    "bytes": 26
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_manyarguments.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_manyarguments.log",
+    "sha256": "837d4c956f2ada98b936ebfeeace0a3c726c47cc060fcdfa9613c63ec8e8e790",
+    "bytes": 22
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_multiarray.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_multiarray.log",
+    "sha256": "97b9223d907bc14c63414514668f90ff31118e9331710827cda83cc838442ecd",
+    "bytes": 24
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_naive.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_naive.log",
+    "sha256": "05b4fad3cba72b2bd1f3f57670c2ae42c216467b220e5f45e64dda3797313b99",
+    "bytes": 22
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_pi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_pi.log",
+    "sha256": "2d0c9d9a764ae3455986afec86b0113f5e153471e6c3adf3d8f3f39fd8f72f97",
+    "bytes": 28
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_qsort.log",
+    "sha256": "2de8bf2b143c9045cad410ca6a8f51b6eea5f702f44ddf40d2c64e3a1f0ca4c9",
+    "bytes": 25
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_queens.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_queens.log",
+    "sha256": "332548591f445c2d546accba445e86493915f139f85fe46e8098bd0223651cdf",
+    "bytes": 26
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_statement_test.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_statement_test.log",
+    "sha256": "a13ea5c2be2ec33ed830c557238968a7b46227d5d3c331d7ebefb683f6d8ff86",
+    "bytes": 23
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_superloop.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_superloop.log",
+    "sha256": "3b551bdcd958e2345bfa2fe11c0d34b21cd4ba50b38eeae4d619bc40e0b50b3e",
+    "bytes": 26
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/correctness_tak.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/correctness_tak.log",
+    "sha256": "7b7c11777228250bae96fb7d4c687e38fcbaff9b52fc5f402c8ef4e198166659",
+    "bytes": 27
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/perf_median.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/perf_median.log",
+    "sha256": "d0fff97eb9803a0b53b889947450facd086ac9cd960f7239acb4f80aa8228bdf",
+    "bytes": 22
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/perf_multiply.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/perf_multiply.log",
+    "sha256": "4ca6fc2dd05fe23f236e5903641ee10af86def14b0dcb408ffa309d383b4494d",
+    "bytes": 23
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/perf_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/perf_qsort.log",
+    "sha256": "f18e3d558b2b39cadc58307713bbf3382476d7d37435687584c699610736725f",
+    "bytes": 24
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/perf_rsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/perf_rsort.log",
+    "sha256": "f702e860256b8b6046b2d82df7cb5a20ecf9d98259ffba5a88b16c11b98ee7df",
+    "bytes": 24
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/perf_towers.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/perf_towers.log",
+    "sha256": "52948b873396f28f302276860303d7763a36bba69369e34d0ff840310f1d25c0",
+    "bytes": 22
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/perf_vvadd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/perf_vvadd.log",
+    "sha256": "31a23b4a37fd24562972bce2beb0ec797950eba7ee2c3ff561d130139462e25e",
+    "bytes": 22
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/smoke_accumulate.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/smoke_accumulate.log",
+    "sha256": "334c0ac441f70005a9407d6594d5da32f52c4c93f3daea4bb200c0401d3223c2",
+    "bytes": 24
+  },
+  "4x2-p48-r64/official-4x2-p48-r64/smoke_core_ooo.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-4x2-p48-r64/smoke_core_ooo.log",
+    "sha256": "689e2d3c82580291b70635e8d4f8e2fd1877c27d606772f2a7819221f71a70ee",
+    "bytes": 22
+  },
+  "4x2-p48-r64/official-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/official-build.log",
+    "sha256": "290cf7bf27a0e0939bf20513778b14ce1fbdc3aaa3aa6774a787e935ec31bce6",
+    "bytes": 23873
+  },
+  "4x2-p48-r64/retirement-9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/retirement-9217.log",
+    "sha256": "5cf5c0c15f3cf03ddc3e0a1f4d00ecea13a30db5efd06ae51462c00806ccf374",
+    "bytes": 362
+  },
+  "4x2-p48-r64/retirement-9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/retirement-9218.log",
+    "sha256": "c892c1c7c55765fba336b77d8a5c6ee5618b025ffa68fcec58079655a00f4dc4",
+    "bytes": 362
+  },
+  "4x2-p48-r64/retirement-9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/retirement-9219.log",
+    "sha256": "b54eb0e39d7c1234b0fd691b2c79aa61d51b7d3550fc317331b2c08039688127",
+    "bytes": 362
+  },
+  "4x2-p48-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p48-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/verilator.log",
+    "sha256": "72cd1f80ff166a96a68c3ecfdadd9bf761bbec350b0645a8e045b2ddf0b5ab97",
+    "bytes": 307
+  },
+  "4x2-p48-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p48-r64/yosys.log",
+    "sha256": "de16a70163cdb6ae7fb4d660443e9413a94ed5468375ac8f5bb3bac06364ec4d",
+    "bytes": 8380876
+  },
+  "4x2-p64-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p64-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p64-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r16/verilator.log",
+    "sha256": "516f6a6eb8de1c48a0acf4a227dd7b9b743a16350b223c84e0018ee2ebf64f97",
+    "bytes": 307
+  },
+  "4x2-p64-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r16/yosys.log",
+    "sha256": "64ddd9808dcb1a91d34baae73f610c097c49b6c9dcec46115ebff48bfc0b37dc",
+    "bytes": 8318149
+  },
+  "4x2-p64-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p64-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p64-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r32/verilator.log",
+    "sha256": "7edee38b0609a961b6e32248cdeb94b5a88c49b1cfaa2f96ead3ae07c80d9013",
+    "bytes": 307
+  },
+  "4x2-p64-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r32/yosys.log",
+    "sha256": "955baa2bd0a1f047a2f92a68730560c1ef018cdf294e25ae458ee561acff97ea",
+    "bytes": 8451250
+  },
+  "4x2-p64-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p64-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p64-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r64/verilator.log",
+    "sha256": "4df08bc6183ed7baef6374ec3cd4ac15aa82bd13f683b2161d55c797e0005719",
+    "bytes": 307
+  },
+  "4x2-p64-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p64-r64/yosys.log",
+    "sha256": "27ee547b7f86374e60ad10b0c7c52b22ad485c3d8fcf37c2c0a396aa90971241",
+    "bytes": 8727349
+  },
+  "4x2-p96-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p96-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p96-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r16/verilator.log",
+    "sha256": "0652d83db99f38954e7e543fc16f5b361f5ba2f297cd1cb30853cc026722d12c",
+    "bytes": 307
+  },
+  "4x2-p96-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r16/yosys.log",
+    "sha256": "0d6090af3ceda887553e4f1c41a89c625e287bfe7f035ccecc1f74ae70f7a5b0",
+    "bytes": 8782855
+  },
+  "4x2-p96-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p96-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p96-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r32/verilator.log",
+    "sha256": "c985513163f0d7e3f05f0f8e2bd2aabce6e73db5c7239de77a01dcff54999ff3",
+    "bytes": 307
+  },
+  "4x2-p96-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r32/yosys.log",
+    "sha256": "a3706acbea70defec84df407667d663a56282d4936986577c9fc924583ec8e44",
+    "bytes": 8916437
+  },
+  "4x2-p96-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p96-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x2-p96-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r64/verilator.log",
+    "sha256": "2bbe85e8aacbb37a5afcad02b36ecc7c1c6f772e5988876b9c4da8ca4fd7883d",
+    "bytes": 307
+  },
+  "4x2-p96-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x2-p96-r64/yosys.log",
+    "sha256": "00b33585ad5406c87e67d510950af27cfb6b313577cb367c95ac790b6c4bd86f",
+    "bytes": 9193468
+  },
+  "4x4-p48-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p48-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p48-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r16/verilator.log",
+    "sha256": "18deb5b3a8e63ec2c93aad07e2b71c4664cffae5efdb3cb6b00052d03df179a6",
+    "bytes": 308
+  },
+  "4x4-p48-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r16/yosys.log",
+    "sha256": "dac0c33e9997dc51e40a8742664e366942e3408003716b97812428834ea1d2a3",
+    "bytes": 9844500
+  },
+  "4x4-p48-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p48-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p48-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r32/verilator.log",
+    "sha256": "81539dad9afe7d8febd91748ff1ae82a47dcdfe97638c3c0b3881664fb759ef5",
+    "bytes": 308
+  },
+  "4x4-p48-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r32/yosys.log",
+    "sha256": "d60434340088b6010915d8bf6e3834fa5297e6e2f68e0f7098e73705d14042f0",
+    "bytes": 9978919
+  },
+  "4x4-p48-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p48-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p48-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r64/verilator.log",
+    "sha256": "01f486429c57809f1d50dd7e39a28b4facdd1691510e7e6b737f30a28d6c0439",
+    "bytes": 308
+  },
+  "4x4-p48-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p48-r64/yosys.log",
+    "sha256": "e3d8ecb20a6ae2899aeff808bb7f6d8af4b5601f8f25b30a35c93789a0b6a2d2",
+    "bytes": 10253763
+  },
+  "4x4-p64-r16/core-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/core-build.log",
+    "sha256": "e920d6aff2d30235e3a1c83e4123ad9d0643d1728d6ae2ba86364b663a091d9f",
+    "bytes": 16659
+  },
+  "4x4-p64-r16/functional.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/functional.log",
+    "sha256": "363a4a9d580f04c049f618280c639624dff8718f0df1e23e610e0b43d5b40b15",
+    "bytes": 7848
+  },
+  "4x4-p64-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_add_to_100.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_add_to_100.log",
+    "sha256": "7b9fd98e172ef1fe5bb54f2597264918939370b58072b17e7cdd46b989ecb44a",
+    "bytes": 24
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_array_test1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_array_test1.log",
+    "sha256": "33f8ab10697243c7d4f153537cce5f49f0c6078589290e3b72cf7b4e6cd4c892",
+    "bytes": 23
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_array_test2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_array_test2.log",
+    "sha256": "195953cc5fe61e77f74c74fbb63509a3d774926153f644104cb46871fd0de6a5",
+    "bytes": 22
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_basicopt1.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_basicopt1.log",
+    "sha256": "ac167a9bf9d26bfe14a88e929467057b7893777fbea8d538bd26812373a7f2f6",
+    "bytes": 25
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_bulgarian.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_bulgarian.log",
+    "sha256": "27e6e4372d5581fdc9d0492bda6aa3f1fa888c264c7f7185532aa340614dcf3c",
+    "bytes": 26
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_expr.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_expr.log",
+    "sha256": "dbabd9588e596662498d0a919468e0965d6b5183545bcb141e9add79b7c90edc",
+    "bytes": 23
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_gcd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_gcd.log",
+    "sha256": "0c6ac77a5ea3a9e6489ee4c1109f2e3498b5e68ae116d415a8de2c9c844c512d",
+    "bytes": 23
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_hanoi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_hanoi.log",
+    "sha256": "1a1589a46a91131ae83f461bf9eca63eb55e08e5252ce5535de151595d066213",
+    "bytes": 24
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_lvalue2.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_lvalue2.log",
+    "sha256": "ab159e7882b5ef957b8d6a40a4665094afbdaf50841528db2192364a66e59155",
+    "bytes": 23
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_magic.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_magic.log",
+    "sha256": "fc0a0da72c0fb19129b9604844fcc54cf5897415186db841418e2481173781d2",
+    "bytes": 26
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_manyarguments.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_manyarguments.log",
+    "sha256": "a343d01cfc62ead8f890182549c0d53ccc513b00e3e71884abd9c9b80645d04b",
+    "bytes": 22
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_multiarray.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_multiarray.log",
+    "sha256": "1c078b36e24f6447eb861e7efe4bcebec47b7efae7cf702045d47a148a6226a1",
+    "bytes": 24
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_naive.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_naive.log",
+    "sha256": "a161dc0f6c6cb6a7977ea91b472fc9c1d93f9d36d0d38e965a1f95bf3cc1cc7f",
+    "bytes": 22
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_pi.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_pi.log",
+    "sha256": "345e1bc64f0b19aec32b7e8d7cc5866aa2e94655c35ffed9d05a34807b937a83",
+    "bytes": 28
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_qsort.log",
+    "sha256": "90298a08a582601de253c113ebe967528b6157aa197c3a3f37dcd43833fdae73",
+    "bytes": 25
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_queens.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_queens.log",
+    "sha256": "20475b72de75e9f6e54bca4c6ba2569c50d460422649923baf33a54832daf0b2",
+    "bytes": 26
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_statement_test.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_statement_test.log",
+    "sha256": "9a9f62ec82d836a9d664a9bbad16355f1ad320f1714ace6466509441433a31ac",
+    "bytes": 23
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_superloop.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_superloop.log",
+    "sha256": "8ade32c1fc448c17ce3aaf110cd07dee146ff002073e4f046e7c180dfff68c2e",
+    "bytes": 26
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/correctness_tak.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/correctness_tak.log",
+    "sha256": "0aef66aea7ed3f9283e2368c1a485aad79f36fc44a6ec38ef904ea4116f084ae",
+    "bytes": 26
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/perf_median.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/perf_median.log",
+    "sha256": "387ef3a3dbeba82648d2bc6286fd46af6b83892538bc3c166437ff5c27e0ab63",
+    "bytes": 22
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/perf_multiply.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/perf_multiply.log",
+    "sha256": "3c1b6ca6efe89758c006e33c151699b2e25e15e01d7d82cf709fa129ea7da98b",
+    "bytes": 23
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/perf_qsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/perf_qsort.log",
+    "sha256": "2b6724e96848d57da4af0ffda1ca59a8032e5936cfe4bcff87722726a47b3e9b",
+    "bytes": 24
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/perf_rsort.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/perf_rsort.log",
+    "sha256": "4ae42c65bf24446a9b28be9748e06be724dc0e6c212f173efcd46ac8c9b81cf3",
+    "bytes": 24
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/perf_towers.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/perf_towers.log",
+    "sha256": "391c918ff281908f42b0e6caadc53fa320030c12cbf114ac3b1ff1a089158c39",
+    "bytes": 22
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/perf_vvadd.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/perf_vvadd.log",
+    "sha256": "888c4c7d541e00ca153b15a6daeb2d2f0008b583480e2417ff5ad0facf9d0564",
+    "bytes": 22
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/smoke_accumulate.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/smoke_accumulate.log",
+    "sha256": "5ce85fb6949354f6e52546652c398bf12460624ddc6092793c646f3f7e81f6dc",
+    "bytes": 24
+  },
+  "4x4-p64-r16/official-4x4-p64-r16/smoke_core_ooo.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-4x4-p64-r16/smoke_core_ooo.log",
+    "sha256": "5783ce555cd1f0bb524b3d69ce70793f701851aa733f123d1e241d6b95430363",
+    "bytes": 22
+  },
+  "4x4-p64-r16/official-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/official-build.log",
+    "sha256": "f885ebf323d1d615b85cbcef8d103df03fff6514f59ee29abad93901c4bed426",
+    "bytes": 20278
+  },
+  "4x4-p64-r16/retirement-9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/retirement-9217.log",
+    "sha256": "6067a1bbd12475d369236811974ae9ad96279a2fb2e4ef0c9ab4bdee5a9d4056",
+    "bytes": 362
+  },
+  "4x4-p64-r16/retirement-9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/retirement-9218.log",
+    "sha256": "819dd3a34113ab211a840565d48daacad21c7788f6a96f742005d6d6b3dded92",
+    "bytes": 362
+  },
+  "4x4-p64-r16/retirement-9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/retirement-9219.log",
+    "sha256": "77740b22334d492b465264da78c7f190960ab4e1ec7a31c063a1421c6a2b77bc",
+    "bytes": 362
+  },
+  "4x4-p64-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p64-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/verilator.log",
+    "sha256": "8d5ec285614243de89f142166fe50e31440af994c3028f14c78204341dab3906",
+    "bytes": 308
+  },
+  "4x4-p64-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r16/yosys.log",
+    "sha256": "ecb37d51d8b0bc41d2b339ec418436df83ea27f569b0290c608e2f11b1aedd7e",
+    "bytes": 10026227
+  },
+  "4x4-p64-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p64-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p64-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r32/verilator.log",
+    "sha256": "257eb59e0b0cec826cef806353004dfd208cc98f910f2c412b697ed0ebc7a7a8",
+    "bytes": 308
+  },
+  "4x4-p64-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r32/yosys.log",
+    "sha256": "b7095ea24bb2d1987121a91c4f261585229d937563a6763f6d36d1da189be1ea",
+    "bytes": 10161165
+  },
+  "4x4-p64-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p64-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p64-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r64/verilator.log",
+    "sha256": "88f336cfaaaf73ed3d9df4ed0b298069c4178c705d6c97acf5b675c6317e87dd",
+    "bytes": 308
+  },
+  "4x4-p64-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p64-r64/yosys.log",
+    "sha256": "9264e8210a4d2f1ad38d4390969545356a4828f90bba4d61228b84f287392cbf",
+    "bytes": 10435497
+  },
+  "4x4-p96-r16/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r16/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p96-r16/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r16/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p96-r16/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r16/verilator.log",
+    "sha256": "4d91a0eef284fbd526f601d2574e9e1b616348e9d39d62e654d457768871c007",
+    "bytes": 308
+  },
+  "4x4-p96-r16/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r16/yosys.log",
+    "sha256": "bd447e6503b519bad64c8cf0389c6f86f698f95bdd68c3bdbc4c0ec914a0a608",
+    "bytes": 11317985
+  },
+  "4x4-p96-r32/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r32/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p96-r32/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r32/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p96-r32/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r32/verilator.log",
+    "sha256": "3393bcbceb6edf25224efe9afd8dfd3f9ccb6ce2fda6af21abdf9f6eb52095ef",
+    "bytes": 308
+  },
+  "4x4-p96-r32/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r32/yosys.log",
+    "sha256": "6731a653e53e88258fc7ba940c0be61b7c66e1379022d71f8cc0f24c3133ebb9",
+    "bytes": 11453621
+  },
+  "4x4-p96-r64/iverilog.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r64/iverilog.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p96-r64/startup.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r64/startup.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "4x4-p96-r64/verilator.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r64/verilator.log",
+    "sha256": "4b9447160f6f52543bceb7f5f2c53063010920f5da34996197568f31205a9085",
+    "bytes": 308
+  },
+  "4x4-p96-r64/yosys.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/4x4-p96-r64/yosys.log",
+    "sha256": "e560a7cea4644c8294bc2475826e704ee1b823442effe8ac069861f35baf416a",
+    "bytes": 11730598
+  },
+  "vectors/9217.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/vectors/9217.log",
+    "sha256": "e6cef14e93f98a0df8ea4152d0d1f58507970f7f6ffcf7113abc627d2f100b6e",
+    "bytes": 45
+  },
+  "vectors/9218.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/vectors/9218.log",
+    "sha256": "ddcea0d679e6f431231b0f3b6a91d33ac9a8795ecf8eefcba0ff6855e53646b5",
+    "bytes": 51
+  },
+  "vectors/9219.log": {
+    "original": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-final-matrix/vectors/9219.log",
+    "sha256": "b9e9f3cf8d890a6f1c34ac76d8bfce3ffe329fcdb345b288f1f04277d3a4acb9",
+    "bytes": 44
+  }
+}

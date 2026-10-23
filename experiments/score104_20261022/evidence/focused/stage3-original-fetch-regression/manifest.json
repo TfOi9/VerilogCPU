@@ -1,0 +1,28 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage3-work/validation",
+  "status": "historical_pass",
+  "scope": "Original pre-X-fix fetch unit/lint and six-perf validation metadata",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage3-original-fetch-regression/raw-evidence.tar.gz",
+    "sha256": "8615f81f2380a4a09a1a57cd3c8091dfb2135e73ddc5dce8513be71f9ebb451b",
+    "bytes": 4100
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/fetch-unit-lint.json",
+      "path": "fetch-unit-lint.json",
+      "bytes": 4420,
+      "sha256": "90d40a765d42bd8a42a44c8c544f4e47478ae63f7120666b0ee8bd9f9c03019e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/fetch-unit-lint.log",
+      "path": "fetch-unit-lint.log",
+      "bytes": 103554,
+      "sha256": "c42fca95afd85ab6e2d131e9f986c3a5163e74929e1aa4990e0319bfcb3d930f"
+    }
+  ],
+  "external_references": [],
+  "metadata": []
+}

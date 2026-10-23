@@ -1,0 +1,38 @@
+read_json "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/prepared.json"
+read_verilog "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/wrappers.v"
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_AO_RVT_TT_nldm_211120.lib"
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.lib"
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_OA_RVT_TT_nldm_211120.lib"
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib"
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib"
+read_liberty -lib -ignore_miss_func "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_128x15.lib"
+read_liberty -lib -ignore_miss_func "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_128x8.lib"
+read_liberty -lib -ignore_miss_func "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_64x128.lib"
+read_liberty -lib -ignore_miss_func "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_64x22.lib"
+hierarchy -check -top student_top
+synth -top student_top -noabc -flatten
+check -assert
+select -assert-none a:init t:$dlatch* t:$_DLATCH*
+dfflibmap -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib"
+abc -exe "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/yosys/bin/yosys-abc" -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_AO_RVT_TT_nldm_211120.lib" -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.lib" -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_OA_RVT_TT_nldm_211120.lib" -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib" -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib" -constr "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/abc.constr" -D 2000
+clean
+delete t:$scopeinfo
+clean -purge
+hilomap -hicell TIEHIx1_ASAP7_75t_R H -locell TIELOx1_ASAP7_75t_R L
+check -assert -mapped
+tee -o "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/stat.json" stat -json -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_AO_RVT_TT_nldm_211120.lib" -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.lib" -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_OA_RVT_TT_nldm_211120.lib" -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib" -liberty "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib" -liberty "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_128x15.lib" -liberty "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_128x8.lib" -liberty "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_64x128.lib" -liberty "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_64x22.lib"
+write_json "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/design.json"
+write_verilog -noattr -noexpr "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/mapped.v"
+design -reset
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_AO_RVT_TT_nldm_211120.lib"
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.lib"
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_OA_RVT_TT_nldm_211120.lib"
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib"
+read_liberty -lib -ignore_miss_func "/Users/zhaoruicheng/Downloads/VerilogCPU/.deps/asap7/lib/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib"
+read_liberty -lib -ignore_miss_func "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_128x15.lib"
+read_liberty -lib -ignore_miss_func "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_128x8.lib"
+read_liberty -lib -ignore_miss_func "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_64x128.lib"
+read_liberty -lib -ignore_miss_func "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/ram/fakeram_asap7_64x22.lib"
+read_verilog "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/ppa/opt/mapped.v"
+hierarchy -check -top student_top
+check -assert -mapped

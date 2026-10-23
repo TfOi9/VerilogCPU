@@ -1,0 +1,69 @@
+{
+  "model": {
+    "name": "fakeram-asap7-v1",
+    "upstream": "ABKGroup/FakeRAM2.0",
+    "commit": "49dad15badc28a55363813e105c830c7776fc588",
+    "estimated": true,
+    "area_per_bit_um2": 0.0419904,
+    "clock_to_q_formula_ns": "0.071262 + 0.0000167155 * depth + 0.001243254 * width",
+    "setup_ns": 0.05,
+    "hold_ns": 0.05,
+    "min_period_ns": 0.157
+  },
+  "configurations": [
+    {
+      "module": "sram_fakeram_64x22_m22",
+      "depth": 64,
+      "width": 22,
+      "write_granularity": 22,
+      "lanes": 1,
+      "macro": "fakeram_asap7_64x22"
+    },
+    {
+      "module": "sram_fakeram_64x128_m128",
+      "depth": 64,
+      "width": 128,
+      "write_granularity": 128,
+      "lanes": 1,
+      "macro": "fakeram_asap7_64x128"
+    },
+    {
+      "module": "sram_fakeram_128x15_m15",
+      "depth": 128,
+      "width": 15,
+      "write_granularity": 15,
+      "lanes": 1,
+      "macro": "fakeram_asap7_128x15"
+    },
+    {
+      "module": "sram_fakeram_128x128_m8",
+      "depth": 128,
+      "width": 128,
+      "write_granularity": 8,
+      "lanes": 16,
+      "macro": "fakeram_asap7_128x8"
+    }
+  ],
+  "macros": {
+    "fakeram_asap7_64x22": {
+      "depth": 64,
+      "width": 22,
+      "area_um2": 59.122483
+    },
+    "fakeram_asap7_64x128": {
+      "depth": 64,
+      "width": 128,
+      "area_um2": 343.985357
+    },
+    "fakeram_asap7_128x15": {
+      "depth": 128,
+      "width": 15,
+      "area_um2": 80.621568
+    },
+    "fakeram_asap7_128x8": {
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    }
+  }
+}

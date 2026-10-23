@@ -1,0 +1,30 @@
+{
+  "source": "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/fakeram.py",
+  "source_sha256": "bcad1312d66d279e22c932fc548cb5aaf3ab0f795e6fcf15115e393ac87dcc21",
+  "estimate_only": true,
+  "whole_chip_ppa_measured": false,
+  "shapes": {
+    "8": {
+      "macro": "fakeram_asap7_128x8",
+      "lanes_per_bank": 16,
+      "banks": 8,
+      "macro_count": 128,
+      "total_data_bits": 131072,
+      "macro_clock_to_q_ns": 0.08334761600000001,
+      "data_area_um2": 5503.76576,
+      "per_bank_address_load_pf": 0.08,
+      "total_data_clock_load_pf": 3.2
+    },
+    "128": {
+      "macro": "fakeram_asap7_128x128",
+      "lanes_per_bank": 1,
+      "banks": 8,
+      "macro_count": 8,
+      "total_data_bits": 131072,
+      "macro_clock_to_q_ns": 0.23253809600000003,
+      "data_area_um2": 5503.765712,
+      "per_bank_address_load_pf": 0.005,
+      "total_data_clock_load_pf": 0.2
+    }
+  }
+}

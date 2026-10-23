@@ -1,0 +1,12 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "30",
+  "/opt/homebrew/opt/python@3.14/bin/python3.14",
+  "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/generate_core_vectors.py",
+  "--out",
+  "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-retirement/9219",
+  "--seed",
+  "9219"
+]

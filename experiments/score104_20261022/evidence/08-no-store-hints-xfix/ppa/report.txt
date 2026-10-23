@@ -1,0 +1,17 @@
+Synthesis mode: opt (flattened and optimized)
+
+Total area:           35,857.266 um^2
+  Combinational:      21,471.397 um^2
+  Sequential:         7,490.038 um^2
+  SRAM:               6,895.831 um^2
+
+Estimated frequency:  400.16 MHz
+Minimum period:       2.4990 ns
+Clock target:         2.000 ns
+Worst setup slack:    -0.4987 ns
+
+Critical path:
+  _604861_/QN
+    -> _586252_/D
+
+Reports: /private/tmp/verilogcpu-score104-20261022/08-no-store-hints-xfix/ppa/opt/report.txt, report.json, timing.rpt

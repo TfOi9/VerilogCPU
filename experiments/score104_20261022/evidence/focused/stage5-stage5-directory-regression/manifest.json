@@ -1,0 +1,105 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression",
+  "status": "recorded_pass",
+  "scope": "Original Stage5 component evidence, with expected negative controls classified by its report",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage5-stage5-directory-regression/raw-evidence.tar.gz",
+    "sha256": "8f9c1ac8967006a5e0ed0880b87b1e6d33ea27a4088485e3cf11a55479935636",
+    "bytes": 893
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/results.json",
+      "path": "results.json",
+      "bytes": 5607,
+      "sha256": "51cc7fba4cb3923238d775c1095fda11616abc5854f2824cc7ce8f6830431ddb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d1-0.log",
+      "path": "w1-d1-0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d1-1.log",
+      "path": "w1-d1-1.log",
+      "bytes": 144,
+      "sha256": "f4fb66495750d171a1aa2899b817a9ca2b3923d2239712d11cb9a28febe191f6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d8-0.log",
+      "path": "w1-d8-0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d8-1.log",
+      "path": "w1-d8-1.log",
+      "bytes": 144,
+      "sha256": "088609d743c56732e51938685918a143671029ccd3db598903fa63762858275c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d1-0.log",
+      "path": "w2-d1-0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d1-1.log",
+      "path": "w2-d1-1.log",
+      "bytes": 144,
+      "sha256": "f55b6ee559d31f5493f4b0003e56c299005675b9cc1268b6676a0fa2368327c8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d8-0.log",
+      "path": "w2-d8-0.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d8-1.log",
+      "path": "w2-d8-1.log",
+      "bytes": 144,
+      "sha256": "d6f7eab79795a59c539931da4c8f3bf9c86f45ff8df156b30f59c704afc7e678"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d1",
+      "path": "w1-d1",
+      "bytes": 256779,
+      "sha256": "4b89710cacad2705da8d3e4ea2005ef3d18551c4d67dd94c69c572ae93d27881",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d8",
+      "path": "w1-d8",
+      "bytes": 256031,
+      "sha256": "33663df15006f5464b96503d958366f7dabce8a483816a53972450159f49fd38",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d1",
+      "path": "w2-d1",
+      "bytes": 304213,
+      "sha256": "93da937cd4aa048d2778b9095d4a249b25f5c3dcad21d2cfff92e9ca3d16784f",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d8",
+      "path": "w2-d8",
+      "bytes": 304446,
+      "sha256": "c263cc5d07b9b4ee69e2a98bfaa1f7b6d49632928fd45ee95b4732c292775d1d",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/results.json",
+      "archive_path": "focused/stage5-stage5-directory-regression/metadata/results.json",
+      "sha256": "51cc7fba4cb3923238d775c1095fda11616abc5854f2824cc7ce8f6830431ddb"
+    }
+  ]
+}

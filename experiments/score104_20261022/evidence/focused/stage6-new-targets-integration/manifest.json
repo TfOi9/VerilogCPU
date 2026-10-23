@@ -1,0 +1,40 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-20261022/06-focused-integration",
+  "status": "recorded_pass",
+  "scope": "Main-tree completion-selector, LSQ-response, Fetch-payload and Store-hint new-target integration only; not full qualification",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage6-new-targets-integration/raw-evidence.tar.gz",
+    "sha256": "a728fcdbe0e1dbe7856aa8d99bd7dca7eb9bae3ff5f1023c6235567ea0a89f67",
+    "bytes": 8288
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-20261022/06-focused-integration/new-targets.exit.json",
+      "path": "new-targets.exit.json",
+      "bytes": 21522,
+      "sha256": "1d87e506aeec766ba7fb9bfbe54eee86b943cf328b79db5ce6cf118b508dc2de"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-20261022/06-focused-integration/new-targets.log",
+      "path": "new-targets.log",
+      "bytes": 2950,
+      "sha256": "502336e9e3bba88d4e0a84253f15250f321c2de8a5222ece8476f5f5613f007e"
+    }
+  ],
+  "external_references": [],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-20261022/06-focused-integration/new-targets.exit.json",
+      "archive_path": "focused/stage6-new-targets-integration/metadata/new-targets.exit.json",
+      "sha256": "1d87e506aeec766ba7fb9bfbe54eee86b943cf328b79db5ce6cf118b508dc2de"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-20261022/06-focused-integration/new-targets.log",
+      "archive_path": "focused/stage6-new-targets-integration/metadata/new-targets.log",
+      "sha256": "502336e9e3bba88d4e0a84253f15250f321c2de8a5222ece8476f5f5613f007e"
+    }
+  ],
+  "matched_frozen_06_rtl_files": 23
+}

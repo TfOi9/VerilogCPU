@@ -1,0 +1,30 @@
+{
+  "completed": true,
+  "passed": true,
+  "returncode": 0,
+  "output_error": null,
+  "elapsed_seconds": 0.6469950838945806,
+  "timeout_seconds": 120,
+  "case": "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026-Testcases/perf_median",
+  "code_sha256": "e87ee515809b14a75712b2b537f95b5e5dce2fc2ab25ddc85fd91255e4e0a30c",
+  "stdin_file": "perf_median.stdin",
+  "stdin_sha256": "04ccd81a70958168589b7e5101b9000a71ab43fc7384881b3aa2fee72ad98736",
+  "stdin_recipe": {
+    "method": "official oj_io.prepare_case",
+    "framework": "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026",
+    "max_cycles": 10000000,
+    "latency": 10,
+    "oj_io_sha256": "6c2930aeabec7abfe7c9d2ba649877ae4d192bb394cbf4f4e7a34c1093878cd6",
+    "program_data_sha256": "94b9f9dda2be384dd56d8871e5b1f156ac8aea739f20ab49c33357dc4f3be917"
+  },
+  "stdout": "0\n",
+  "stderr": "CPU2026 cycles=7283\n",
+  "expected": "0\n",
+  "source_snapshot_sha256": "7517fc53cdda09177783b097577b589688c1e3e99dcb1f4e4d6b8831e5d7e042",
+  "default_build_receipt_sha256": "9bc94aae096412085dd691d5a4889f89d8643f4a57cc519a8dc0e0d72b1965ad",
+  "previous_attempt": {
+    "receipt": "stdin-smoke.json",
+    "sha256": "14d8ccbe13fc7667bfb9cc24509136dd2e675823f3edebdc5f6f9809d05de14b",
+    "reason": "Historical receipt harness treated compare_output success None as boolean false; RTL output and cycles were correct. This rerun uses the documented None-on-success API and current default-build source hashes."
+  }
+}

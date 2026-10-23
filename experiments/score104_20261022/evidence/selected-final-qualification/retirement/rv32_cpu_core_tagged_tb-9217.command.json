@@ -1,0 +1,11 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "30",
+  "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-retirement/rv32_cpu_core_tagged_tb/core_tb",
+  "+PROGRAM=/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-retirement/9217.words",
+  "+TRACE=/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-retirement/9217.trace",
+  "+EXPECTED=4095",
+  "+SEED=9217"
+]

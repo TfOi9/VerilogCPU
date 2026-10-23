@@ -1,0 +1,150 @@
+{
+  "scope": "Selected candidate passed complete local RTL qualification and official synthesis/STA; other candidates retain their recorded screening scope",
+  "base_revision": "0d429af01dccd8ff480f55966cfc4e136d78a88c",
+  "selected": {
+    "candidate": "01-completion-cyclic",
+    "source_verified": true,
+    "screen": "passed",
+    "ipc_geomean": 1.1233569492301796,
+    "cycles": {
+      "perf_median": 7283,
+      "perf_multiply": 17168,
+      "perf_qsort": 144327,
+      "perf_rsort": 129205,
+      "perf_towers": 5710,
+      "perf_vvadd": 3695
+    },
+    "ppa": "passed",
+    "area_um2": 35988.44274096242,
+    "fmax_mhz": 409.1090691170595,
+    "minimum_period_ns": 2.4443359375,
+    "area_ipc_pass": true,
+    "target_metrics_pass": false,
+    "suite": "passed",
+    "full_qualification_complete": true
+  },
+  "selection_rule": "Highest official Fmax among functionally screened candidates satisfying area < 36000 and IPC > 1.12",
+  "eligible_candidates": [
+    {
+      "candidate": "01-completion-cyclic",
+      "source_verified": true,
+      "screen": "passed",
+      "ipc_geomean": 1.1233569492301796,
+      "cycles": {
+        "perf_median": 7283,
+        "perf_multiply": 17168,
+        "perf_qsort": 144327,
+        "perf_rsort": 129205,
+        "perf_towers": 5710,
+        "perf_vvadd": 3695
+      },
+      "ppa": "passed",
+      "area_um2": 35988.44274096242,
+      "fmax_mhz": 409.1090691170595,
+      "minimum_period_ns": 2.4443359375,
+      "area_ipc_pass": true,
+      "target_metrics_pass": false
+    },
+    {
+      "candidate": "02-lsq-response",
+      "source_verified": true,
+      "screen": "passed",
+      "ipc_geomean": 1.1233569492301796,
+      "cycles": {
+        "perf_median": 7283,
+        "perf_multiply": 17168,
+        "perf_qsort": 144327,
+        "perf_rsort": 129205,
+        "perf_towers": 5710,
+        "perf_vvadd": 3695
+      },
+      "ppa": "passed",
+      "area_um2": 35799.60258096295,
+      "fmax_mhz": 403.6263303113914,
+      "minimum_period_ns": 2.4775390625,
+      "area_ipc_pass": true,
+      "target_metrics_pass": false
+    },
+    {
+      "candidate": "06-combined-xfix",
+      "source_verified": true,
+      "screen": "passed",
+      "ipc_geomean": 1.1233598473819353,
+      "cycles": {
+        "perf_median": 7283,
+        "perf_multiply": 17168,
+        "perf_qsort": 144327,
+        "perf_rsort": 129203,
+        "perf_towers": 5710,
+        "perf_vvadd": 3695
+      },
+      "ppa": "passed",
+      "area_um2": 35873.17321295838,
+      "fmax_mhz": 402.674007078254,
+      "minimum_period_ns": 2.4833984375,
+      "area_ipc_pass": true,
+      "target_metrics_pass": false
+    },
+    {
+      "candidate": "07-combined-original-selector",
+      "source_verified": true,
+      "screen": "passed",
+      "ipc_geomean": 1.1233598473819353,
+      "cycles": {
+        "perf_median": 7283,
+        "perf_multiply": 17168,
+        "perf_qsort": 144327,
+        "perf_rsort": 129203,
+        "perf_towers": 5710,
+        "perf_vvadd": 3695
+      },
+      "ppa": "passed",
+      "area_um2": 35686.18471295954,
+      "fmax_mhz": 405.8660325009909,
+      "minimum_period_ns": 2.4638671875,
+      "area_ipc_pass": true,
+      "target_metrics_pass": false
+    },
+    {
+      "candidate": "08-no-store-hints-xfix",
+      "source_verified": true,
+      "screen": "passed",
+      "ipc_geomean": 1.1233569492301796,
+      "cycles": {
+        "perf_median": 7283,
+        "perf_multiply": 17168,
+        "perf_qsort": 144327,
+        "perf_rsort": 129205,
+        "perf_towers": 5710,
+        "perf_vvadd": 3695
+      },
+      "ppa": "passed",
+      "area_um2": 35857.26643296138,
+      "fmax_mhz": 400.1563110590074,
+      "minimum_period_ns": 2.4990234375,
+      "area_ipc_pass": true,
+      "target_metrics_pass": false
+    }
+  ],
+  "excluded": {
+    "03-fetch-payload": "Known four-state PC/data mismatch",
+    "04-dcache-line128": "Inherited known four-state PC/data mismatch",
+    "05-store-hints-way": "Inherited known Fetch four-state mismatch; no PPA; superseded by repaired combined candidate 06"
+  },
+  "full_qualification_complete": true,
+  "qualified_104": false,
+  "run_root": "/private/tmp/verilogcpu-score104-20261022",
+  "qualification": {
+    "path": "evidence/selected-final-qualification/qualification.json",
+    "sha256": "a97a5f9665798133b36ade93832cb20993c9b09be6f42d76d4496df5f358632b",
+    "local_400mhz_qualification_passed": true,
+    "strict_area_ipc_pass": true,
+    "fmax_500mhz_pass": false,
+    "official_programs": 25,
+    "matrix_checks": 381,
+    "matrix_program_runs": 243,
+    "selected_retirement_traces": 6,
+    "matrix_rerun_after_makefile_fix": false,
+    "matrix_revalidation": "evidence/selected-final-qualification/matrix-revalidation/verification.json"
+  }
+}

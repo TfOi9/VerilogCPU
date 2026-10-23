@@ -17,7 +17,7 @@ make
 
 ## 设计与验证
 
-当前默认配置的本地验收结果为 IPC 1.123357、面积 35744.74 µm²、估算 Fmax 401.41 MHz，达到阶段三及 400 MHz 频率加分门槛；未提交 OJ 判分。源码、完整回归与同源 PPA 见 [当前验收报告](docs/performance-qualification-20261022.md)。此前 100 分配置的 Linux 验收和参数敏感度见 [历史报告](docs/tier3-optimization-20261019.md)。各元件结构和接线见 [文档目录](docs/README.md)。
+当前默认配置的本地验收结果为 IPC 1.123357、面积 35988.44 µm²、估算 Fmax 409.11 MHz，满足面积 < 36000、IPC > 1.12 和 400 MHz 门槛；尚未达到 104 分所需的 500 MHz，未提交 OJ 判分。五项优化的取舍、完整回归与同源 PPA 见 [当前验收报告](docs/score104-optimization-20261023.md)，已合入 main 的 401.41 MHz 基线见 [此前验收报告](docs/performance-qualification-20261022.md)。此前 100 分配置的 Linux 验收和参数敏感度见 [历史报告](docs/tier3-optimization-20261019.md)。各元件结构和接线见 [文档目录](docs/README.md)。
 
 开发回归：
 

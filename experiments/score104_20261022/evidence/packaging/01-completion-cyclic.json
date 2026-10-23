@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+    "--run",
+    "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic",
+    "--out",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/evidence/01-completion-cyclic"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 0.507711875019595,
+  "script_sha256": "ef501dc7e2cbc7a649f0615e16a1b80d577b949eacde582625af6b0cc8626706",
+  "log_sha256": "525a26b2e68ab6e21a30951b1a764bf70b47d5e351e1ceaf17e3399724b6312a"
+}

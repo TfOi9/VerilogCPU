@@ -1,0 +1,52 @@
+{
+  "completed": true,
+  "passed": true,
+  "snapshot_sha256": "98828d90bdb5294267d0c66934febea0b41a6a43d217d537e6af4598606fc86e",
+  "sim_sha256": "8be8de472410f5b0c69476df5e2fc3357c153b97128ff909ef08cbbb0e557afa",
+  "cases": [
+    {
+      "name": "perf_median",
+      "cycles": 7283,
+      "log_sha256": "61f89831fff8b9c9dd6e46ab0a6650b94aebc13ffbb49a6162ce391e1ed521df",
+      "dynamic_instructions": 6961,
+      "ipc": 0.955787450226555
+    },
+    {
+      "name": "perf_multiply",
+      "cycles": 17168,
+      "log_sha256": "0adc42d8d502be5e8cd16465e59460f07f27c5fffdb8a279bd5e315338cd52af",
+      "dynamic_instructions": 21722,
+      "ipc": 1.2652609506057781
+    },
+    {
+      "name": "perf_qsort",
+      "cycles": 144327,
+      "log_sha256": "225d2439a72d959bb6574ab52d3d56d6bbf1778bb746a94a90ec08932264be15",
+      "dynamic_instructions": 139900,
+      "ipc": 0.9693265986267295
+    },
+    {
+      "name": "perf_rsort",
+      "cycles": 129203,
+      "log_sha256": "b64b4a560d3fb7e08819ed3ea04a2f092492621735a9e0cc378d72ee92df396e",
+      "dynamic_instructions": 195719,
+      "ipc": 1.5148177673893022
+    },
+    {
+      "name": "perf_towers",
+      "cycles": 5710,
+      "log_sha256": "8da442699fd5799c90629b9214e10dfb7b9ceff2d026e9f71db7fac8f7ce3e37",
+      "dynamic_instructions": 5278,
+      "ipc": 0.9243432574430823
+    },
+    {
+      "name": "perf_vvadd",
+      "cycles": 3695,
+      "log_sha256": "174995226f3e460c2636d41062102fdfe2c245d6435b9717dce22dc69ca75d22",
+      "dynamic_instructions": 4524,
+      "ipc": 1.2243572395128552
+    }
+  ],
+  "ipc_geomean": 1.1233598473819353,
+  "sources_unchanged": true
+}

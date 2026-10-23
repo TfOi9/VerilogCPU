@@ -1,0 +1,71 @@
+PASS rv32_completion_cyclic_sequence_tb entries=1 clocks=17 checks=77 accepted=3 stalled=4 recover=2 flush=1
+PASS rv32_completion_cyclic_sequence_tb entries=2 clocks=17 checks=79 accepted=5 stalled=4 recover=2 flush=1
+PASS rejected sequence-bad-next
+PASS rejected sequence-drop-lock
+PASS rejected sequence-drop-recover-hold
+PASS rv32_completion_cyclic_select_tb entries=1 ports=1 checks=6
+PASS rv32_completion_cyclic_select_tb entries=1 ports=4 checks=12
+PASS rv32_completion_cyclic_select_tb entries=2 ports=4 checks=172
+PASS rv32_completion_cyclic_select_tb entries=3 ports=1 checks=102
+PASS rv32_completion_cyclic_select_tb entries=4 ports=2 checks=1352
+PASS rv32_completion_cyclic_select_tb entries=5 ports=2 checks=2062
+PASS rv32_completion_cyclic_select_tb entries=6 ports=4 checks=92987
+PASS rv32_completion_cyclic_select_tb entries=7 ports=4 checks=232425
+PASS rv32_completion_cyclic_select_tb entries=8 ports=4 checks=515723
+PASS rejected bad-wrap
+PASS rejected bad-unlocked-ordinal
+PASS completion cyclic selector validation
+PASS four-state-n1-f0-t0-b0
+PASS four-state-n1-f0-t0-b1
+PASS four-state-n1-f0-t1-b0
+PASS four-state-n1-f0-t1-b1
+PASS four-state-n1-f1-t0-b0
+PASS four-state-n1-f1-t0-b1
+PASS four-state-n1-f1-t1-b0
+PASS four-state-n1-f1-t1-b1
+PASS four-state-n2-f0-t0-b0
+PASS four-state-n2-f0-t0-b1
+PASS four-state-n2-f0-t1-b0
+PASS four-state-n2-f0-t1-b1
+PASS four-state-n2-f1-t0-b0
+PASS four-state-n2-f1-t0-b1
+PASS four-state-n2-f1-t1-b0
+PASS four-state-n2-f1-t1-b1
+PASS four-state-n4-f0-t0-b0
+PASS four-state-n4-f0-t0-b1
+PASS four-state-n4-f0-t1-b0
+PASS four-state-n4-f0-t1-b1
+PASS four-state-n4-f1-t0-b0
+PASS four-state-n4-f1-t0-b1
+PASS four-state-n4-f1-t1-b0
+PASS four-state-n4-f1-t1-b1
+PASS four-state-n8-f0-t0-b0
+PASS four-state-n8-f0-t0-b1
+PASS four-state-n8-f0-t1-b0
+PASS four-state-n8-f0-t1-b1
+PASS four-state-n8-f1-t0-b0
+PASS four-state-n8-f1-t0-b1
+PASS four-state-n8-f1-t1-b0
+PASS four-state-n8-f1-t1-b1
+PASS negative-unknown-to-zero
+PASS negative-ignore-discard
+PASS negative-ignore-valid
+PASS negative-ordered-uses-external-id
+PASS negative-slow-uses-fast
+PASS protocol-be1-f0-t0
+PASS protocol-be1-f0-t1
+PASS protocol-be1-f1-t0
+PASS protocol-be1-f1-t1
+PASS protocol-be2-f0-t0
+PASS protocol-be2-f0-t1
+PASS protocol-be2-f1-t0
+PASS protocol-be2-f1-t1
+PASS protocol-be4-f0-t0
+PASS protocol-be4-f0-t1
+PASS protocol-be4-f1-t0
+PASS protocol-be4-f1-t1
+PASS protocol-be4-lsq16-rob16
+PASS protocol-be4-lsq16-rob64
+PASS Fetch payload: 6 positive configurations, 4 rejected mutants /Users/zhaoruicheng/Downloads/VerilogCPU/build/fetch-payload-1792748594767835000
+PASS Fetch payload X: 6 differential configurations, 2 rejected mutants, identical capture netlists /Users/zhaoruicheng/Downloads/VerilogCPU/build/fetch-payload-x-1792748595246086000
+PASS Store hint way: 24 directed, 2 reachable overlaps, 24 strict lint, Verilog 2005, 6 rejected mutants /Users/zhaoruicheng/Downloads/VerilogCPU/build/store-hint-way-1792748596224233000

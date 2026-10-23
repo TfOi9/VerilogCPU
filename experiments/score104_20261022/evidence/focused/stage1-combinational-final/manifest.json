@@ -1,0 +1,712 @@
+{
+  "original_root": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation",
+  "status": "recorded_pass",
+  "scope": "Combinational selector parameter checks; not clocked protocol coverage",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage1-combinational-final/raw-evidence.tar.gz",
+    "sha256": "1c6502ccf5faca1fad7b5e9101a7e4c4ea29cc982f2becad3e77585645e8ff47",
+    "bytes": 27543
+  },
+  "files": [
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-unlocked-ordinal-build.command.json",
+      "path": "bad-unlocked-ordinal-build.command.json",
+      "bytes": 696,
+      "sha256": "17795b4404e21715b848df7590f6c71168d35dfa51f99c1f54b5124d9c84835c"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-unlocked-ordinal-build.exit.json",
+      "path": "bad-unlocked-ordinal-build.exit.json",
+      "bytes": 229,
+      "sha256": "7102d41e97cd8d1f3a5fcf6c49b2ee3961e92844a94d6bae7ecfb465f80ba89d"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-unlocked-ordinal-build.log",
+      "path": "bad-unlocked-ordinal-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-unlocked-ordinal.command.json",
+      "path": "bad-unlocked-ordinal.command.json",
+      "bytes": 175,
+      "sha256": "159f4c7a197eee655d2076e66dc192ffdbb8a37ff61c17584e9e9839da86af7f"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-unlocked-ordinal.exit.json",
+      "path": "bad-unlocked-ordinal.exit.json",
+      "bytes": 222,
+      "sha256": "01df9caf3832a470fa2d48ba758fb9ec5e5c4b6b8fd9f7ca8cb85b9318d97f5c"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-unlocked-ordinal.log",
+      "path": "bad-unlocked-ordinal.log",
+      "bytes": 198,
+      "sha256": "26b92629de4f225afebee08070939e5fde5234ab5b1f2f6e2934e0c28ab00624"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-unlocked-ordinal.v",
+      "path": "bad-unlocked-ordinal.v",
+      "bytes": 28482,
+      "sha256": "0be099d63e1cab26dc9b19b32f02fdb25b662fae47e9e557551b1793a0a8570e"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-wrap-build.command.json",
+      "path": "bad-wrap-build.command.json",
+      "bytes": 672,
+      "sha256": "c5bb30c4455830507ca28f343621234d60355b982458b65a5749be7954aee46b"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-wrap-build.exit.json",
+      "path": "bad-wrap-build.exit.json",
+      "bytes": 216,
+      "sha256": "2e7833e097ba462e27a8989d5cebc4a06d03d55337806c1ff36ed56ad57e354e"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-wrap-build.log",
+      "path": "bad-wrap-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-wrap.command.json",
+      "path": "bad-wrap.command.json",
+      "bytes": 163,
+      "sha256": "cf67569faa0b4fcb5699c2d79ed2d90c34012e3dbba137210cba03e8ac3eed0b"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-wrap.exit.json",
+      "path": "bad-wrap.exit.json",
+      "bytes": 210,
+      "sha256": "3cbc70e63b24f47152bbe781411d5902611ee575475c894773f650af0789ae1b"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-wrap.log",
+      "path": "bad-wrap.log",
+      "bytes": 196,
+      "sha256": "3cc0e1fc924909b1ad7a2183d140e05d1ac8dc92372798158f5f02ff94952c6e"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-wrap.v",
+      "path": "bad-wrap.v",
+      "bytes": 28498,
+      "sha256": "4f75979129b7bdafcc68203a7c37d4f3d7cd69a662be782a90d3e0ee3d6dfa11"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/results.json",
+      "path": "results.json",
+      "bytes": 8987,
+      "sha256": "e341822704491f127dbaf8c97a4702cec3204547b7a0269911f6f383df3f2528"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1-build.command.json",
+      "path": "selector-1x1-build.command.json",
+      "bytes": 657,
+      "sha256": "aed620e7bf5fb2d8f5dbec2deb56cbc5e954adc1eac9876d65a837af180671ae"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1-build.exit.json",
+      "path": "selector-1x1-build.exit.json",
+      "bytes": 221,
+      "sha256": "2e08ae9b4b60af4aadb199b30b24d20e893d6c3f094f0261d176ecab4609da29"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1-build.log",
+      "path": "selector-1x1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1-lint.command.json",
+      "path": "selector-1x1-lint.command.json",
+      "bytes": 307,
+      "sha256": "0a428331a2abf0f3d55beca31a89242302941e7e20f39f7180fdfd8eb539dba6"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1-lint.exit.json",
+      "path": "selector-1x1-lint.exit.json",
+      "bytes": 219,
+      "sha256": "8ffaebb4d9d067fcea841c717d950dfeb5656d0761f15ec7391894e32926b4d4"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1-lint.log",
+      "path": "selector-1x1-lint.log",
+      "bytes": 304,
+      "sha256": "38f202a68dc55f629950cf45f07bc63eb9c110f829c4f53c0932c0947c17032f"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1.command.json",
+      "path": "selector-1x1.command.json",
+      "bytes": 168,
+      "sha256": "f61ef7104650b313089289c2e45ee175745b32acd21bdec786a523bac48c6c36"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1.exit.json",
+      "path": "selector-1x1.exit.json",
+      "bytes": 215,
+      "sha256": "563df7f593441390f784c20fa03820357a34cac593a6e87b71af404268bf261d"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1.log",
+      "path": "selector-1x1.log",
+      "bytes": 178,
+      "sha256": "d2d45f36180271e28f2f0a08064acbee117926f651a5b863100cb2f4245c7b19"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4-build.command.json",
+      "path": "selector-1x4-build.command.json",
+      "bytes": 657,
+      "sha256": "ec4e5b74d9d6c81ffd9951946a072a5f75bfdd52e67f5eb7c3f00526620d3c22"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4-build.exit.json",
+      "path": "selector-1x4-build.exit.json",
+      "bytes": 221,
+      "sha256": "f5b686af6c6310de92baa80ddfc854b6f5881307fd3fb55bb7e3ccaa0c0e5456"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4-build.log",
+      "path": "selector-1x4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4-lint.command.json",
+      "path": "selector-1x4-lint.command.json",
+      "bytes": 307,
+      "sha256": "f84fa32cf3767823f3756fc8a1ddca03aa02153c4d470d218a04311a77cc6e15"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4-lint.exit.json",
+      "path": "selector-1x4-lint.exit.json",
+      "bytes": 219,
+      "sha256": "955d062c9142f1bca929030315289121d3d89f92ce36a42ada6401adc70298eb"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4-lint.log",
+      "path": "selector-1x4-lint.log",
+      "bytes": 304,
+      "sha256": "7d7f29d51ab1cf399a598b1081d159c2f227385dc3d5899396c9a575767007c5"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4.command.json",
+      "path": "selector-1x4.command.json",
+      "bytes": 168,
+      "sha256": "25c058ff3facde635c87410f4671f21d45ff862afa7b7875f704035ba184d8ea"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4.exit.json",
+      "path": "selector-1x4.exit.json",
+      "bytes": 214,
+      "sha256": "8060cf35fb6b33757a0b10bf8585415cb15778ce05dcf32d3451dc31b33697a0"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4.log",
+      "path": "selector-1x4.log",
+      "bytes": 180,
+      "sha256": "6160ea6916e53897042bb603a256db276a01fa40566e235b3dbedafb410c1fde"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4-build.command.json",
+      "path": "selector-2x4-build.command.json",
+      "bytes": 657,
+      "sha256": "d5505d942d4bd3c8733d23d9c85fa4d6d648f5d67ce4b032884258db20938252"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4-build.exit.json",
+      "path": "selector-2x4-build.exit.json",
+      "bytes": 221,
+      "sha256": "a6b8dc09e0d4511a898c956562b5a53b7b2cfde14ab7936202b4c2b0586bd5db"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4-build.log",
+      "path": "selector-2x4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4-lint.command.json",
+      "path": "selector-2x4-lint.command.json",
+      "bytes": 307,
+      "sha256": "f74cc3b078c68043b512b1e057cfe5f06506753e8e068ee6824497afd8ab31bb"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4-lint.exit.json",
+      "path": "selector-2x4-lint.exit.json",
+      "bytes": 219,
+      "sha256": "b6199b37d94f77c773e126f9cb6ade21ccd5013823e92ed3a15327897e06d9d1"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4-lint.log",
+      "path": "selector-2x4-lint.log",
+      "bytes": 304,
+      "sha256": "464b6a536d0ff264a6e0448c42e3770d00f6c129a91b5d7e69da31194a201cda"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4.command.json",
+      "path": "selector-2x4.command.json",
+      "bytes": 168,
+      "sha256": "a39e42db1ea9b81e6a845d26ff0f051be31dcf4c84eef6636fdaad3003db2e6f"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4.exit.json",
+      "path": "selector-2x4.exit.json",
+      "bytes": 214,
+      "sha256": "3752563ad4ccca1a75a254d306b4a71f789e946a3ed73037d22e57c1485c6044"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4.log",
+      "path": "selector-2x4.log",
+      "bytes": 182,
+      "sha256": "0fc832156fbd73f8a5bcfc46e43e444144c5496a228605b0d6106d246e5046eb"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1-build.command.json",
+      "path": "selector-3x1-build.command.json",
+      "bytes": 657,
+      "sha256": "ab2faec7cec3ff5eb751724ff52845f7c0ba3fad597d3e30c221e0600538a804"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1-build.exit.json",
+      "path": "selector-3x1-build.exit.json",
+      "bytes": 221,
+      "sha256": "41299a85229dc65004091ca070fabcd6890d02939df67e830e63a13c0741244b"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1-build.log",
+      "path": "selector-3x1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1-lint.command.json",
+      "path": "selector-3x1-lint.command.json",
+      "bytes": 307,
+      "sha256": "bb39c33224f2cc2e4bfca26f0fd4f23e8a2c771175b1bf0a9fdd47e457caa89f"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1-lint.exit.json",
+      "path": "selector-3x1-lint.exit.json",
+      "bytes": 220,
+      "sha256": "c336ca60a2d82780424d4fa104e91c02236a38f05fe369bb4e9fe00f5ab64b9c"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1-lint.log",
+      "path": "selector-3x1-lint.log",
+      "bytes": 304,
+      "sha256": "f0a878f864510305ca35f5e0a15158d62afe979a3b9a83056e7c618c5f67f4db"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1.command.json",
+      "path": "selector-3x1.command.json",
+      "bytes": 168,
+      "sha256": "88db1ad1feabf2b8750a09ff9c7cea76ae4c0878c764381506e03fba8d99688b"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1.exit.json",
+      "path": "selector-3x1.exit.json",
+      "bytes": 215,
+      "sha256": "a6ec2315b9937ae732cb67337424c572d7b2cee7a530aaf367fef8e29f479d89"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1.log",
+      "path": "selector-3x1.log",
+      "bytes": 182,
+      "sha256": "b19ff19e29b29a7f51e570cb6893afee7b318583a45cd1f593c19e3c1f8ca927"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2-build.command.json",
+      "path": "selector-4x2-build.command.json",
+      "bytes": 657,
+      "sha256": "a0f9c2294a8988f6b1c8c2550c9bd35011a9218bebeefe40f3a900c330dfd8c2"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2-build.exit.json",
+      "path": "selector-4x2-build.exit.json",
+      "bytes": 220,
+      "sha256": "9e0080d0baaaaf57395896fcc4b69af0dd062101447a20dfe11ad4fe292f3fbc"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2-build.log",
+      "path": "selector-4x2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2-lint.command.json",
+      "path": "selector-4x2-lint.command.json",
+      "bytes": 307,
+      "sha256": "939c77f8a9ed87b29dbcc221fd10a00d49f4e712fbf6a26915d478f6d3315e24"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2-lint.exit.json",
+      "path": "selector-4x2-lint.exit.json",
+      "bytes": 219,
+      "sha256": "4ffeaed1f3b02ed0619ab452fb361c7f963966024cf5731e799c9f7734afd647"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2-lint.log",
+      "path": "selector-4x2-lint.log",
+      "bytes": 304,
+      "sha256": "1e44fea2529ad3f0ef916d753a92b8903384b31116d99f7a8de9e358cb0b312d"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2.command.json",
+      "path": "selector-4x2.command.json",
+      "bytes": 168,
+      "sha256": "6b8960ed23aea939c004dc38b133adf8d1fb5352c1f2aead76d26746af253752"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2.exit.json",
+      "path": "selector-4x2.exit.json",
+      "bytes": 215,
+      "sha256": "043be37101946f445983cd3f6b44c28c11e76b662d607de1cc435f9ed9b5d76e"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2.log",
+      "path": "selector-4x2.log",
+      "bytes": 184,
+      "sha256": "46ddccb1a8a4ec25340c1766ebe83958de255c399c7569c755de92a6f42cd365"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2-build.command.json",
+      "path": "selector-5x2-build.command.json",
+      "bytes": 657,
+      "sha256": "f9aa7a1eff6f7fa752c21b5cb9a2e266bd492b55f8eb76d862d2ec7913dfade5"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2-build.exit.json",
+      "path": "selector-5x2-build.exit.json",
+      "bytes": 221,
+      "sha256": "221091019a0c9a2ec5d676270206ffdc644698ca9bc00d4b84a71f905df84006"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2-build.log",
+      "path": "selector-5x2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2-lint.command.json",
+      "path": "selector-5x2-lint.command.json",
+      "bytes": 307,
+      "sha256": "553e09841544e8313d4cb4c51316b953c8d57cd52281d574a5dd2afde16336f2"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2-lint.exit.json",
+      "path": "selector-5x2-lint.exit.json",
+      "bytes": 219,
+      "sha256": "e970f852bd46136beaaa336747c19d97a39febc5fb825e190f4ed2fe25e7a3c1"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2-lint.log",
+      "path": "selector-5x2-lint.log",
+      "bytes": 304,
+      "sha256": "4c4dfabb7c4d1f05f6e8eb7b7906330c5ad18a70d149635b44fbaa956cdb5737"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2.command.json",
+      "path": "selector-5x2.command.json",
+      "bytes": 168,
+      "sha256": "ecc44b46ef0ddb0dcbe3836e005b15ea8e337e1b15067f0530d85109f37fadd0"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2.exit.json",
+      "path": "selector-5x2.exit.json",
+      "bytes": 214,
+      "sha256": "cbeab2d6032f9eda8407d3f9786274315f7520eb3de644c40064f5c79522b3e7"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2.log",
+      "path": "selector-5x2.log",
+      "bytes": 184,
+      "sha256": "f70a968aa667fea177cea370880db3cd37de5038886b41d7355d7151f1556f04"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4-build.command.json",
+      "path": "selector-6x4-build.command.json",
+      "bytes": 657,
+      "sha256": "6c3f4b6186e510cf3560ac045da88938f43c8bbe270f35a991b0ea4986c63344"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4-build.exit.json",
+      "path": "selector-6x4-build.exit.json",
+      "bytes": 220,
+      "sha256": "58d9b8b57b495ab1012c746325359979e059942387a844a38d0e21287ffcdafe"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4-build.log",
+      "path": "selector-6x4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4-lint.command.json",
+      "path": "selector-6x4-lint.command.json",
+      "bytes": 307,
+      "sha256": "f5714cad5edf303fe1541e8b8b3150ec11f274ec61dd11066b8d58937422417e"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4-lint.exit.json",
+      "path": "selector-6x4-lint.exit.json",
+      "bytes": 219,
+      "sha256": "28720e4c4b2f5d9243c9b3f25aba9a1bd7212751569d9935821ca74d75f6dc95"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4-lint.log",
+      "path": "selector-6x4-lint.log",
+      "bytes": 304,
+      "sha256": "819339ecb93e9d5e985bc1d212ab87403c4c58afae01b7ccdb5fcee6e1d51f7e"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4.command.json",
+      "path": "selector-6x4.command.json",
+      "bytes": 168,
+      "sha256": "e31dec39d3c42b9858d17ac06847c8b59f56bbd3202f755f2a698278f10c5198"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4.exit.json",
+      "path": "selector-6x4.exit.json",
+      "bytes": 212,
+      "sha256": "70e39cd3e6aeef4bfc00337b7b0497f8a45a4a8404ced15c44d61f304aec738e"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4.log",
+      "path": "selector-6x4.log",
+      "bytes": 186,
+      "sha256": "c956519742dc2f3cfb91922331c59c58c876c239683fdfd7a7836cce834f7c9f"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4-build.command.json",
+      "path": "selector-7x4-build.command.json",
+      "bytes": 657,
+      "sha256": "6f8b6d0d16eac24371db5ac6a113626042306e856a0b8cac9eacc9951ae0b8b1"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4-build.exit.json",
+      "path": "selector-7x4-build.exit.json",
+      "bytes": 220,
+      "sha256": "ac190d7af97ec6974e63d42db1c01b2fc06ef0843dea180fa36576c9bf1363f5"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4-build.log",
+      "path": "selector-7x4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4-lint.command.json",
+      "path": "selector-7x4-lint.command.json",
+      "bytes": 307,
+      "sha256": "ad7cc5ddfe98abd0ceb2b0cbba6d3c0c8dd1ed169d9b8d410d41570c7abcdd55"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4-lint.exit.json",
+      "path": "selector-7x4-lint.exit.json",
+      "bytes": 219,
+      "sha256": "34a11b83fccb2408b37bf110485e8ca66afe32cd94f149891514221b117e2c1d"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4-lint.log",
+      "path": "selector-7x4-lint.log",
+      "bytes": 304,
+      "sha256": "c67aa5ba3a921757f5c8658b1b4470485224761febafa82c78a61a39ecb4be1b"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4.command.json",
+      "path": "selector-7x4.command.json",
+      "bytes": 168,
+      "sha256": "ca7d9ac375931554fadbc13733d62f12d8429cd8e0ec565015275dd6af4c1b87"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4.exit.json",
+      "path": "selector-7x4.exit.json",
+      "bytes": 212,
+      "sha256": "93842b7a9976aacf9d2c4d651b580a14eb82107c1b51d87e98b94905be6a0436"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4.log",
+      "path": "selector-7x4.log",
+      "bytes": 188,
+      "sha256": "bf3c2cb13566a224fe23fd655d5a7a9f1b97a11edc66bb63a8feaa8e986aae62"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4-build.command.json",
+      "path": "selector-8x4-build.command.json",
+      "bytes": 657,
+      "sha256": "98ddc328c239c1db862ecc854ec06d398f7a45e39341452e1ca2f382cd189d39"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4-build.exit.json",
+      "path": "selector-8x4-build.exit.json",
+      "bytes": 219,
+      "sha256": "66c896c8ce666f678ad3a633f2ef4156f04e5d20299ad7bc1c73e5763b364a0c"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4-build.log",
+      "path": "selector-8x4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4-lint.command.json",
+      "path": "selector-8x4-lint.command.json",
+      "bytes": 307,
+      "sha256": "44e241525f57e3e21f66e51a1454d8a1ad8fea0b63ddc9a16ceebee8e551d07a"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4-lint.exit.json",
+      "path": "selector-8x4-lint.exit.json",
+      "bytes": 219,
+      "sha256": "6df32cbbfba3747d7161d1870301bd3fc69be71f156610687860e0dd3a30a636"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4-lint.log",
+      "path": "selector-8x4-lint.log",
+      "bytes": 304,
+      "sha256": "d5b7e2a37c09f0e60878b085fd97632a76ff80a8f23e602796f90776f117a18a"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4.command.json",
+      "path": "selector-8x4.command.json",
+      "bytes": 168,
+      "sha256": "8088d645fdaf275768eac6ce053f82adedd66f4f0bf6bf489a96a1ec998f3734"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4.exit.json",
+      "path": "selector-8x4.exit.json",
+      "bytes": 212,
+      "sha256": "d76ae3f13003b17e09cf7def4e114c302429d0cac162fd821a0bf674f094ad31"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4.log",
+      "path": "selector-8x4.log",
+      "bytes": 188,
+      "sha256": "018bab7b3e974bae8affea97fece80d66ab88b096febf8ce2cbbb1f37e6ca072"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/synth-1x4.command.json",
+      "path": "synth-1x4.command.json",
+      "bytes": 433,
+      "sha256": "63d4844ebf4f251a0a7ba5467cef58dcae1f534ea2299bc996de8b3f88639e9a"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/synth-1x4.exit.json",
+      "path": "synth-1x4.exit.json",
+      "bytes": 212,
+      "sha256": "00a2ed9e6a15573a0a8b7b045c0dabb8b40d4d3735818aadd1f93e1b039ce8e5"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/synth-1x4.log",
+      "path": "synth-1x4.log",
+      "bytes": 36838,
+      "sha256": "ff983a20ca73098a545a4d3ad99c6276d10c8d65a530addcef1405dd1fef69e1"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/synth-7x4.command.json",
+      "path": "synth-7x4.command.json",
+      "bytes": 433,
+      "sha256": "ef854924fad303e660c9388e8982593a646d75194075b33aedf449690e71f44f"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/synth-7x4.exit.json",
+      "path": "synth-7x4.exit.json",
+      "bytes": 210,
+      "sha256": "5088142322e55d1d6e8bde519fb4c03bef44cc96356bcd67bcacc273e08da851"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/synth-7x4.log",
+      "path": "synth-7x4.log",
+      "bytes": 143503,
+      "sha256": "97fa608eaccbe5eddcc6e96198f9762e19112cee707bac61407072c5c79f6fad"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-unlocked-ordinal.vvp",
+      "path": "bad-unlocked-ordinal.vvp",
+      "bytes": 204804,
+      "sha256": "2e4a78b64611dbf039098d124d0b1c50f18919dd18b43b8c95bc5c65b54f5f7f",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/bad-wrap.vvp",
+      "path": "bad-wrap.vvp",
+      "bytes": 201779,
+      "sha256": "05f62af91c6f2c4cf19bfc0fed8c6db2ffe3e3cf21a65e2a91680489b7b6179c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x1.vvp",
+      "path": "selector-1x1.vvp",
+      "bytes": 69792,
+      "sha256": "c57af47fd669e5b1d9e0903c6780d34bf8d6c5e63ddc87e61f120429e42d4c2f",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-1x4.vvp",
+      "path": "selector-1x4.vvp",
+      "bytes": 128926,
+      "sha256": "57e5af49818848759a3fbbb57fad51416fba09ddd683aff02652ba3908e66e86",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-2x4.vvp",
+      "path": "selector-2x4.vvp",
+      "bytes": 169803,
+      "sha256": "7de316ff9b0cdd066d1cdaa1ebf425efc30918d9e862da70d637d4865cb520fb",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-3x1.vvp",
+      "path": "selector-3x1.vvp",
+      "bytes": 126548,
+      "sha256": "2bf6698f582b80db850aa150c940ef4f5fd29d946180c8402039bf8e3803e612",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-4x2.vvp",
+      "path": "selector-4x2.vvp",
+      "bytes": 201757,
+      "sha256": "3ee6004200cef003de80635b95c2d176b51be78b7df19267bb7893c5fde20ca6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-5x2.vvp",
+      "path": "selector-5x2.vvp",
+      "bytes": 289242,
+      "sha256": "0ce4497038688a5f48cbe0a73439de7f432d72b033cc28d173a2c219559f55d7",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-6x4.vvp",
+      "path": "selector-6x4.vvp",
+      "bytes": 461346,
+      "sha256": "784779f45067a9acdda15827734ad50a8957f3a3f79a7f3f0ef2a889d954a331",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-7x4.vvp",
+      "path": "selector-7x4.vvp",
+      "bytes": 528324,
+      "sha256": "b7aa687b375ac4b094a3e0e997c8d2d085698a07c8e422c527c7980c867ffba2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/selector-8x4.vvp",
+      "path": "selector-8x4.vvp",
+      "bytes": 599935,
+      "sha256": "804bc077086b077f5f5eb07e218142d0d8db759e0764e78ac5529fbe88e566da",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/build/completion-cyclic-select/final-validation/results.json",
+      "archive_path": "focused/stage1-combinational-final/metadata/results.json",
+      "sha256": "e341822704491f127dbaf8c97a4702cec3204547b7a0269911f6f383df3f2528"
+    }
+  ]
+}

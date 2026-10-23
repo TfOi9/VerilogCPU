@@ -14,9 +14,13 @@ ROB completion ready 当前采用全开或全关的 bundle 语义。网络在仿
 
 ## 轮询仲裁
 
-仲裁器保存 one-hot 轮询起点，将每个来源的循环距离送入 [ranked selector](ranked_select.md)，通过并行名次比较和平衡归并树每周期选择最多 `BE_WIDTH` 个有效项。输出 lane 按原循环顺序形成连续有效前缀。只有 `completion_valid_o && completion_ready_i` 才会移除缓冲项，轮询起点更新为最后一个实际交付来源的下一项。
+仲裁器保存 one-hot 轮询起点，使用完成网络内部的专用环形多选逻辑，每周期选择最多 `BE_WIDTH` 个有效项。没有锁定项时，输出 lane 按循环顺序形成连续有效前缀。只有 `completion_valid_o && completion_ready_i` 才会移除缓冲项，轮询起点更新为最高编号实际交付 lane 对应来源的下一项。
 
-轮询依据 ROB ready 而不是 accept 更新。因而已经回滚、generation 不匹配、重复或已经完成的结果虽然不会再次修改 ROB，仍能从完成网络排空，不会永久占用来源缓冲。所有来源具有相同仲裁地位，持续的整数完成流量不会饿死乘除法结果。环回使用常量比较和减法，不使用行为级除法或取模。
+所有被回压锁定的来源先从新候选中排除；锁定 lane 保持原来源，其余 lane 按未锁定 lane 的序号选择候选。对于候选 `e` 与另一来源 `o`，无需先计算二者年龄：若 `o > e`，起点位于 `(e, o]` 时 `o` 更早；若 `o < e`，起点位于 `[0, o]` 或 `(e, SOURCE_COUNT)` 时 `o` 更早。常量区间的 OR 直接译码该关系，平衡加法树统计更早的有效来源数。计数位宽覆盖 `max(SOURCE_COUNT, BE_WIDTH)`，避免来源少于端口数时未锁定端口序号回绕。
+
+各 lane 的选择掩码同时驱动来源释放、槽位编码和 payload OR 树；授权、ROB tag、结果、控制流与异常字段保持原来同一个来源。轮询指针、来源缓冲和回压锁槽的时序逻辑不变，没有增加流水周期。[通用 ranked selector](ranked_select.md) 继续供保留站使用，不再参与完成仲裁。此结构目标是去除通用距离运算及年龄比较；面积和频率收益必须以同源整机 PPA 为准。
+
+轮询依据 ROB ready 而不是 accept 更新。因而已经回滚、generation 不匹配、重复或已经完成的结果虽然不会再次修改 ROB，仍能从完成网络排空，不会永久占用来源缓冲。所有来源具有相同仲裁地位，持续的整数完成流量不会饿死乘除法结果。环回使用常量接线，不使用行为级除法或取模。
 
 ## ROB 查询与写回
 
@@ -31,3 +35,7 @@ ROB completion ready 当前采用全开或全关的 bundle 语义。网络在仿
 新增`make int-rs-reuse-unit`覆盖BE1/2/4与ROB16/32/64的无效广播、同拍唤醒发射、槽位复用、不同物理号、反压锁定、恢复及flush。完整项目回归与新版官方IPC、面积、频率对照见[返回路径优化验收](return-path-optimization-20261014.md)。
 
 仿真协议检查覆盖非法参数、非统一 ROB ready、无握手 accept、越界物理寄存器、重复物理写回和损坏的 one-hot 轮询状态。单元测试使用独立 Python 模型穷举 1/2/4 路后端的来源 mask 与轮询起点，并额外覆盖回压、连续补入、公平性、恢复、flush、异常和 stale/重复 tag。集成测试连接真实 ROB 与 PRF，检查同周期旁路和上升沿写入。
+
+`make completion-selector-unit` 对真实完成网络同时使用旧 ranked selector 和独立环形扫描模型作组合对照，比较 valid、slot、mask 及所有 payload 字段。检查包含 1/2/3/4/5/6/7/8 个来源、1/2/4 个端口、所有起点与互异锁槽布局；小配置和无锁状态穷举有效掩码，大配置对每个锁槽布局覆盖空、满、单有效、单无效及额外掩码。另覆盖 reset/recover 屏蔽、严格 Verilog 2005 lint、综合锁存器和除模运算检查，并要求错误环回与错误端口序号两个负对照被拒绝。命令、日志、退出码和输入哈希保存在 `build/completion-cyclic-select/`，每个子进程均有超时。
+
+同一入口还对 SOURCE_COUNT=1/2、BE_WIDTH=4 执行真实时钟对照，检查稀疏 valid 配统一 ready 的握手、锁定和释放、轮转、recover、flush 与热复位。每组 17 拍，分别执行 77/79 项检查；非一致 ready 的协议错误和三个错误状态更新变体必须被拒绝。组合选择与时序生命周期分别计数，可用 `--temporal-only` 单独复查后者。

@@ -1,0 +1,41 @@
+{
+  "completed": true,
+  "passed": true,
+  "scope": "Stage 2 focused equivalence and existing protocol regressions; no whole-chip PPA or IPC measurement",
+  "base_revision": "0d429af01dccd8ff480f55966cfc4e136d78a88c",
+  "rtl_sha256": "a80a2f9d6cca3e2f91fd07c7220f385c2704074f890f3ca266236a3e74f104bf",
+  "frozen_files_unchanged": true,
+  "focused_four_state_configurations": 32,
+  "focused_four_state_checks": 206848,
+  "focused_negative_controls": 5,
+  "protocol_equivalence_configurations": 14,
+  "protocol_equivalence_output_ports": 22,
+  "handoff_tests": 34,
+  "response_owner_tests": 6,
+  "deep_tests": 17,
+  "tagged_and_posted_tests": 3,
+  "memory_lint_and_memory_unit": {
+    "passed": true,
+    "command": [
+      "timeout",
+      "-k",
+      "5",
+      "600",
+      "make",
+      "memory-lint",
+      "memory-unit",
+      "deep-unit"
+    ],
+    "exit_code": 0,
+    "receipt": "exec command output chunks 24e912 and 48becc; deep-unit machine report is also retained"
+  },
+  "ppa_run": false,
+  "six_program_ipc_run": false,
+  "artifacts": {
+    "evidence/delivery-manifest.json": "fdecc8c232e56f68ecb64bfe44bc29a8a8635e883d3cad4a13bdc452b940d806",
+    "evidence/stage2-lsq-response-decode.patch": "5bf86139ffaf90e235ce75b8285d669255527f4fafa1903b1318ffdfcf2a410f",
+    "evidence/focused-v2/results.json": "924825290458cfa93ec34392edca18059fb1149fbfb1687fbcaed6fbf231e8d8",
+    "evidence/existing-regressions/results.json": "e4da5056d3ab10196719007f28c6a7a60a1a2c223bacd9e267b5ff567224a471",
+    "build/deep-unit/results.json": "c29c0774927000c3b2813a3560947ae2b97e3ff32b0182e3b908ed0e9e6040a2"
+  }
+}

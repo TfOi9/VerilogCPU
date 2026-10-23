@@ -1,0 +1,6 @@
+{
+  "matrix_rerun": false,
+  "historical_gates_qualified": false,
+  "targeted_lint_scope": "Recorded three-command repair check; original report has no source hash. Full new unit/lint gate is the qualification evidence.",
+  "scope": "Exact completed matrix dependencies, coverage and logs were revalidated after only three Makefile lint top-module additions. Original failed or source-drift gates are retained, never counted as passing."
+}

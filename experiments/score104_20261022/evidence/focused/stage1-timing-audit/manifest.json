@@ -1,0 +1,143 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage1-audit",
+  "status": "diagnostic_mixed",
+  "scope": "Timing/cone analysis, including first pre-ABC timeout and subsequent analysis; not qualification",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage1-timing-audit/raw-evidence.tar.gz",
+    "sha256": "067182c100256441363e1489c66139f608f25344a72d08e0328100d76a72ba99",
+    "bytes": 79632
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/attempt1-exit.json",
+      "path": "attempt1-exit.json",
+      "bytes": 258,
+      "sha256": "228f95a391e3fae58e585a63cd6403176e7b8b93a35f38f098fce91e5237a129"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/analysis.json",
+      "path": "final/analysis.json",
+      "bytes": 239490,
+      "sha256": "676d43c6d14ba2c585278a2fa2cfb1564a54e128e3316705f0bd74f35a6204e9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/cone/cone.json",
+      "path": "final/cone/cone.json",
+      "bytes": 1173736,
+      "sha256": "fe101eed18b0dedd1523ac13db78bfb46ff2724a4374c6e96965a20b5f2187fb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/cone/longest-chain.json",
+      "path": "final/cone/longest-chain.json",
+      "bytes": 335432,
+      "sha256": "df7f1b09bd24abe482718393629a285da48e69b41e8c6c58b04416a2ee304808"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/mapped-path-aliases.json",
+      "path": "final/mapped-path-aliases.json",
+      "bytes": 7453,
+      "sha256": "1ff61e58a7b9856f785790801e52f717b44b7bd78ca895f2c18810dc808accf9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/review.json",
+      "path": "final/review.json",
+      "bytes": 5895,
+      "sha256": "923a171f12415b4646582ca26ed5b354ef29e94f883b8f788f010f2310508dd5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/review.md",
+      "path": "final/review.md",
+      "bytes": 4300,
+      "sha256": "d5efce8c6428a6a55dafdf861b92c16235fa279e78c87931fcd619fa8052d78f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/round-robin-flops.json",
+      "path": "final/round-robin-flops.json",
+      "bytes": 549,
+      "sha256": "00a7683fb6d35aca727d648dc1763096d5b08a4d86a4f40512e0b55f9793b511"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final-cone.log",
+      "path": "final-cone.log",
+      "bytes": 3100,
+      "sha256": "8a7d2f7a7eacbe196ea668dc1885579bf4ecbbebf4911be525280207a64a394e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final-inspect.log",
+      "path": "final-inspect.log",
+      "bytes": 1377,
+      "sha256": "17451dd4bbdc5f7fd3e14efc73bef26c1845cfbda93b59f095f54382875f0429"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/preabc-stdout.log",
+      "path": "preabc-stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/preabc.ys",
+      "path": "preabc.ys",
+      "bytes": 1749,
+      "sha256": "3bb7e718638d009e98641525e5a2b0116b1024c019398743fe309d23cbb6f164"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/retry/preabc-stdout.log",
+      "path": "retry/preabc-stdout.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/retry/preabc.ys",
+      "path": "retry/preabc.ys",
+      "bytes": 1755,
+      "sha256": "f4b436b7f64f58a266a1946ec7070becf4510c48b9202cc86f1e321394d8c6c3"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/preabc.log",
+      "path": "preabc.log",
+      "bytes": 14214420,
+      "sha256": "0a184c8f77656144afb0c481e250405992c5a8a37163f89b645cb92d2ee10fed",
+      "reason": "large/generated artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/retry/preabc.json",
+      "path": "retry/preabc.json",
+      "bytes": 270730676,
+      "sha256": "eaf3c91ff2207bfdda0dc82247533f44d8a9c2f47478c69890397e7f748348f0",
+      "reason": "large/generated artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/retry/preabc.log",
+      "path": "retry/preabc.log",
+      "bytes": 16988527,
+      "sha256": "5b84002094d5fbf28965f7da78effe651662b2a0d2282068fc84b58613384f71",
+      "reason": "large/generated artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/attempt1-exit.json",
+      "archive_path": "focused/stage1-timing-audit/metadata/attempt1-exit.json",
+      "sha256": "228f95a391e3fae58e585a63cd6403176e7b8b93a35f38f098fce91e5237a129"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/analysis.json",
+      "archive_path": "focused/stage1-timing-audit/metadata/final/analysis.json",
+      "sha256": "676d43c6d14ba2c585278a2fa2cfb1564a54e128e3316705f0bd74f35a6204e9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/review.json",
+      "archive_path": "focused/stage1-timing-audit/metadata/final/review.json",
+      "sha256": "923a171f12415b4646582ca26ed5b354ef29e94f883b8f788f010f2310508dd5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-audit/final/review.md",
+      "archive_path": "focused/stage1-timing-audit/metadata/final/review.md",
+      "sha256": "d5efce8c6428a6a55dafdf861b92c16235fa279e78c87931fcd619fa8052d78f"
+    }
+  ]
+}

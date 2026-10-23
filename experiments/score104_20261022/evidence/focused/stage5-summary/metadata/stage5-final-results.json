@@ -1,0 +1,47 @@
+{
+  "completed": true,
+  "passed": true,
+  "rtl_unchanged_since_freeze": true,
+  "source_sha256": {
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v": "2536a685346067e181328ad66505129e3293469768d497df2d3664278ba9d70c",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v": "7c30919e3395e79a49bca89897ce431e81bf056d1b88ff93ba497e3828011bf2",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tools/test_store_hint_way.py": "e012687255bb5daef487812d4ba2ca4eefa188c9b88183fd190988fea1998912",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/Makefile": "15a3d9fb51e731a8444e8b9ac48a0d8f055fb4a5d8e19045ceb6b2b875f6b1b9",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/docs/store-hint-way.md": "5db345e637c3af49dac3a287fdd31009d2d4069e798ab1ebe4743cbe0cccfb7c"
+  },
+  "validation": {
+    "directed": {
+      "path": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt3/results.json",
+      "sha256": "d16d1d21eabacd1b4216416a9902149a0696a5150cf15ec717916b4849ca551f",
+      "tests": 54
+    },
+    "replay": {
+      "path": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-cache-error-replay/results.json",
+      "sha256": "14d9a4599a21942396619c8c4d6cb393a5781e575fd7c3f862f2860a63019bad",
+      "tests": 96
+    },
+    "deep": {
+      "path": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/results.json",
+      "sha256": "4b3b05ef4946db0b31dda95b91718a860784f0c6f116b153458cfee71a877b6c",
+      "tests": 17
+    },
+    "directory": {
+      "path": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/results.json",
+      "sha256": "51cc7fba4cb3923238d775c1095fda11616abc5854f2824cc7ce8f6830431ddb",
+      "tests": 4
+    },
+    "dcache": {
+      "command": "timeout -k 5 300 make dcache-unit dcache-lint",
+      "exit_code": 0,
+      "log": "/private/tmp/verilogcpu-score104-stage5-work/dcache-unit-lint.log"
+    }
+  },
+  "failed_attempts": [
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt2"
+  ],
+  "patches": {
+    "/private/tmp/verilogcpu-score104-stage5-work/stage5-rtl.patch": "feb3dcfd189088255b8cb115746bd3dbabef866653cb364f0d58af728df5d7e5",
+    "/private/tmp/verilogcpu-score104-stage5-work/stage5-full.patch": "33600f5f658033480793fd2990a9e15f8251ccc4e4d539949962d313be70b416"
+  }
+}

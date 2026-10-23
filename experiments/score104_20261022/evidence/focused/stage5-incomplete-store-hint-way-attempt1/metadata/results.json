@@ -1,0 +1,63 @@
+{
+  "completed": false,
+  "passed": false,
+  "source_sha256": {
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v": "afa968ad9b3c33b1360b72100ffb6266cf73f5b5fccc38b24fb43971af9ec3fb",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v": "67f89d4ba5a40e0f1bc96b540b0adbb1d3021085d228165a93716a7f4a5b5778",
+    "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv": "c0a2389d5c3211fbd2fbca22a2e2e86edc38eafa9260407d72a55841274098cc",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tools/test_store_hint_way.py": "2ed05763382107e8f9dde19bcf4614956a002acfcabeea8a2a13748839d200ba"
+  },
+  "tests": [
+    {
+      "name": "w1-h0-m1-nb0",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt1/w1-h0-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0358386670704931,
+          "log": "build/store-hint-way-attempt1/w1-h0-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt1/w1-h0-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029923333087936044,
+          "log": "build/store-hint-way-attempt1/w1-h0-m1-nb0-run.log",
+          "log_sha256": "d1f15a2ac11a781f556dbafe554a39dc786f6dfa7217cbaba56113c22318d615"
+        }
+      ]
+    }
+  ]
+}

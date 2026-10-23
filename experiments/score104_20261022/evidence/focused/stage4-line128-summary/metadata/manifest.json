@@ -1,0 +1,20 @@
+{
+  "created_unix": 1792679255.704436,
+  "frozen_source": "/private/tmp/verilogcpu-ipc112-20261022/resume-final-error-prf56/source",
+  "candidate": "/private/tmp/verilogcpu-dcache-line128-20261022/source",
+  "before_sha256": "81c8011c7161dbbc6fffe1d227193dccb563ee142249b0c15ec3acc1c70e4ea4",
+  "after_sha256": "74e997b344283cf3f95e7c5c4d66fa1d99f9f7994e92faa6f8a4aa6c8b6ddc04",
+  "status": "focused-validated",
+  "changed_sites": 4,
+  "synthesis_run": false,
+  "behavioral_equivalence_cases": 77,
+  "compared_output_ports": 21,
+  "changed_root_worktree": false,
+  "deliverables_sha256": {
+    "dcache-line128.patch": "db28a6a08fa6be2c09df9feb0983528a1208cd04125892d5862c065472f28ca6",
+    "report.md": "12486eeb9cdccdd81fd32dfe251d87d6db33422e4db66acd6449b84fd0c436c0",
+    "macro-model.json": "ce2f6d0a9c6678c86810607ca77a342a80d28343b155594d30e1469ee7a934d5",
+    "focused-results.json": "a913cd5d3ee085fcf38b6cdad25d325f4743b0a1e06c4846a23911c9ce23419a",
+    "equivalence-final/results.json": "3eb22ba370a95d6e72340b448aa222989853d02cf1d03ece7abfe41913bace8d"
+  }
+}

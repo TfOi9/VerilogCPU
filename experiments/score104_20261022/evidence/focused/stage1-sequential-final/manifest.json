@@ -1,0 +1,354 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2",
+  "status": "recorded_pass",
+  "scope": "Clocked narrow-source cases and expected negative controls; combinational checks not rerun",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage1-sequential-final/raw-evidence.tar.gz",
+    "sha256": "4307c9486cce8b16760cddc29747e2e2c92fbf1287cb9bf0e0dc0cc66b576e60",
+    "bytes": 18127
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/ranked-sequence-reference.v",
+      "path": "ranked-sequence-reference.v",
+      "bytes": 24312,
+      "sha256": "6ce1155a807610bb5008f6e3fe8f5fc42ee70cf04bdaa7f5a8dd5dccafe16a00"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/results.json",
+      "path": "results.json",
+      "bytes": 5039,
+      "sha256": "73eb0eb905377f33d8d939e0a435e4037bdb02ac1af3a4958153ba84c01f7124"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-build.command.json",
+      "path": "sequence-1x4-build.command.json",
+      "bytes": 680,
+      "sha256": "be96cc1e43bd198c557ab985da44db45f8bc0562b7032652c1b61b139ca7e189"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-build.exit.json",
+      "path": "sequence-1x4-build.exit.json",
+      "bytes": 220,
+      "sha256": "03fd540194a30c1606ef9d61c4a59fd153e463d6400205e0b6c5b67e143afaf3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-build.log",
+      "path": "sequence-1x4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-nonuniform-ready-build.command.json",
+      "path": "sequence-1x4-nonuniform-ready-build.command.json",
+      "bytes": 697,
+      "sha256": "313c23066415397b6b520db459a4dca48ca7d3656afc4f9326755802fad78731"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-nonuniform-ready-build.exit.json",
+      "path": "sequence-1x4-nonuniform-ready-build.exit.json",
+      "bytes": 237,
+      "sha256": "fd1f92f299b0023070f8bab9097ca554bc7282b5e75cb65a7563a923596b464f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-nonuniform-ready-build.log",
+      "path": "sequence-1x4-nonuniform-ready-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-nonuniform-ready.command.json",
+      "path": "sequence-1x4-nonuniform-ready.command.json",
+      "bytes": 158,
+      "sha256": "f0f5fb23f9172b608bb8322e0f178369cf8cefaee39c3e1ccc8fce36ade33fd0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-nonuniform-ready.exit.json",
+      "path": "sequence-1x4-nonuniform-ready.exit.json",
+      "bytes": 231,
+      "sha256": "59ead54389045ffcb027fb157d809c99231f26240a9c497a9e91a14fe4e7264c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-nonuniform-ready.log",
+      "path": "sequence-1x4-nonuniform-ready.log",
+      "bytes": 255,
+      "sha256": "682503b391ea6144aac7411859f7781af3b1fa4508d594e4ac4d832997147630"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4.command.json",
+      "path": "sequence-1x4.command.json",
+      "bytes": 141,
+      "sha256": "cf9bf0e5115ef742f8529301c39fb3bfabf50a479a789b9d22b438a0e6832176"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4.exit.json",
+      "path": "sequence-1x4.exit.json",
+      "bytes": 215,
+      "sha256": "19bb47d227d48f6d2fc1450bd4e0011a1ee5e284953b85524ae1b91805e59e41"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4.log",
+      "path": "sequence-1x4.log",
+      "bytes": 226,
+      "sha256": "10d3b68fb18d96a5c9374596c5942fa96410f4c43ad13f5a3c4eac2cab478802"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-build.command.json",
+      "path": "sequence-2x4-build.command.json",
+      "bytes": 680,
+      "sha256": "15a845597d2061d9e7206e3e57743783d0acafa224157a4c73cb7aad53834982"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-build.exit.json",
+      "path": "sequence-2x4-build.exit.json",
+      "bytes": 221,
+      "sha256": "ff328131fb118200cdd0959d98f1936de18cab8a79699b1d89e6ff89596be1b6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-build.log",
+      "path": "sequence-2x4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-nonuniform-ready-build.command.json",
+      "path": "sequence-2x4-nonuniform-ready-build.command.json",
+      "bytes": 697,
+      "sha256": "cb9ac23ced51517a348b66b4dad0fc4e291ecab60b9f4db04db0582d26376e38"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-nonuniform-ready-build.exit.json",
+      "path": "sequence-2x4-nonuniform-ready-build.exit.json",
+      "bytes": 237,
+      "sha256": "d02951bb89a4c6c10eb62bd28425579ffe2cdb98815b7861fb5c7a7b73424f93"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-nonuniform-ready-build.log",
+      "path": "sequence-2x4-nonuniform-ready-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-nonuniform-ready.command.json",
+      "path": "sequence-2x4-nonuniform-ready.command.json",
+      "bytes": 158,
+      "sha256": "32c9f0484ffb6511a9590872c257a265e42782f9435adffb573533fc2ff6c680"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-nonuniform-ready.exit.json",
+      "path": "sequence-2x4-nonuniform-ready.exit.json",
+      "bytes": 230,
+      "sha256": "0dee4ac70e4c48cbc8a6b6f42f71ea38fcf10942c846a60aa88d42624cb0def3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-nonuniform-ready.log",
+      "path": "sequence-2x4-nonuniform-ready.log",
+      "bytes": 255,
+      "sha256": "682503b391ea6144aac7411859f7781af3b1fa4508d594e4ac4d832997147630"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4.command.json",
+      "path": "sequence-2x4.command.json",
+      "bytes": 141,
+      "sha256": "f072dcf10f7882a80eacee98213ef009b8c38b13f89e4ab3a8692a1e3e120230"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4.exit.json",
+      "path": "sequence-2x4.exit.json",
+      "bytes": 215,
+      "sha256": "d4b91a88e56f3f4e55a10d18258fae60f8abf0a0f7e4e2b297987bf4a313a57f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4.log",
+      "path": "sequence-2x4.log",
+      "bytes": 226,
+      "sha256": "474bab59f2b01586a4814aa22c401a74a99d067e385bf9d5e693d972084c6aeb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-bad-next-build.command.json",
+      "path": "sequence-bad-next-build.command.json",
+      "bytes": 687,
+      "sha256": "4cef2f15d34833f319f3823b1fc6c92b0f0bea73a98d822b8af1f0cff01cfb74"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-bad-next-build.exit.json",
+      "path": "sequence-bad-next-build.exit.json",
+      "bytes": 225,
+      "sha256": "92754db90bfa3fc722509760f1be041200b6f6fb0512eb65fa13e84f7eb79056"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-bad-next-build.log",
+      "path": "sequence-bad-next-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-bad-next.command.json",
+      "path": "sequence-bad-next.command.json",
+      "bytes": 146,
+      "sha256": "dabb7731025335b50264f30f9d48d204660a671ad317bb163a4e1fee893aa6d3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-bad-next.exit.json",
+      "path": "sequence-bad-next.exit.json",
+      "bytes": 219,
+      "sha256": "68b2c0679f768ae4d0af6fa62a920f1b2f38c0a41e8dd2884b6394cbe29c01f9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-bad-next.log",
+      "path": "sequence-bad-next.log",
+      "bytes": 199,
+      "sha256": "15727ae862a473db0731653f3a7647995c4fa6dcfcb35881ddce1bb0191009b8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-bad-next.v",
+      "path": "sequence-bad-next.v",
+      "bytes": 28510,
+      "sha256": "e3801d1aa0a76714df78cfe6b317164a2a5b702756ff44763d3f4892ff404fcf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-lock-build.command.json",
+      "path": "sequence-drop-lock-build.command.json",
+      "bytes": 689,
+      "sha256": "056e8dc760ecd944f8d2960e2c596c80dec828074b72c578864e84c97f138c04"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-lock-build.exit.json",
+      "path": "sequence-drop-lock-build.exit.json",
+      "bytes": 226,
+      "sha256": "aa80441fdefe437d7d78e770c0a360113e68584f1207a7cf6e46c1230d3d1e5c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-lock-build.log",
+      "path": "sequence-drop-lock-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-lock.command.json",
+      "path": "sequence-drop-lock.command.json",
+      "bytes": 147,
+      "sha256": "df7db342245b08f1e6ae70cb5308451788f89eb41c7f13cddd0d49dba1a1b339"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-lock.exit.json",
+      "path": "sequence-drop-lock.exit.json",
+      "bytes": 220,
+      "sha256": "5e9b032ac4b48058e1a856df6f8b69eaefa66878d2872eafad3e728641d7c07e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-lock.log",
+      "path": "sequence-drop-lock.log",
+      "bytes": 211,
+      "sha256": "c79a5b167fdd98cb76bb62dab260333eaa6cf0ace66d14c260a7352dc696d745"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-lock.v",
+      "path": "sequence-drop-lock.v",
+      "bytes": 28486,
+      "sha256": "26e04cf770a95463d0d5fb060ad477cd2a18bbc5674fffb81342613fdf6bdb7d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-recover-hold-build.command.json",
+      "path": "sequence-drop-recover-hold-build.command.json",
+      "bytes": 705,
+      "sha256": "f35bd8665af1ede063873e4183eaea37b039df8ac1c55b5da42dc8713ccd30f5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-recover-hold-build.exit.json",
+      "path": "sequence-drop-recover-hold-build.exit.json",
+      "bytes": 233,
+      "sha256": "aca93cae5efe03d11b02a84617108d727459774aecc49d0d7871ea38c58214b5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-recover-hold-build.log",
+      "path": "sequence-drop-recover-hold-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-recover-hold.command.json",
+      "path": "sequence-drop-recover-hold.command.json",
+      "bytes": 155,
+      "sha256": "c473742a8978198934dd772b5b8bf89b4bc07be55157629b29c47d61cd536003"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-recover-hold.exit.json",
+      "path": "sequence-drop-recover-hold.exit.json",
+      "bytes": 227,
+      "sha256": "580d5884317bcfebbb7faa19b0e3da9794d5e8e77725157a7cd15223b7419706"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-recover-hold.log",
+      "path": "sequence-drop-recover-hold.log",
+      "bytes": 211,
+      "sha256": "5aa647b1881288f9b666ba2f676cf8d46484a70b47fddaadc23458e4457e00da"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-recover-hold.v",
+      "path": "sequence-drop-recover-hold.v",
+      "bytes": 28482,
+      "sha256": "ca6f1ad8c9105eb02132a111e7c3e1986c1e05afac45d1b7dae23020fabd0b2e"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4-nonuniform-ready.vvp",
+      "path": "sequence-1x4-nonuniform-ready.vvp",
+      "bytes": 183385,
+      "sha256": "8acc90e5ae91a9e910e32e55f9ae6e805de328e3d61c13fa0735399b85ef601a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-1x4.vvp",
+      "path": "sequence-1x4.vvp",
+      "bytes": 183042,
+      "sha256": "e9e17911d6ac04928a9f32257431cdb81bc0c816e41e0ac36dbf5d7dbb215d51",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4-nonuniform-ready.vvp",
+      "path": "sequence-2x4-nonuniform-ready.vvp",
+      "bytes": 233401,
+      "sha256": "e245fb085ec539f2a5d6b0a75ddf9b3e16f2936e4f5ba3a0a7f6a8bd67d8ee67",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-2x4.vvp",
+      "path": "sequence-2x4.vvp",
+      "bytes": 233058,
+      "sha256": "4358f701aa648fbb22f262f3e91b03921aaf639b4a1f7e9ee08bd2bd1d260acd",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-bad-next.vvp",
+      "path": "sequence-bad-next.vvp",
+      "bytes": 233054,
+      "sha256": "75b7251787074e5fd59f78eadbd9ebeb74a72d04220876ff62f02bc099c62c51",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-lock.vvp",
+      "path": "sequence-drop-lock.vvp",
+      "bytes": 233004,
+      "sha256": "166e23abe3e68dc1a2ad465c514ef37a2644dd9808c9f08c5f588ab2b6a83655",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/sequence-drop-recover-hold.vvp",
+      "path": "sequence-drop-recover-hold.vvp",
+      "bytes": 232967,
+      "sha256": "1b692161ceed8776bfda72b777e9f21879ac4db5eb92ee702dfac8494a7d8df7",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage1-sequential-20261022-v2/results.json",
+      "archive_path": "focused/stage1-sequential-final/metadata/results.json",
+      "sha256": "73eb0eb905377f33d8d939e0a435e4037bdb02ac1af3a4958153ba84c01f7124"
+    }
+  ]
+}

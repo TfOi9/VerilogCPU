@@ -1,0 +1,2609 @@
+{
+  "completed": true,
+  "passed": true,
+  "overlap_only": false,
+  "source_sha256": {
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v": "9a334bcb0ad82b0cf577cfbbcf7acccd18555b95d330d5d78638b01c69ba3b40",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v": "7ffe4207ef646dcbc9bf64b741ebbca507f2ef7db0dde2b680f18cd88f164153",
+    "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv": "c0a2389d5c3211fbd2fbca22a2e2e86edc38eafa9260407d72a55841274098cc",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_store_hint_way.py": "4825adb4d2204a38c8246182cdc96970baeae3cb25f661e0fff2c17f18e1e55f"
+  },
+  "tests": [
+    {
+      "name": "w1-h0-m1-nb0",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.060175999999046326,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04133608308620751,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0-run.log",
+          "log_sha256": "cde9961b9f167ee933fa1504667ccbdc7d321b366dba79d874734a0d49560ef6"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.13851233408786356,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0-lint.log",
+          "log_sha256": "84f944f3d4dac8c911cc6a2670af64bbee2a54a3898297a12559b892c5c91ffc"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m1-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04618537495844066,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03585345786996186,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1-run.log",
+          "log_sha256": "3d3b82d24927cd4dd9f7cc70a5d9b999a676a07c90b7f7d16593ac5bf0c69f6b"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.15536312479525805,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1-lint.log",
+          "log_sha256": "e0bad76c34631c904bb87b0ec0e6ad138dd3e21933fc820c4950745751ff4d6e"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m2-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03463304089382291,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03349487483501434,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1-run.log",
+          "log_sha256": "56d363a312bfcbd449d209283ab517144a204e6caa14c3d87f310c42fbe4fc6d"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0923147089779377,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1-lint.log",
+          "log_sha256": "332f6a470a38d32380754209c28c77a42c080a545bbec680dd7c16147f6d51e1"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m4-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03594600013457239,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03622437501326203,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1-run.log",
+          "log_sha256": "b2fbe657f3820c9240e707bbe3790b6fd11a2051f9a11b63b3ba74705fc49df1"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09629966714419425,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1-lint.log",
+          "log_sha256": "1199f8a1f6afc4d1740e15053a37704b6a1fea97651bd1d4a09ef5e7bd1a052d"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m1-nb0",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03187479195185006,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030003624968230724,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0-run.log",
+          "log_sha256": "ba6fb92b1b43a7a10b6bee158bdb52bc8c47aebb9a128c49282e1fc19a00f471"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08296516700647771,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0-lint.log",
+          "log_sha256": "af50e654e7ab36e28818a8d6fe2f02aaf53cd7284d076c975c14932e8a7a9b5e"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m1-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.034754165913909674,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03862987505272031,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1-run.log",
+          "log_sha256": "2eb9b2f20db9c899337cf2e637957d3f287b20294f85c612f802090ce45f7a00"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09396820911206305,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1-lint.log",
+          "log_sha256": "9d713bfff697e95599d195bcff3a6143ac20532b031a455eb691770dd87733c4"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m2-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03155537508428097,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0343469160143286,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1-run.log",
+          "log_sha256": "85885fcc718228d717d503106c875badc04bae548f5767e843aee04647cd04b1"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09736925014294684,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1-lint.log",
+          "log_sha256": "4afba61e24a08132b12e4710f3f30e98989d5151baaa66b01a00cf25cdaf9dd6"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m4-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.035754207987338305,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03724491689354181,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1-run.log",
+          "log_sha256": "336c939ba1dc0dd75043aa2ed28a7953bbc0622641ee37b7fb4ac15449a6ea6d"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09745741705410182,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1-lint.log",
+          "log_sha256": "585a322e65295293178d88467e0d72b134d561346cc0bed3de93b044e9aefa27"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m1-nb0",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03440220910124481,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03107879194431007,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0-run.log",
+          "log_sha256": "9c8f5fc643eefc9c7ae0d79e4ec8cd33edae868e4f088e8541f6f2dd2bacc562"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08683737507089972,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0-lint.log",
+          "log_sha256": "b9dc2739afd6160da8d2576eca734ce717aeca8add25ebba901bfd1919787027"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m1-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.05300887511111796,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0467765829525888,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1-run.log",
+          "log_sha256": "30fcd26ff91b695ec3f095b76baa5b58fa651b7f6cd3f8c1436e01f1c0df2134"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.11163854179903865,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1-lint.log",
+          "log_sha256": "501a31fe0f64025840dd0410bb3240b4815e19929e5e7ee4d5809b0f5f3bc775"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m2-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.036223291186615825,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03549604187719524,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1-run.log",
+          "log_sha256": "539a9ede8f706fd139f101a6311b2859ce25ff7af64c210b59fbe3edbb30821c"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0963668751064688,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1-lint.log",
+          "log_sha256": "8a78e2bb16eba1d3ffc73f6637c92767af45a32144775d952a76494a9717aa46"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m4-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03446712507866323,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.036209417041391134,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1-run.log",
+          "log_sha256": "ca5e2c82562d007f0e5c6f3af086360d0782add76dda1ce013f049c63d6f01ca"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0965528329834342,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1-lint.log",
+          "log_sha256": "938b74fa12b729dec171b0a930a00335143195f0468182fd520fc55fff7a6e1f"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m1-nb0",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03424220788292587,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0396240409463644,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0-run.log",
+          "log_sha256": "e6ddfeaa3ec443430203596df429a49b9f57f6d0b751f406756abdd6a145ce42"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08828529203310609,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0-lint.log",
+          "log_sha256": "8c7a1035deae958b17cdc69c17adf5ac205a01a7ecab43c92281b08806db2023"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m1-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.033637250075116754,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03792449994944036,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1-run.log",
+          "log_sha256": "451b3190de0b70a3b614e377f468d5f1f9a77e7391fe57810c4120110e3415cc"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08854212495498359,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1-lint.log",
+          "log_sha256": "63a1cf71c51c6b38ccea1a04f76a1a2b8ed6ab2d4cb39bb69cea12112b3497d8"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m2-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03393766703084111,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04180120793171227,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1-run.log",
+          "log_sha256": "6bf866f8ce9d873016346d9989b392f1328e31dd37c06d0cef3cc5a8c507600a"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09323387499898672,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1-lint.log",
+          "log_sha256": "b9cfa05ec7cbf088f97debf608703013c6aa6226fadfe70818473a28c83fb570"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m4-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04523820802569389,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.05758012505248189,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1-run.log",
+          "log_sha256": "b9fb1153d3dc64d98064b5097e7b4546fdf293610b1afe77e65cba266c485dcd"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.13203079206869006,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1-lint.log",
+          "log_sha256": "07f3fb021e82d28112e704573ce613f5cdf756007f6dafee852411897baeb0ce"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m1-nb0",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.05993362492881715,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.045501790940761566,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0-run.log",
+          "log_sha256": "d476ff6b0e62035dfa35f39f95e2c6017976f9a20da52ae06bae05a14e78109c"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.10473549994640052,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0-lint.log",
+          "log_sha256": "46512e7476615fc2246b13aa95d2c6d3d0d3178072f046147845210caae67f23"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m1-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.043634042143821716,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04309262498281896,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1-run.log",
+          "log_sha256": "e6f5185d682b9b3ffcba707ca2bbf0273bcbc8700187c838241b30a74d1b487b"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.11293249996379018,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1-lint.log",
+          "log_sha256": "7bb28a0b7a908880293be633e79b4942deb0cb9e103eb2e87f48101d9b304676"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m2-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.042378833051770926,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.05546037503518164,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1-run.log",
+          "log_sha256": "536d582ef8f6859fb3efa49cd0c4521c2126d16e4c4eb27311238e1928a713e7"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.1248368751257658,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1-lint.log",
+          "log_sha256": "a935adb55cb96da62e88da9066d4bf46dc6d0dc2edd4042aea7f467f731cb667"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m4-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03470870805904269,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0472119590267539,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1-run.log",
+          "log_sha256": "22b3b0943fe5f6c0d8538309a740f6c2d10093cb79c3b8fcabfae931edfc9faa"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.10104370908811688,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1-lint.log",
+          "log_sha256": "5399847f0eeae9211a6224189ece885f5cfe75022757342db0293eca9a07e0b2"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m1-nb0",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03533562505617738,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03940945793874562,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0-run.log",
+          "log_sha256": "8b243ca54c8ea57f02fbb85690477d91d579f1ec99ae9ce1aecb16e10c644b8d"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0970917500089854,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0-lint.log",
+          "log_sha256": "8a3e65ced968937a5531c86eed935213730da4ce16d1b6cc7a2a79ae2e4e12cd"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m1-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03757175011560321,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.042983666993677616,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1-run.log",
+          "log_sha256": "a775990e747924c27e0b235f76cd3914aa6f5230f0ec9bde379701420e4884d5"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09384004189632833,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1-lint.log",
+          "log_sha256": "165a2c4810cde77ab8cd28c3423549da8b3d7274160824ce8c3431e10b11061b"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m2-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.034746665973216295,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04663483309559524,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1-run.log",
+          "log_sha256": "2ae47b0b30b46b101eacfb87a2bef172bfe2abde2161a6c4c77810f5bfc42076"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.1063780419062823,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1-lint.log",
+          "log_sha256": "ec63ef2f541c3befe718ea9e5de33280e440a159de03e98f6b7f666edeed7e91"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m4-nb1",
+      "passed": true,
+      "overlap": false,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03557020891457796,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04803770803846419,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1-run.log",
+          "log_sha256": "0b674da4c353d7c5afb7268b3040511c01ff2c2bafbfbadceda5328f61dc1bb7"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.10538204200565815,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1-lint.log",
+          "log_sha256": "e07b33bdd3902a819997b0f1aae233ec7b3d4311db32036dd3eb0224f91c624f"
+        }
+      ]
+    },
+    {
+      "name": "rtl-2005",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2005",
+            "-i",
+            "-Wall",
+            "-s",
+            "rv32_l1_data_cache",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/rtl-2005.vvp",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028742749942466617,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/rtl-2005.log",
+          "log_sha256": "799e585ab104f194974f7888462f3974fbf8df2f8a1b7e618e496c2f7da74574"
+        }
+      ]
+    },
+    {
+      "name": "set-wide-revocation",
+      "passed": true,
+      "overlap": false,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03704049997031689,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.020835124887526035,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation-run.log",
+          "log_sha256": "12623ddb65d3685c1231227abf6a71dd457ebbae55ebe602a21734c2796e20e7"
+        }
+      ]
+    },
+    {
+      "name": "missed-victim",
+      "passed": true,
+      "overlap": false,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.034705416997894645,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.021202083909884095,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim-run.log",
+          "log_sha256": "8352f0ae38ffbc3f75bca8f2192686a079df550bb8f359d7f2c61547bc760222"
+        }
+      ]
+    },
+    {
+      "name": "wrong-hit-way",
+      "passed": true,
+      "overlap": false,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.036648083943873644,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.02567091677337885,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way-run.log",
+          "log_sha256": "88d42e994c561b6ce263db2c076fc002699c2c01bde98af496f59ff470a090a4"
+        }
+      ]
+    },
+    {
+      "name": "wrong-refill-way",
+      "passed": true,
+      "overlap": false,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03642491693608463,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.020592625020071864,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way-run.log",
+          "log_sha256": "c3fb77bc8cea87fe1f45f47ef2a82c2f8f7fa3b1187a29a9a8d8ec27d2bd682e"
+        }
+      ]
+    },
+    {
+      "name": "missing-older-conflict",
+      "passed": true,
+      "overlap": false,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04017129191197455,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.02902962500229478,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict-run.log",
+          "log_sha256": "d5b86ae78eabc6cdf3cb2995dcdabe373e40578335dcc87ea2bcfa5ee28f3782"
+        }
+      ]
+    },
+    {
+      "name": "overlap-m2",
+      "passed": true,
+      "overlap": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m2",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.041496749967336655,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m2-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m2"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02931270794942975,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m2-run.log",
+          "log_sha256": "e2034161c05e07a733447810330e431fc943373e89dd011ab73bfaa780e25e10"
+        }
+      ]
+    },
+    {
+      "name": "overlap-m4",
+      "passed": true,
+      "overlap": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m4",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03635304211638868,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m4-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m4"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02958087483420968,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m4-run.log",
+          "log_sha256": "e25ac9cf03a1c9eaddb71b605cea7523d167be71e731052a8bf99eef999e66b5"
+        }
+      ]
+    },
+    {
+      "name": "revocation-over-insertion",
+      "passed": true,
+      "overlap": true,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0376330001745373,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.027131957933306694,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion-run.log",
+          "log_sha256": "58a2a1eaea22a76e4142565181ca1e47eb86d0a81e2f003777c4fa5cb3d98d2c"
+        }
+      ]
+    }
+  ],
+  "sources_unchanged": true
+}

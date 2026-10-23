@@ -1,0 +1,1364 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1",
+  "status": "recorded_pass",
+  "scope": "Final overlap proof: 26 positive, 24 lint, Verilog-2005 and six expected negative controls",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage5-overlap-final/raw-evidence.tar.gz",
+    "sha256": "d6422affed370f04cc3a4e4214cd4fa53c2f57530b1e9031dc51250eaf0d28aa",
+    "bytes": 78394
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim-build.json",
+      "path": "missed-victim-build.json",
+      "bytes": 975,
+      "sha256": "3b2991232a1f3bb48812bdb9dd35725b4ddbe652bd9e17e09b18e12ee3b0569b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim-build.log",
+      "path": "missed-victim-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim-run.json",
+      "path": "missed-victim-run.json",
+      "bytes": 417,
+      "sha256": "63add25e129da9aade28e1032f68732d341f4937af9576635a156c18ed65b04a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim-run.log",
+      "path": "missed-victim-run.log",
+      "bytes": 213,
+      "sha256": "8352f0ae38ffbc3f75bca8f2192686a079df550bb8f359d7f2c61547bc760222"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim.v",
+      "path": "missed-victim.v",
+      "bytes": 61850,
+      "sha256": "7f7f323ac73262c3ac054aaa02485b2fd6453d1baebdb407c3db09215aed5f11"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict-build.json",
+      "path": "missing-older-conflict-build.json",
+      "bytes": 1001,
+      "sha256": "3de159a6ae087ed08927caae01e9dd8484e9f03087ad3744e64cd96031bf67cd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict-build.log",
+      "path": "missing-older-conflict-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict-run.json",
+      "path": "missing-older-conflict-run.json",
+      "bytes": 434,
+      "sha256": "cfa17ab12a6e0b9a1464572fc585bf1a520cfa9affcd405cd97d928f0ee85bbe"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict-run.log",
+      "path": "missing-older-conflict-run.log",
+      "bytes": 210,
+      "sha256": "d5b86ae78eabc6cdf3cb2995dcdabe373e40578335dcc87ea2bcfa5ee28f3782"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict.v",
+      "path": "missing-older-conflict.v",
+      "bytes": 61858,
+      "sha256": "1a5c9c34746590a206ddef61a4f85fc9c0fbcd9090f240b703793143c5b1aca8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m2-build.json",
+      "path": "overlap-m2-build.json",
+      "bytes": 954,
+      "sha256": "2ca5c690944c1e9273070f9097b59bfd3d7bb77c7768ef043000d607db5d87eb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m2-build.log",
+      "path": "overlap-m2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m2-run.json",
+      "path": "overlap-m2-run.json",
+      "bytes": 410,
+      "sha256": "ee1416237f6c4f7a6a96385e299f0df356eedd707010d185a5b0e3c2a39540c2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m2-run.log",
+      "path": "overlap-m2-run.log",
+      "bytes": 274,
+      "sha256": "e2034161c05e07a733447810330e431fc943373e89dd011ab73bfaa780e25e10"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m4-build.json",
+      "path": "overlap-m4-build.json",
+      "bytes": 953,
+      "sha256": "aef01d75a53e87f436edbfcd07204b01cfda2881def46e89a9c77f5628600763"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m4-build.log",
+      "path": "overlap-m4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m4-run.json",
+      "path": "overlap-m4-run.json",
+      "bytes": 410,
+      "sha256": "4057875ab06b0ef1a6395c7e8ee3cab8a2a2d8fc4415e2828fa2ef7775488f07"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m4-run.log",
+      "path": "overlap-m4-run.log",
+      "bytes": 274,
+      "sha256": "e25ac9cf03a1c9eaddb71b605cea7523d167be71e731052a8bf99eef999e66b5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/results.json",
+      "path": "results.json",
+      "bytes": 88859,
+      "sha256": "e39753197afd972ba26302baafff59d0f5466ff45700fd0ace7e7937059e172f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion-build.json",
+      "path": "revocation-over-insertion-build.json",
+      "bytes": 1009,
+      "sha256": "f1105fd9087deb2b0ec2222c70011bbd711b9914f28a73f3177f21c2e2434eb8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion-build.log",
+      "path": "revocation-over-insertion-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion-run.json",
+      "path": "revocation-over-insertion-run.json",
+      "bytes": 441,
+      "sha256": "186073ef1ed651ab693ec61b0df4fa3186b30033a14491ea740722da9625ee2f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion-run.log",
+      "path": "revocation-over-insertion-run.log",
+      "bytes": 294,
+      "sha256": "58a2a1eaea22a76e4142565181ca1e47eb86d0a81e2f003777c4fa5cb3d98d2c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion.v",
+      "path": "revocation-over-insertion.v",
+      "bytes": 61877,
+      "sha256": "703cfec704ef9bd1410bcfa04b0440fab9efbc577dcfe436c09bff0c29c263e0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/rtl-2005.json",
+      "path": "rtl-2005.json",
+      "bytes": 558,
+      "sha256": "db87fcbb577b9737684a8f3360a24d6a04a2921a2f790512437abdb0b2e0cdc4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/rtl-2005.log",
+      "path": "rtl-2005.log",
+      "bytes": 2275,
+      "sha256": "799e585ab104f194974f7888462f3974fbf8df2f8a1b7e618e496c2f7da74574"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation-build.json",
+      "path": "set-wide-revocation-build.json",
+      "bytes": 992,
+      "sha256": "cf93468ce3d21d92a366652e456e400d64ac78734022a1fb3fe2fca51df1f3ef"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation-build.log",
+      "path": "set-wide-revocation-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation-run.json",
+      "path": "set-wide-revocation-run.json",
+      "bytes": 429,
+      "sha256": "2c3224ee6641e3b36641dd32e1ee685a2421620733706f374081685505b3587b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation-run.log",
+      "path": "set-wide-revocation-run.log",
+      "bytes": 213,
+      "sha256": "12623ddb65d3685c1231227abf6a71dd457ebbae55ebe602a21734c2796e20e7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation.v",
+      "path": "set-wide-revocation.v",
+      "bytes": 61850,
+      "sha256": "b106d597a627955fba4782c4ca071eb512fca6c262d75c25df01b718e8039dd9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0-build.json",
+      "path": "w1-h0-m1-nb0-build.json",
+      "bytes": 958,
+      "sha256": "1000cdc59288e7453b68b8dd4a4129cd1da65a2b5cfb3ca0e43c63b0fe64017c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0-build.log",
+      "path": "w1-h0-m1-nb0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0-lint.json",
+      "path": "w1-h0-m1-nb0-lint.json",
+      "bytes": 777,
+      "sha256": "9505919aa255a0e6b806820e7f230ddcb2b9cf4ddd72f204f468f930e314dee0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0-lint.log",
+      "path": "w1-h0-m1-nb0-lint.log",
+      "bytes": 304,
+      "sha256": "84f944f3d4dac8c911cc6a2670af64bbee2a54a3898297a12559b892c5c91ffc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0-run.json",
+      "path": "w1-h0-m1-nb0-run.json",
+      "bytes": 414,
+      "sha256": "e6423f647178779267ac9f13411ddad2076d9a4dcc0f2290eb448fd02387baf3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0-run.log",
+      "path": "w1-h0-m1-nb0-run.log",
+      "bytes": 203,
+      "sha256": "cde9961b9f167ee933fa1504667ccbdc7d321b366dba79d874734a0d49560ef6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1-build.json",
+      "path": "w1-h0-m1-nb1-build.json",
+      "bytes": 957,
+      "sha256": "bc98f2524b46e8142ff1d68c339b7041c630e5edd997b2eac44d831dad86c183"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1-build.log",
+      "path": "w1-h0-m1-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1-lint.json",
+      "path": "w1-h0-m1-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "d666ff7071392c9321afbb49cd2471d2c7146c46801e267effb2cca1b44f8ee3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1-lint.log",
+      "path": "w1-h0-m1-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "e0bad76c34631c904bb87b0ec0e6ad138dd3e21933fc820c4950745751ff4d6e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1-run.json",
+      "path": "w1-h0-m1-nb1-run.json",
+      "bytes": 414,
+      "sha256": "727623462b145551c8cf2426af890f8bf93e8ba7dbdef1228460c683f71a7e6d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1-run.log",
+      "path": "w1-h0-m1-nb1-run.log",
+      "bytes": 203,
+      "sha256": "3d3b82d24927cd4dd9f7cc70a5d9b999a676a07c90b7f7d16593ac5bf0c69f6b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1-build.json",
+      "path": "w1-h0-m2-nb1-build.json",
+      "bytes": 957,
+      "sha256": "ed82631df5afc9ff1fb4239901fb68c49063c01a3c87b3557af04c6e22ddd5fd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1-build.log",
+      "path": "w1-h0-m2-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1-lint.json",
+      "path": "w1-h0-m2-nb1-lint.json",
+      "bytes": 776,
+      "sha256": "333869649557212033f44d14904c2405db7bdef7518827f2eb6ffd64b40ac617"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1-lint.log",
+      "path": "w1-h0-m2-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "332f6a470a38d32380754209c28c77a42c080a545bbec680dd7c16147f6d51e1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1-run.json",
+      "path": "w1-h0-m2-nb1-run.json",
+      "bytes": 414,
+      "sha256": "0d44f5aa5d1ea7d027ee6a14babfc6b0f439099c1dcb4fd5529bcd95eeeec43a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1-run.log",
+      "path": "w1-h0-m2-nb1-run.log",
+      "bytes": 203,
+      "sha256": "56d363a312bfcbd449d209283ab517144a204e6caa14c3d87f310c42fbe4fc6d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1-build.json",
+      "path": "w1-h0-m4-nb1-build.json",
+      "bytes": 957,
+      "sha256": "e9d1b3efe761e18e9e0c363aabc669402843314e61f663048dfbeb4992a47ff6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1-build.log",
+      "path": "w1-h0-m4-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1-lint.json",
+      "path": "w1-h0-m4-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "2030b9d880bd700a709dfc9b73ad9cb45dd97de005218f21ba85b51a53d67228"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1-lint.log",
+      "path": "w1-h0-m4-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "1199f8a1f6afc4d1740e15053a37704b6a1fea97651bd1d4a09ef5e7bd1a052d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1-run.json",
+      "path": "w1-h0-m4-nb1-run.json",
+      "bytes": 414,
+      "sha256": "03c246f21a6816f7f52cc6115d284e60c356c0d149714e50727be203f81f0d2f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1-run.log",
+      "path": "w1-h0-m4-nb1-run.log",
+      "bytes": 203,
+      "sha256": "b2fbe657f3820c9240e707bbe3790b6fd11a2051f9a11b63b3ba74705fc49df1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0-build.json",
+      "path": "w1-h1-m1-nb0-build.json",
+      "bytes": 957,
+      "sha256": "7111e82735e33c4656f4844aa50bdea29915d94315a973363b66726db0a99064"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0-build.log",
+      "path": "w1-h1-m1-nb0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0-lint.json",
+      "path": "w1-h1-m1-nb0-lint.json",
+      "bytes": 777,
+      "sha256": "61739c1730ace2ea1d8fc8412fbfdcc15e34489a3bf0bce8ddf0b40a2d2f1453"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0-lint.log",
+      "path": "w1-h1-m1-nb0-lint.log",
+      "bytes": 304,
+      "sha256": "af50e654e7ab36e28818a8d6fe2f02aaf53cd7284d076c975c14932e8a7a9b5e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0-run.json",
+      "path": "w1-h1-m1-nb0-run.json",
+      "bytes": 415,
+      "sha256": "49a327ccbf62a6ff2c15617bd59c513c7806b0ea6eb4b645a15d1f54c0d5ca0d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0-run.log",
+      "path": "w1-h1-m1-nb0-run.log",
+      "bytes": 203,
+      "sha256": "ba6fb92b1b43a7a10b6bee158bdb52bc8c47aebb9a128c49282e1fc19a00f471"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1-build.json",
+      "path": "w1-h1-m1-nb1-build.json",
+      "bytes": 958,
+      "sha256": "9c0097e3a152e1d63f543483f30e8697d348891e678733439717a182af373b90"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1-build.log",
+      "path": "w1-h1-m1-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1-lint.json",
+      "path": "w1-h1-m1-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "16308acac4bea44c5a375855478ad87560df0d2032497d05af5a4656efdbb106"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1-lint.log",
+      "path": "w1-h1-m1-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "9d713bfff697e95599d195bcff3a6143ac20532b031a455eb691770dd87733c4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1-run.json",
+      "path": "w1-h1-m1-nb1-run.json",
+      "bytes": 414,
+      "sha256": "33ba6e30c5b595132ca48f1f4f6c4afce2b93519ec8bf668a2838a112911e9d9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1-run.log",
+      "path": "w1-h1-m1-nb1-run.log",
+      "bytes": 203,
+      "sha256": "2eb9b2f20db9c899337cf2e637957d3f287b20294f85c612f802090ce45f7a00"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1-build.json",
+      "path": "w1-h1-m2-nb1-build.json",
+      "bytes": 957,
+      "sha256": "e8c9a4965c456b44b45b84e006d0332635e40b0d3383cf050780f2f842a589b7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1-build.log",
+      "path": "w1-h1-m2-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1-lint.json",
+      "path": "w1-h1-m2-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "546ca99e85843ce7aff33464f43415cffdac7cf684c0d72197fe410cdfa53494"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1-lint.log",
+      "path": "w1-h1-m2-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "4afba61e24a08132b12e4710f3f30e98989d5151baaa66b01a00cf25cdaf9dd6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1-run.json",
+      "path": "w1-h1-m2-nb1-run.json",
+      "bytes": 413,
+      "sha256": "154a8f90b0471955885999bbbb5bd72cfd409628a8a389e86a45daab23f30b3d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1-run.log",
+      "path": "w1-h1-m2-nb1-run.log",
+      "bytes": 203,
+      "sha256": "85885fcc718228d717d503106c875badc04bae548f5767e843aee04647cd04b1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1-build.json",
+      "path": "w1-h1-m4-nb1-build.json",
+      "bytes": 958,
+      "sha256": "8c06511efd5a622a9f447f058ef54cbaeda9cde0710ed0537fd351f9428f989c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1-build.log",
+      "path": "w1-h1-m4-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1-lint.json",
+      "path": "w1-h1-m4-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "81d4979b25f45da77fd087ac5bb8a200a6bdf3142dec6998f359c1f7b3cae54a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1-lint.log",
+      "path": "w1-h1-m4-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "585a322e65295293178d88467e0d72b134d561346cc0bed3de93b044e9aefa27"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1-run.json",
+      "path": "w1-h1-m4-nb1-run.json",
+      "bytes": 414,
+      "sha256": "ad762c6545a3cf15007558e15479f93412ac70db9c1721f4c8c62b6a1b0b7f8c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1-run.log",
+      "path": "w1-h1-m4-nb1-run.log",
+      "bytes": 203,
+      "sha256": "336c939ba1dc0dd75043aa2ed28a7953bbc0622641ee37b7fb4ac15449a6ea6d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0-build.json",
+      "path": "w1-h8-m1-nb0-build.json",
+      "bytes": 957,
+      "sha256": "dd72459bc53a5899f92a6569c69e292f07eca455f73183065d4df033fdba18d2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0-build.log",
+      "path": "w1-h8-m1-nb0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0-lint.json",
+      "path": "w1-h8-m1-nb0-lint.json",
+      "bytes": 777,
+      "sha256": "992b33dcc49f991c27ce559730f60fc5555e27e82246a43134efc84e2f4cf473"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0-lint.log",
+      "path": "w1-h8-m1-nb0-lint.log",
+      "bytes": 304,
+      "sha256": "b9dc2739afd6160da8d2576eca734ce717aeca8add25ebba901bfd1919787027"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0-run.json",
+      "path": "w1-h8-m1-nb0-run.json",
+      "bytes": 414,
+      "sha256": "449f67f832f832599f32084976c9379a12104f6bdb1deb411fd7c80d90ff0fcf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0-run.log",
+      "path": "w1-h8-m1-nb0-run.log",
+      "bytes": 203,
+      "sha256": "9c8f5fc643eefc9c7ae0d79e4ec8cd33edae868e4f088e8541f6f2dd2bacc562"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1-build.json",
+      "path": "w1-h8-m1-nb1-build.json",
+      "bytes": 957,
+      "sha256": "3933b298479002e02ab9097e7a82fe802e2cf28f311d177151104323d919c8d4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1-build.log",
+      "path": "w1-h8-m1-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1-lint.json",
+      "path": "w1-h8-m1-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "d0abd6c822bf2e3863d915d5e7ebc2273b7e789c366aebd021d274ec666bed31"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1-lint.log",
+      "path": "w1-h8-m1-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "501a31fe0f64025840dd0410bb3240b4815e19929e5e7ee4d5809b0f5f3bc775"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1-run.json",
+      "path": "w1-h8-m1-nb1-run.json",
+      "bytes": 413,
+      "sha256": "99d97aaba5954d121dbbb8855393def7de18b45f0e4ab222a35e476f944f6c79"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1-run.log",
+      "path": "w1-h8-m1-nb1-run.log",
+      "bytes": 203,
+      "sha256": "30fcd26ff91b695ec3f095b76baa5b58fa651b7f6cd3f8c1436e01f1c0df2134"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1-build.json",
+      "path": "w1-h8-m2-nb1-build.json",
+      "bytes": 958,
+      "sha256": "5fce9e9f05476e9a029feb7c908a4047fe263eee372dc05236543e852e6dc4ea"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1-build.log",
+      "path": "w1-h8-m2-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1-lint.json",
+      "path": "w1-h8-m2-nb1-lint.json",
+      "bytes": 776,
+      "sha256": "3bfba29caffcfae7705c19247647d2217199ffcb7da5b5b2b7c576738f0da66a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1-lint.log",
+      "path": "w1-h8-m2-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "8a78e2bb16eba1d3ffc73f6637c92767af45a32144775d952a76494a9717aa46"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1-run.json",
+      "path": "w1-h8-m2-nb1-run.json",
+      "bytes": 414,
+      "sha256": "6032839c464c2a371eb8504ac7e49ce86a3aac48160c3678c3b3790672069957"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1-run.log",
+      "path": "w1-h8-m2-nb1-run.log",
+      "bytes": 203,
+      "sha256": "539a9ede8f706fd139f101a6311b2859ce25ff7af64c210b59fbe3edbb30821c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1-build.json",
+      "path": "w1-h8-m4-nb1-build.json",
+      "bytes": 957,
+      "sha256": "5676e11a7a1d79a4f943ef340b13a0e2ed54bbe19866dc46ac39c718343db85d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1-build.log",
+      "path": "w1-h8-m4-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1-lint.json",
+      "path": "w1-h8-m4-nb1-lint.json",
+      "bytes": 776,
+      "sha256": "c531d05bc3b7f60313ca983ffa5827e231c1eb01e5bf7e70d8a86d8726f108e2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1-lint.log",
+      "path": "w1-h8-m4-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "938b74fa12b729dec171b0a930a00335143195f0468182fd520fc55fff7a6e1f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1-run.json",
+      "path": "w1-h8-m4-nb1-run.json",
+      "bytes": 415,
+      "sha256": "76886cc0cbd81d1bbae9ff5231644e277e0715ab6e384d795a547ee8fda05d19"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1-run.log",
+      "path": "w1-h8-m4-nb1-run.log",
+      "bytes": 203,
+      "sha256": "ca5e2c82562d007f0e5c6f3af086360d0782add76dda1ce013f049c63d6f01ca"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0-build.json",
+      "path": "w2-h0-m1-nb0-build.json",
+      "bytes": 957,
+      "sha256": "a84cb3b4ba781916eb2c099aebe80cd574413c56fed5394b7f68e03df2243578"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0-build.log",
+      "path": "w2-h0-m1-nb0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0-lint.json",
+      "path": "w2-h0-m1-nb0-lint.json",
+      "bytes": 777,
+      "sha256": "e805b7c61247cf8c721b91db4abf943878f908ebc45cf4a7e7dd0eced0b0190d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0-lint.log",
+      "path": "w2-h0-m1-nb0-lint.log",
+      "bytes": 304,
+      "sha256": "8c7a1035deae958b17cdc69c17adf5ac205a01a7ecab43c92281b08806db2023"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0-run.json",
+      "path": "w2-h0-m1-nb0-run.json",
+      "bytes": 413,
+      "sha256": "1b9ef80a999e827eb0ad58deb5f3b4c375ba5d97c474746fd94a0ef19b2575bc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0-run.log",
+      "path": "w2-h0-m1-nb0-run.log",
+      "bytes": 204,
+      "sha256": "e6ddfeaa3ec443430203596df429a49b9f57f6d0b751f406756abdd6a145ce42"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1-build.json",
+      "path": "w2-h0-m1-nb1-build.json",
+      "bytes": 958,
+      "sha256": "56a096df85b292a284ee00b8e595a2d916fab7105915cc6ccab6f9d7172eb48e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1-build.log",
+      "path": "w2-h0-m1-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1-lint.json",
+      "path": "w2-h0-m1-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "d5700548a64a05648ddea7746b853f8d6da71482cc1e133371614083a4a33f2f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1-lint.log",
+      "path": "w2-h0-m1-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "63a1cf71c51c6b38ccea1a04f76a1a2b8ed6ab2d4cb39bb69cea12112b3497d8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1-run.json",
+      "path": "w2-h0-m1-nb1-run.json",
+      "bytes": 414,
+      "sha256": "44ee47d602ba0a99524e508321e5c7677f078c73014fb19e6fc1331ee84516f7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1-run.log",
+      "path": "w2-h0-m1-nb1-run.log",
+      "bytes": 204,
+      "sha256": "451b3190de0b70a3b614e377f468d5f1f9a77e7391fe57810c4120110e3415cc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1-build.json",
+      "path": "w2-h0-m2-nb1-build.json",
+      "bytes": 957,
+      "sha256": "a27a335da01681ccd38ea8107fa74cd79b646d54f40214822d3d92ae890081a3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1-build.log",
+      "path": "w2-h0-m2-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1-lint.json",
+      "path": "w2-h0-m2-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "05e552bc2000edaf77d202b19f29722bdc6ca8b44f16433bec7f948596ab3e0e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1-lint.log",
+      "path": "w2-h0-m2-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "b9cfa05ec7cbf088f97debf608703013c6aa6226fadfe70818473a28c83fb570"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1-run.json",
+      "path": "w2-h0-m2-nb1-run.json",
+      "bytes": 414,
+      "sha256": "609e78f0bcd6a1800229d2ee76c6760a991bd3338af0d950dae1f6f672b56be7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1-run.log",
+      "path": "w2-h0-m2-nb1-run.log",
+      "bytes": 204,
+      "sha256": "6bf866f8ce9d873016346d9989b392f1328e31dd37c06d0cef3cc5a8c507600a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1-build.json",
+      "path": "w2-h0-m4-nb1-build.json",
+      "bytes": 957,
+      "sha256": "06eb8a627d05665e2692cc203b8daff7d6c54aad6ec6a28cf41b271abed5476a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1-build.log",
+      "path": "w2-h0-m4-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1-lint.json",
+      "path": "w2-h0-m4-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "6ea77682ee043d68ce52ad3c1b86fa3dc65dc092e8fc5527317982846f700c5a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1-lint.log",
+      "path": "w2-h0-m4-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "07f3fb021e82d28112e704573ce613f5cdf756007f6dafee852411897baeb0ce"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1-run.json",
+      "path": "w2-h0-m4-nb1-run.json",
+      "bytes": 414,
+      "sha256": "fbbad8fe48b8d8f36b2ff883f99b8ec5376eb00027c1025281745effb54ceeb5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1-run.log",
+      "path": "w2-h0-m4-nb1-run.log",
+      "bytes": 204,
+      "sha256": "b9fb1153d3dc64d98064b5097e7b4546fdf293610b1afe77e65cba266c485dcd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0-build.json",
+      "path": "w2-h1-m1-nb0-build.json",
+      "bytes": 957,
+      "sha256": "747cd3f7a34b6114e93f007e8379a2254ce825dfc5b1abce6130c043b03d7414"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0-build.log",
+      "path": "w2-h1-m1-nb0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0-lint.json",
+      "path": "w2-h1-m1-nb0-lint.json",
+      "bytes": 777,
+      "sha256": "44a7dbb200163a7100e66390e97b5597fb580b75729a16b3f2e9380c813d4489"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0-lint.log",
+      "path": "w2-h1-m1-nb0-lint.log",
+      "bytes": 304,
+      "sha256": "46512e7476615fc2246b13aa95d2c6d3d0d3178072f046147845210caae67f23"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0-run.json",
+      "path": "w2-h1-m1-nb0-run.json",
+      "bytes": 415,
+      "sha256": "93ef4efd885996ce5f8e15eb7cf51506e4dda5075403079016236c05ce06ad00"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0-run.log",
+      "path": "w2-h1-m1-nb0-run.log",
+      "bytes": 204,
+      "sha256": "d476ff6b0e62035dfa35f39f95e2c6017976f9a20da52ae06bae05a14e78109c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1-build.json",
+      "path": "w2-h1-m1-nb1-build.json",
+      "bytes": 958,
+      "sha256": "0ed94cb80042822fd532b3ccaedd47f5579444b3335057426f624ff898463383"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1-build.log",
+      "path": "w2-h1-m1-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1-lint.json",
+      "path": "w2-h1-m1-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "c0d223b984a86e18517917e7f5181d707b880edae85467a0e1d9cf3a0e22fd67"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1-lint.log",
+      "path": "w2-h1-m1-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "7bb28a0b7a908880293be633e79b4942deb0cb9e103eb2e87f48101d9b304676"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1-run.json",
+      "path": "w2-h1-m1-nb1-run.json",
+      "bytes": 414,
+      "sha256": "fce3aa05d9828a85007a30191b807e5b4e2ad2fe7c0a39db2073f1bfcd2f523f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1-run.log",
+      "path": "w2-h1-m1-nb1-run.log",
+      "bytes": 204,
+      "sha256": "e6f5185d682b9b3ffcba707ca2bbf0273bcbc8700187c838241b30a74d1b487b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1-build.json",
+      "path": "w2-h1-m2-nb1-build.json",
+      "bytes": 958,
+      "sha256": "cbdfd1a55b0278c24c1dc108384a6fd41c105ae43161ae49cace66de1015db62"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1-build.log",
+      "path": "w2-h1-m2-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1-lint.json",
+      "path": "w2-h1-m2-nb1-lint.json",
+      "bytes": 776,
+      "sha256": "89dfbdac297ea241867b91cc2b4df422b0f57d873dd03173cbcc29f04222bee4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1-lint.log",
+      "path": "w2-h1-m2-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "a935adb55cb96da62e88da9066d4bf46dc6d0dc2edd4042aea7f467f731cb667"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1-run.json",
+      "path": "w2-h1-m2-nb1-run.json",
+      "bytes": 414,
+      "sha256": "f7a073bb83129ec361ab27c0a234baeaa2de90f99cbbcdc6209c5f4351d9e22c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1-run.log",
+      "path": "w2-h1-m2-nb1-run.log",
+      "bytes": 204,
+      "sha256": "536d582ef8f6859fb3efa49cd0c4521c2126d16e4c4eb27311238e1928a713e7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1-build.json",
+      "path": "w2-h1-m4-nb1-build.json",
+      "bytes": 957,
+      "sha256": "f7eafa872cf099c254e0acc13e31d50522dfdd386f1d11d238ac5e9a67a3bfea"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1-build.log",
+      "path": "w2-h1-m4-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1-lint.json",
+      "path": "w2-h1-m4-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "3709cd2f2692698a4dd002ba91962b96ed882a6ba8274806f81d14b991ad09df"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1-lint.log",
+      "path": "w2-h1-m4-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "5399847f0eeae9211a6224189ece885f5cfe75022757342db0293eca9a07e0b2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1-run.json",
+      "path": "w2-h1-m4-nb1-run.json",
+      "bytes": 413,
+      "sha256": "ee45da0a9aee2d48cd73ea40ee88f6a26fab593d08009e9158dbf637b463a886"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1-run.log",
+      "path": "w2-h1-m4-nb1-run.log",
+      "bytes": 204,
+      "sha256": "22b3b0943fe5f6c0d8538309a740f6c2d10093cb79c3b8fcabfae931edfc9faa"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0-build.json",
+      "path": "w2-h8-m1-nb0-build.json",
+      "bytes": 957,
+      "sha256": "e586bc1c0ba4d7377145488eb0b8b02e855bca64ae67ce183d2e663b6a902779"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0-build.log",
+      "path": "w2-h8-m1-nb0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0-lint.json",
+      "path": "w2-h8-m1-nb0-lint.json",
+      "bytes": 776,
+      "sha256": "e5df8dbd735d9f2c0ec1f76810cb3ab3aab2807a1a6377d987498f2ba55ec9b7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0-lint.log",
+      "path": "w2-h8-m1-nb0-lint.log",
+      "bytes": 304,
+      "sha256": "8a3e65ced968937a5531c86eed935213730da4ce16d1b6cc7a2a79ae2e4e12cd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0-run.json",
+      "path": "w2-h8-m1-nb0-run.json",
+      "bytes": 414,
+      "sha256": "94e4f4ff9de83961edab590f2f760b1d1733fbf157c42131cd671bcb0203ef96"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0-run.log",
+      "path": "w2-h8-m1-nb0-run.log",
+      "bytes": 204,
+      "sha256": "8b243ca54c8ea57f02fbb85690477d91d579f1ec99ae9ce1aecb16e10c644b8d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1-build.json",
+      "path": "w2-h8-m1-nb1-build.json",
+      "bytes": 957,
+      "sha256": "6387bb7db2e1acec60b273fb721b0fffbce7fa4c20252b525436db22aed4fda2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1-build.log",
+      "path": "w2-h8-m1-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1-lint.json",
+      "path": "w2-h8-m1-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "feeacd4db05a9c91e6af272a11a7dfa715581c762ee96bd34f612d23a45b0abf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1-lint.log",
+      "path": "w2-h8-m1-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "165a2c4810cde77ab8cd28c3423549da8b3d7274160824ce8c3431e10b11061b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1-run.json",
+      "path": "w2-h8-m1-nb1-run.json",
+      "bytes": 415,
+      "sha256": "3127a5a8a2a1bd0050263261017bae3dc1ce287ce8f31f0f9a2dabe5fafd7372"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1-run.log",
+      "path": "w2-h8-m1-nb1-run.log",
+      "bytes": 204,
+      "sha256": "a775990e747924c27e0b235f76cd3914aa6f5230f0ec9bde379701420e4884d5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1-build.json",
+      "path": "w2-h8-m2-nb1-build.json",
+      "bytes": 958,
+      "sha256": "d37e54b478acef67485b0ec68fcd65a9987330b59275f751d96a52dfc2c026bf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1-build.log",
+      "path": "w2-h8-m2-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1-lint.json",
+      "path": "w2-h8-m2-nb1-lint.json",
+      "bytes": 776,
+      "sha256": "5d60cdd71d30ff22f23dbdfc8c9f4fe7d0bc8ebe9b7c16b3c308238b87253614"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1-lint.log",
+      "path": "w2-h8-m2-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "ec63ef2f541c3befe718ea9e5de33280e440a159de03e98f6b7f666edeed7e91"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1-run.json",
+      "path": "w2-h8-m2-nb1-run.json",
+      "bytes": 414,
+      "sha256": "0de26c5756d7a27856938d1ae85406ec15649e2d01070b420fdfe6d942d728cd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1-run.log",
+      "path": "w2-h8-m2-nb1-run.log",
+      "bytes": 204,
+      "sha256": "2ae47b0b30b46b101eacfb87a2bef172bfe2abde2161a6c4c77810f5bfc42076"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1-build.json",
+      "path": "w2-h8-m4-nb1-build.json",
+      "bytes": 957,
+      "sha256": "9f4be21cfeadcb80f217b9dd2b003feec7dbb8316c9ff279e7612a98d3d40be7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1-build.log",
+      "path": "w2-h8-m4-nb1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1-lint.json",
+      "path": "w2-h8-m4-nb1-lint.json",
+      "bytes": 777,
+      "sha256": "eb2c8724ef1dc05b75f06bc7b3f0e5be87b63c9e51cd7a61856e1b68eb8938b4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1-lint.log",
+      "path": "w2-h8-m4-nb1-lint.log",
+      "bytes": 304,
+      "sha256": "e07b33bdd3902a819997b0f1aae233ec7b3d4311db32036dd3eb0224f91c624f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1-run.json",
+      "path": "w2-h8-m4-nb1-run.json",
+      "bytes": 414,
+      "sha256": "65120e155132505dc01c74726b40b0fd7edc4029d8bb2bcca76136e296e1f477"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1-run.log",
+      "path": "w2-h8-m4-nb1-run.log",
+      "bytes": 204,
+      "sha256": "0b674da4c353d7c5afb7268b3040511c01ff2c2bafbfbadceda5328f61dc1bb7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way-build.json",
+      "path": "wrong-hit-way-build.json",
+      "bytes": 975,
+      "sha256": "7dcc0db50ac12a623fb3aff0c0d9669b983a2666330fe7e020beef1e486916b9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way-build.log",
+      "path": "wrong-hit-way-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way-run.json",
+      "path": "wrong-hit-way-run.json",
+      "bytes": 416,
+      "sha256": "56f32253a15d208553e85c833b8029f93bd99b6e1b3bf244c9826b2c4c9f8c80"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way-run.log",
+      "path": "wrong-hit-way-run.log",
+      "bytes": 213,
+      "sha256": "88d42e994c561b6ce263db2c076fc002699c2c01bde98af496f59ff470a090a4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way.v",
+      "path": "wrong-hit-way.v",
+      "bytes": 61888,
+      "sha256": "dc9fecc8fe239d7050ee0dbe7a9d1a2b8d2cef199b63e28e7d9f5418b35a45af"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way-build.json",
+      "path": "wrong-refill-way-build.json",
+      "bytes": 983,
+      "sha256": "585dca5b34bec2ef7ec22b5c41b8552df511de751b1d62dc04b5538ed4243431"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way-build.log",
+      "path": "wrong-refill-way-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way-run.json",
+      "path": "wrong-refill-way-run.json",
+      "bytes": 423,
+      "sha256": "e2786d0a5f4ffc19e9ca1d8651ec1bda87d10dae51bd068bd2b7f48a46986d83"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way-run.log",
+      "path": "wrong-refill-way-run.log",
+      "bytes": 213,
+      "sha256": "c3fb77bc8cea87fe1f45f47ef2a82c2f8f7fa3b1187a29a9a8d8ec27d2bd682e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way.v",
+      "path": "wrong-refill-way.v",
+      "bytes": 61886,
+      "sha256": "c884cdefb4c00e60e4b204f7f1fdf7547c275c4a8f1e0ee9f8ef98007389ff2b"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missed-victim",
+      "path": "missed-victim",
+      "bytes": 361137,
+      "sha256": "18085b8bc23166daf57a39bf8cba91ab9f3c1cc79912e0cbde5998edd2c422e4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/missing-older-conflict",
+      "path": "missing-older-conflict",
+      "bytes": 361009,
+      "sha256": "b12be26935a0eaadf49773ca070cef2fdbb81d6e266b629080e2e4bb81cac659",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m2",
+      "path": "overlap-m2",
+      "bytes": 361345,
+      "sha256": "357e4a3a61b946b5e0b24a41236e6266190dc7b3e85b8589aa3fb5f4ca443188",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/overlap-m4",
+      "path": "overlap-m4",
+      "bytes": 367526,
+      "sha256": "56b5bf9c136ea662710cf01e086e3e8538e0504a8d25956264415891e37182c9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/revocation-over-insertion",
+      "path": "revocation-over-insertion",
+      "bytes": 361371,
+      "sha256": "bf2b58799318f9a9c5824d13a13726f98f61566040812a26a35d2d3488744883",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/rtl-2005.vvp",
+      "path": "rtl-2005.vvp",
+      "bytes": 151092,
+      "sha256": "0ad4431db8bea02b6800f6164a37adaf5ab1f13efd0d91005d1dff45b39af547",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/set-wide-revocation",
+      "path": "set-wide-revocation",
+      "bytes": 361143,
+      "sha256": "7569e987e1d3af5b90ce809673de7b2e37953de68771513caa242be45e0b0e60",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb0",
+      "path": "w1-h0-m1-nb0",
+      "bytes": 283534,
+      "sha256": "6d2a7ff3bb5bbfe42e0ae14d59be3dbe5eb0410dc0c7524afc6d2793efa11fbf",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m1-nb1",
+      "path": "w1-h0-m1-nb1",
+      "bytes": 288227,
+      "sha256": "3edd637449b565257fc38d46c1726f6631ce8cfb62c5b6d0289933cf14eb760a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m2-nb1",
+      "path": "w1-h0-m2-nb1",
+      "bytes": 303398,
+      "sha256": "3cdc45bc4eca3983a9b000f5b5ec42495728d5e304b743d197640d620ac50089",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h0-m4-nb1",
+      "path": "w1-h0-m4-nb1",
+      "bytes": 309573,
+      "sha256": "c001fd22758d0faf126697766fcbc96898e4816d56871ea6d730c221d8d145ae",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb0",
+      "path": "w1-h1-m1-nb0",
+      "bytes": 293522,
+      "sha256": "dadffd6baf85a322033d0e04b5f8232d3fb80ffac78b94684f9c113edba6a484",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m1-nb1",
+      "path": "w1-h1-m1-nb1",
+      "bytes": 298214,
+      "sha256": "98e21f87e16eaa99025efd2002f4e3cedd3069fbcef98690bf9e3a9485ff6470",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m2-nb1",
+      "path": "w1-h1-m2-nb1",
+      "bytes": 313387,
+      "sha256": "649d51396faad7a467fa6b892035f4810dec88f58905d97f22c659fd71daf145",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h1-m4-nb1",
+      "path": "w1-h1-m4-nb1",
+      "bytes": 319562,
+      "sha256": "98e9921c9502bd8ea19b74625dd95ab25213c9b9dc30280930f22fa95bd9d68a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb0",
+      "path": "w1-h8-m1-nb0",
+      "bytes": 294094,
+      "sha256": "c4c5f99e5155d1e392d9fbae9a046461bd965dc13912bedcdc98872cc7655ea6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m1-nb1",
+      "path": "w1-h8-m1-nb1",
+      "bytes": 298786,
+      "sha256": "99ada81861f267a2bee3b1227b9c510be5230a630d6de56569aaafd6e21b3b07",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m2-nb1",
+      "path": "w1-h8-m2-nb1",
+      "bytes": 313959,
+      "sha256": "a77f5c16a99917f2d2edbd6509544d227d133cde25c383c9df10e7bd7fc5e695",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w1-h8-m4-nb1",
+      "path": "w1-h8-m4-nb1",
+      "bytes": 320134,
+      "sha256": "ad9a8980fa1e69bf6770777a7c005ae4e05ab60de9fcce43c773f090c2aac4b6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb0",
+      "path": "w2-h0-m1-nb0",
+      "bytes": 332912,
+      "sha256": "ef5a15381641f16aff5b87da2723d127175d64930003fd205047593014b35a01",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m1-nb1",
+      "path": "w2-h0-m1-nb1",
+      "bytes": 337605,
+      "sha256": "e1611693d96c0810860209193c61a7cd5d4dc611ed63697f51acd55f0361294f",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m2-nb1",
+      "path": "w2-h0-m2-nb1",
+      "bytes": 352766,
+      "sha256": "9f2351d82e6b1926e07167a2bb6370e927cfde058ac1e6f119ed3c0d99eec801",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h0-m4-nb1",
+      "path": "w2-h0-m4-nb1",
+      "bytes": 358946,
+      "sha256": "2cb95dd9b61f57e4e90c408588beec4f602e6d1f8000dd12d19a4145cf3e9793",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb0",
+      "path": "w2-h1-m1-nb0",
+      "bytes": 342901,
+      "sha256": "9f72231eb5f769f99e552d768285ec71a30bd54067a9f1a9eefde4ed1cd3caf3",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m1-nb1",
+      "path": "w2-h1-m1-nb1",
+      "bytes": 347593,
+      "sha256": "54bc09aef0bd47276b8812b0eb35397701bf26ff7f777caedb7e010520130342",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m2-nb1",
+      "path": "w2-h1-m2-nb1",
+      "bytes": 362754,
+      "sha256": "c8d94b57b03c9056b509c5c02e13475f60a3153b33d3b7287a0e073336388c57",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h1-m4-nb1",
+      "path": "w2-h1-m4-nb1",
+      "bytes": 368935,
+      "sha256": "fb299e50f18bce311ec6ca80d3070d5169c5618042f25c619ea7d826a86a7e0d",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb0",
+      "path": "w2-h8-m1-nb0",
+      "bytes": 343473,
+      "sha256": "aa895aa121ef96054802114a67942f0dc8c99bca385d55ea2112f2a7cbc53c9c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m1-nb1",
+      "path": "w2-h8-m1-nb1",
+      "bytes": 348165,
+      "sha256": "a0f40c3ac44bc040e76ed5d3b28fbe40f871e0e477746660fe49c94d139324d9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m2-nb1",
+      "path": "w2-h8-m2-nb1",
+      "bytes": 361229,
+      "sha256": "ce53c73072ec7b71c18e8123a1e9f77fe1c6e88efbc6e43ab8621df8882844c4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/w2-h8-m4-nb1",
+      "path": "w2-h8-m4-nb1",
+      "bytes": 367410,
+      "sha256": "d262ac4668e95eefea1b236eb3664cff57e4be45007d85b2415411d39e625213",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-hit-way",
+      "path": "wrong-hit-way",
+      "bytes": 362763,
+      "sha256": "c29ec3ea59795bf462b3bc97f4f7530b1d1254b3bcb24e5118f8c1276bce57ac",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/wrong-refill-way",
+      "path": "wrong-refill-way",
+      "bytes": 361241,
+      "sha256": "96fe1ac7d99b83c564a6d077bb43ac6c962f610112e8f773c8e2bb75c82efa55",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-overlap-full-20261022-v1/results.json",
+      "archive_path": "focused/stage5-overlap-final/metadata/results.json",
+      "sha256": "e39753197afd972ba26302baafff59d0f5466ff45700fd0ace7e7937059e172f"
+    }
+  ]
+}

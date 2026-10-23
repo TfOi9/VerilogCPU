@@ -1,0 +1,16 @@
+{
+  "completed": true,
+  "passed": null,
+  "returncode": 0,
+  "elapsed_seconds": 0.6583747500553727,
+  "timeout_seconds": 120,
+  "case": "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026-Testcases/perf_median",
+  "code_sha256": "e87ee515809b14a75712b2b537f95b5e5dce2fc2ab25ddc85fd91255e4e0a30c",
+  "code_unchanged": true,
+  "stdin_sha256": "04ccd81a70958168589b7e5101b9000a71ab43fc7384881b3aa2fee72ad98736",
+  "stdout": "0\n",
+  "stderr": "CPU2026 cycles=7283\n",
+  "expected": "0\n",
+  "source_snapshot": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic/snapshot.json",
+  "default_build_receipt": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic-delivery/default-build.exit.json"
+}

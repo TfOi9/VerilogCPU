@@ -1,0 +1,178 @@
+{
+  "completed": true,
+  "passed": true,
+  "sources_unchanged": true,
+  "source_sha256": {
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_cpu_core.v": "a4e3e446012fd67f127d030c475797b1714b74f5c1231fc8ff423cedaa014109",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32im_decoder.v": "3ce6671c29569caa6078ab0207a97af73ab4a7244cba962fd1d513c6cc093b84",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_issue_arbiter.v": "b568f1a9420a796784fab9d2765c1b09ea3045dace6378de11502dd57e83154e",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_l1_cache_axi_bridge.v": "6488540c96f622b2905081873df83789c37787531297181b4a7c80ad7fafff05",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32im_defs.vh": "f53bfa40d9f8847dd83af31ba01553722820e7f238f04fb9eb4b6fdba4312432",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32i_alu.v": "e7d2dec003603f806349a3f0ac07bd1b1fe126b29648a00ffce359f80d40d9fd",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_load_store_queue.v": "a80a2f9d6cca3e2f91fd07c7220f385c2704074f890f3ca266236a3e74f104bf",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_decode_rename_dispatch.v": "df3a4a6d22c1854006eeeca365858cc7b7dd3840d95bb6f5a8ebe2f2f9ce2ab5",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_fetch_pipeline.v": "148c2e1da577389c2d240aa7906123ee0e1159d218b1e1e937e1a8d2669ddabd",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32m_multiplier.v": "c869c50e0339a87db83c536c2efe4bc0d4a2bd15b7e069053cf20f5663e42de4",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/.gitkeep": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_rename_unit.v": "83a3e861e89eb59d59ad7af707e56e72553e2aab640f93628336c4659c46c072",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_branch_predictor.v": "2a3f4bc299aaf69fcb76a8b13b0c8965e1f296c2c137f9ac5625c8f4a055a371",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_memory_reservation_station.v": "92e5aa41398a6ef7c7ccabfc867527a07e427a65378591685c7cab7e1b76cc88",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_reorder_buffer.v": "cb13fe26dce336c397afc7af19af5a3731e46825c1b47e46b99fb3e96da79c00",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32m_divider.v": "96bb78f8b6062d5ecfacc7faa979bdd9061b15fcb131b7a49a855988251909b0",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_l1_data_cache.v": "81c8011c7161dbbc6fffe1d227193dccb563ee142249b0c15ec3acc1c70e4ea4",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_l1_instruction_cache.v": "239970c3844e012b313adfed6f5d166395115e281c3d4a2bc8890a10db4b60bf",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_physical_register_file.v": "e6df809a811a34fd8b22b34390f877aab38f9cf567f318134a797a49856f7564",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_completion_writeback_network.v": "77f44700493bbcd6ded13393cc5b7cc9791604268ccbde724939af85cb8988fe",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_ranked_select.v": "5d431c0a9f2c2bba8bf5d921c785fd8c485f253ac43d51eafae2a3cdeee72f11",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_mdu_reservation_stations.v": "e701426dad6d37e1cb143c98d605e0d759930e0b77bd3812bb534b6f3d0be9aa",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_integer_reservation_station.v": "6485ce16127d8ecb238d4ce598b064930782ef8eefeb659bb554db61422d0ca4",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/student_top.v": "dc2af684fe2b7580f3429647580a11921792bd6ec98e1297c942801bcc74b31b",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_main_memory_tb.v": "e7f74ea1526fafb2836b469bea8e38aef9340b1221444ea045d253e0044f1c48",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_lsq_response_decode_tb.v": "422e4a83b2a3e255d15734f692fe6b6cb50e227f8fc019a16c261a830b4f1387",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_fetch_line_buffer_tb.v": "6d0b97bb553db76828f53e916f26a4e4596bf7b76dc1cdb6da3d802afeb0e3a6",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_load_store_queue_tb.v": "0a73897d4fe91594bc90b73fb35e4803246e1d951f36104bcce45a267a11370d",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_decode_rename_dispatch_tb.v": "e1f13558013d77a8c7138a70466d63990c9cb44d4ba0fe258a321a1a8861ccc1",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_mdu_reservation_stations_tb.v": "4006e5214a8a8c5a88743b1bf6628e8815bc3b60edf1ed2f8c178b16945a6044",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_lsq_tagged_tb.v": "5eef2f5a9f67fc804fad1e628e09b6aa5b1f5a1ebda1469e1735131cd5f6f2b3",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_posted_store_tb.v": "b389278a7a991b250e466888d45e9ac64794d997fd8085626c9804d3298a1f11",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_reorder_buffer_tb.v": "fa1b0e6556e68bf3ba9e57ef25e33eb94dda260eb4e425c2de8907dcc7e5347e",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_fetch_pipeline_tb.v": "91678ac54901dd9dbaf94ec20d967e9d6d19071592108a4a1efa54aff6d87190",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cache_posted_random_tb.v": "7c0c3119c3cfc0aa0dbaf192095511785d0a642b138ae47e3ee81f8f1bb9c0de",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_rename_unit_tb.v": "a9a48e88a9c7463189e8d72f37e1cba3a63bb99ff0c7c7d85f5eb30e7025969d",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_store_confirm_tb.v": "cf5f94d5cec79cc21521e241361d1c0cd923834a7594b62f424d178b8042e57f",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_lsq_handoff_tb.v": "f3b706f228944e060101bc2402854c65f896d82b00fe89ddaa6632d858c85dab",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_branch_predictor_tb.v": "0b267ddf1e5727076816cb02da15f6783a5cecc75b93f049bd68b0c2a49360f9",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_fetch_reset_tb.v": "e8a95391e949579095fcf827b7e4dc8b5fcaf9b7479b2937b7fa44139312eb38",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cache_hum_tb.v": "0b513946817c1eb644b999a4c2b163d0bb29d68af453097e1805aaddeb0d5c24",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cpu_core_dual_issue_tb.v": "d3d5bda63dac4c74fa351771ede38b088bee1321d2e53ea4faf0a0be595ba71e",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cache_mshr_tb.v": "6bc96d7752c883140b1525bddf494fc089a65fdad4af4fa7076212923ccba9a1",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_result_bypass_tb.v": "ceaab210c872488d92ff56fa0b58a6f803568771423028952c5c339016a3cea2",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_l1_cache_wide_bridge_tb.v": "75a790616bca59b980045f9d025c6bebd3fa57f71636454e5797acef9016428c",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_l1_instruction_cache_tb.v": "158ac5599e72147cce6acdc384717079586010a5e205266204f6105bedf2eb3a",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_lsq_posted_wrap_tb.v": "c005aa84b9a47c2e95db08123929e663fbb2c721f8dc9fecd678833650eb3524",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_integer_reservation_station_tb.v": "a882586d664f89d0a167fe07cd866463670ab164b1236f939d5091e3b3bc23c7",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cpu_core_alignment_tb.v": "bc54a1be8d632b503aed325d4b577ba808a2a30e07202ea022bef91ebc2d0c2a",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cpu_core_posted_tb.v": "a09c57b18300dc1982df11ba9f3dbc3c1d8a84d82e091bcd604c851227e4dbd4",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cpu_core_width_tb.v": "556ca94230f2c62cca87885821a452847e9fbb490c25942dcf83f036b429607d",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cache_error_replay_tb.v": "0134888d5d8cc1c1e2bd034f77ed9c9dd998d0b0c434aa0d14ea1fbcd1abb1d5",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_completion_writeback_network_tb.v": "1ebd65f142758be54a3f699acdea2c760054ccc9928b3d8bd65e54769f7e1411",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_issue_arbiter_tb.v": "3603ee35c556d71b93d7c51b5d5035e39ff4ca4111760f2c0b0c5abec105b43f",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_fetch_icache_integration_tb.v": "2cc05604ccc7f1ae1714a97cf8240f2045a8a7608f89aadf8edbf3d0752d1f21",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cache_multi_mshr_tb.v": "cde6620136c127a64f6d1e530f43a282b9e862e9cad4471958b7bc6feda684d6",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_l1_data_cache_tb.v": "8845471bd18ee49c9a40215a96fab595178b4f22b75c76aa437642f1d8cd97d0",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_l1_cache_parameter_tb.v": "c0de3c10aaa2bb5371f0fd728f50c5d19290fe645c15fa914b8d05c484487f4b",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_completion_writeback_integration_tb.v": "86e8c68f3eb402eab0ba1baac70ecc5f195d00749c27dc9c4fa789ba915eb778",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_l1_cache_axi_bridge_tb.v": "255061e5e90cd7d7c54d3fb2795c596f9bf4176a95cb62c84f711ee89301ceda",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_physical_register_file_tb.v": "fcaf0156287eca0a8437cca1788921cbeb03d4fd82b2f7569b20ff792c3d1cec",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32m_multiplier_tb.v": "64b585a045d4bf09072e7e84d88ba4da7d348f619967992b64e4e982886a3f82",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_result_bypass_rob_tb.v": "108d1383fe8489d7f68e3e311f6220a540bc6ed9a211c061e2d857325892ac0d",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_main_memory.v": "9f4d0536f975c82984eaa88000e082eb70e82eaeed009fb1bb3392553ce5f49a",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_l1_cache_mshr_bridge_tb.v": "83354cbfc9dbda6b8a25df446b94d6632e7b6246a7ee39d2f2dbba258149d4be",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_lsq_rob_integration_tb.v": "9752df6ece19ef3e4ec6f36940d0ef95636ddafc257e4ac1895881e554a300a3",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_memory_reservation_station_tb.v": "ae514e1ccab1701118760bc5e35801235589e7da2ceb5be9e754681bca0208ec",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_completion_cyclic_select_tb.v": "bd8d9fa83413dbb619311e91d1292371468a9b68b5f2f98fc26b266495b6d5e7",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_memory_rs_equivalence_tb.v": "675ae779a03b16bdf9fc3ec2bdaa3efb178031bb52b7ab31e028d51babf6fb3c",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_l1_cache_axi_pipeline_tb.v": "e8e3f440ca1a0ad0c5b8661bc287eb45044f0c91e86d6f6e684caf308c8fd387",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_dispatch_integration_tb.v": "ccec6eac49d721af4e66e0d4589800e9120be1e86d5e42415b8ad0a27a27da9e",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cache_error_new_s1_tb.v": "3c5378d8ad1ff9d26e7fcb21e99784c0a6188d5f236a0abfe7c200d0946d61bc",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_response_owner_tb.v": "9ab8a298ac10c350a099fca96d97408a6741425589cf12442052539a0f380104",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32i_alu_tb.v": "897e786f61076b945e114912d86721f4903994b2e6776c6df432a6be5e2ee605",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_ranked_select_tb.v": "ec6cab204577345a225cc70fe9a7ab899486b23b0a14be390dcfd5f4ae4270cd",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_cpu_core_tagged_tb.v": "add08661fc2a0047f160beb5477c1b597ba396f48b5c2763910a55ccc872b5cd",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32m_divider_tb.v": "ee0d4b42171b39b4ce915204199f7d021e15110ee96d86b94fdd43d80e220668",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_int_rs_reuse_tb.v": "7f56841660a141eb0acc3f74a0009bf0405c058e43f550197b987270d25466e5",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_lsq_dcache_integration_tb.v": "b2dd6478486563de2a98395fb3cd41ba87840cf078cd58318c6bdef3563498cb",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32im_decoder_tb.v": "2e4238b20706a2f27eeb4f3edabdad48ca023fb4fd4a6f03866f144e43fb2573",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_fetch_sram_buffer_tb.v": "a7503036591f41a7583d92e191fb39ead15edeef9c3bd27896b00b20cbbe460e",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_l1_cache_parallel_tb.v": "162a9e6a274cb8c27960b2004380f5117ba09f57572f939d4e56932e410bc7cc",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_store_directory_tb.v": "96643a9ec96800922ec75abae27dc89360132b4641079ff4cf7c16c9f85101e5",
+    "/private/tmp/verilogcpu-score104-stage2-work/tools/test_deep_cpu.py": "45fc197e81688c67898bfaf0122c0cfe19cd8c7be55f45f475e0b1d15f05f602"
+  },
+  "tests": [
+    {
+      "name": "bypass-1",
+      "passed": true,
+      "log_sha256": "d3d6a80f6415158bc6d7176df056498f48734e76276550b2fff9185f2e7e4c59"
+    },
+    {
+      "name": "bypass-2",
+      "passed": true,
+      "log_sha256": "46a747705e01aa796dd305b4eb69ea9793787aa42c88923a6b65d153a0089829"
+    },
+    {
+      "name": "bypass-4",
+      "passed": true,
+      "log_sha256": "b98fa49a94b65835966648af8caaed47521a99c7fffa1b6ae9acfe3b2b422bf4"
+    },
+    {
+      "name": "rob-bypass-2",
+      "passed": true,
+      "log_sha256": "78b7adfc3e706ac47a4550a3ba8b94e0ddcda2335d16d078580142d4f8417d8a"
+    },
+    {
+      "name": "rob-bypass-4",
+      "passed": true,
+      "log_sha256": "78b7adfc3e706ac47a4550a3ba8b94e0ddcda2335d16d078580142d4f8417d8a"
+    },
+    {
+      "name": "lsq-bypass-1",
+      "passed": true,
+      "log_sha256": "28202d59e7eebbe6a0de9049b26d4d9092e0e741804731426d644d3bc67fbda1"
+    },
+    {
+      "name": "lsq-bypass-2",
+      "passed": true,
+      "log_sha256": "dc45ab0168afc1158ad34d4cd9f2370c6da9790d1aa9f2968826a88b3dad7340"
+    },
+    {
+      "name": "lsq-bypass-4",
+      "passed": true,
+      "log_sha256": "de1be70c84d3e351183a725d690809f4a1a6f29625a64c061463210282ea8bc1"
+    },
+    {
+      "name": "cache-1-1",
+      "passed": true,
+      "log_sha256": "f79497253e0d5320a6ab7f13de7a1b1a50ae829df9b62626fb4fc8d884a82cc3"
+    },
+    {
+      "name": "cache-1-4",
+      "passed": true,
+      "log_sha256": "02b83292cf371fe1bf71f16549f9b3f5f2f889507838fc32c617a35ac03256d6"
+    },
+    {
+      "name": "cache-1-8",
+      "passed": true,
+      "log_sha256": "51c710d273811d4063ef67f7bc83441ce1f50da4fdc0a821b36dd78f43c5eb1b"
+    },
+    {
+      "name": "cache-1-16",
+      "passed": true,
+      "log_sha256": "88ec2c93cef542c56d4d46c39c50916dccddf10f6dbe961096ab5fd035d0d6a9"
+    },
+    {
+      "name": "cache-2-1",
+      "passed": true,
+      "log_sha256": "9cbc764fa8732065936af0053578c4461d825ecb32f406e8baa2195e3e5a8b85"
+    },
+    {
+      "name": "cache-2-4",
+      "passed": true,
+      "log_sha256": "d4456f0ff9c016756c2512430afc255ebd18e9cddb056919d53ae083516c92a4"
+    },
+    {
+      "name": "cache-2-8",
+      "passed": true,
+      "log_sha256": "5e4605c0d606d965bfd1a00b6f255d51d22a640a043c096ffe490798818c318c"
+    },
+    {
+      "name": "cache-2-16",
+      "passed": true,
+      "log_sha256": "071af3e15b8c34a737d6a51473457f55d9bc6ee19ef7d46a6341dbc90435f49f"
+    },
+    {
+      "name": "rv32_posted_store_tb",
+      "passed": true,
+      "log_sha256": "ca73919cd44fabf3a0de0ab7f56477ff4d8d10f469620a45cac3327bfa7ccae1"
+    }
+  ]
+}

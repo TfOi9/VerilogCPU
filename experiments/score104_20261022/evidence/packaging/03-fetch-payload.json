@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+    "--run",
+    "/private/tmp/verilogcpu-score104-20261022/03-fetch-payload",
+    "--out",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/evidence/03-fetch-payload"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 0.49148691701702774,
+  "script_sha256": "ef501dc7e2cbc7a649f0615e16a1b80d577b949eacde582625af6b0cc8626706",
+  "log_sha256": "ea23b01a4deef8df65884cabc9e9a0311330daea9506becd5409f591c2adeded"
+}

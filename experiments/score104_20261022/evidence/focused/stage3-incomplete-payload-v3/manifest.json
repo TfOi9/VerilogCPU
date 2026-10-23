@@ -1,0 +1,326 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3",
+  "status": "failed_or_incomplete",
+  "scope": "Earlier focused harness attempt; excluded from passing coverage",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage3-incomplete-payload-v3/raw-evidence.tar.gz",
+    "sha256": "73f2feaffdf93c85e3efeb99fd5e43f267c929907f516005433c265db9c1a133",
+    "bytes": 18008
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/drop-redirect-kill-build.exit.json",
+      "path": "drop-redirect-kill-build.exit.json",
+      "bytes": 1021,
+      "sha256": "6c62bf86b07764c7b5582b9ccf3f81db4a23c934d53cf005d54c598bbae72b05"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/drop-redirect-kill-build.log",
+      "path": "drop-redirect-kill-build.log",
+      "bytes": 2923,
+      "sha256": "607ba7cfda89ba5c78520978de20bda06914d6859f60dc483c3976c8ca53ee71"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/drop-redirect-kill-run.exit.json",
+      "path": "drop-redirect-kill-run.exit.json",
+      "bytes": 326,
+      "sha256": "3acaaade8ea051eec90b1fb0999425ffaa3a438aefec674ec1643afa7602459a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/drop-redirect-kill-run.log",
+      "path": "drop-redirect-kill-run.log",
+      "bytes": 181,
+      "sha256": "9b6cd47e5d0824fb7eb3cbef4a1bcd8e17b91afa0ef0aacd199412f19641afa5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/drop-redirect-kill.v",
+      "path": "drop-redirect-kill.v",
+      "bytes": 30230,
+      "sha256": "2b4d82e5df344e14fc9b637e1adad8055bdbb645ab7bce654cccad98b22c0412"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/overwrite-held-build.exit.json",
+      "path": "overwrite-held-build.exit.json",
+      "bytes": 1013,
+      "sha256": "2e6d119b95af909b2783b156a8bf38758c0c244a22fd6f7b98c4f7bfc14cb422"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/overwrite-held-build.log",
+      "path": "overwrite-held-build.log",
+      "bytes": 2903,
+      "sha256": "03bb1db900d2b8d379f09d08f6bd543ae4d53c28f9c3a52b784f34c484b7db78"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/overwrite-held-run.exit.json",
+      "path": "overwrite-held-run.exit.json",
+      "bytes": 322,
+      "sha256": "9a688eaa5468f177d46fb321a41c7dbc94ba00c505c19f95a431b21d80a4551f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/overwrite-held-run.log",
+      "path": "overwrite-held-run.log",
+      "bytes": 192,
+      "sha256": "d50b99a3fa8f93bf238e13f7dec7c9a99ed2ab3950784c206517146e2769b0a1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/overwrite-held.v",
+      "path": "overwrite-held.v",
+      "bytes": 30226,
+      "sha256": "b97f59506ca8d9b7403924af848895d0df1b60d569de2a6216130540b22e64c2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s0-build.exit.json",
+      "path": "positive-f1-s0-build.exit.json",
+      "bytes": 1001,
+      "sha256": "1e246bc5947f5764f6282e49f9f18b79399a6ad313b18c787ebb0cb1b8acce41"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s0-build.log",
+      "path": "positive-f1-s0-build.log",
+      "bytes": 2838,
+      "sha256": "36d9bf4142aabdb08ed7963ad0a37dc32422ae5f980fdca258ddf42de0b90a8d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s0-run.exit.json",
+      "path": "positive-f1-s0-run.exit.json",
+      "bytes": 322,
+      "sha256": "a58835f3e93e7475f1f83858e2c07390494415a5ac8bc104e18466b522e6f8c5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s0-run.log",
+      "path": "positive-f1-s0-run.log",
+      "bytes": 198,
+      "sha256": "388ad60c0127a03fb255f5fe0c81c8d16e188357037bec39ed919ec0e7ddcce3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s1-build.exit.json",
+      "path": "positive-f1-s1-build.exit.json",
+      "bytes": 1001,
+      "sha256": "6df98748b45b78ebf2ff1097692a3674a7f86c4b7a5e092875e585f1786d6f05"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s1-build.log",
+      "path": "positive-f1-s1-build.log",
+      "bytes": 2838,
+      "sha256": "36d9bf4142aabdb08ed7963ad0a37dc32422ae5f980fdca258ddf42de0b90a8d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s1-run.exit.json",
+      "path": "positive-f1-s1-run.exit.json",
+      "bytes": 321,
+      "sha256": "7b56ae023342a11798d47b36779190d75acccf1ebc8ce6122cbeec157e3a7c80"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s1-run.log",
+      "path": "positive-f1-s1-run.log",
+      "bytes": 198,
+      "sha256": "3d6b869015e2bba82da723f5f17e757be5cf684a4e77fc4b6ff00a182f100926"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s0-build.exit.json",
+      "path": "positive-f2-s0-build.exit.json",
+      "bytes": 1001,
+      "sha256": "2c82686827f4883457dc48c9cfb3a3fc59ae030973e8181489dbe12be58219a8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s0-build.log",
+      "path": "positive-f2-s0-build.log",
+      "bytes": 2838,
+      "sha256": "36d9bf4142aabdb08ed7963ad0a37dc32422ae5f980fdca258ddf42de0b90a8d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s0-run.exit.json",
+      "path": "positive-f2-s0-run.exit.json",
+      "bytes": 322,
+      "sha256": "df20922476a896707bf09e8af2daf25d29300e4d07ed3e7facd41473eaba44e7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s0-run.log",
+      "path": "positive-f2-s0-run.log",
+      "bytes": 197,
+      "sha256": "48b735e6e2044faf1afb81474b03a55ce23a25f1a8b5a59748129354b59ae429"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s1-build.exit.json",
+      "path": "positive-f2-s1-build.exit.json",
+      "bytes": 1001,
+      "sha256": "247d95ed099ff2076bd64832310186d8e56231e813ec7f008d5f288e5f3f79dc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s1-build.log",
+      "path": "positive-f2-s1-build.log",
+      "bytes": 2838,
+      "sha256": "36d9bf4142aabdb08ed7963ad0a37dc32422ae5f980fdca258ddf42de0b90a8d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s1-run.exit.json",
+      "path": "positive-f2-s1-run.exit.json",
+      "bytes": 322,
+      "sha256": "a0af5a7dbe44ddf3f08f848587926b12e83f732edc97af60fb60196eb0f6b043"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s1-run.log",
+      "path": "positive-f2-s1-run.log",
+      "bytes": 197,
+      "sha256": "dd738492f67236c44926742e0017d40e31227b717e129ff42ad5b200617cf45f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s0-build.exit.json",
+      "path": "positive-f4-s0-build.exit.json",
+      "bytes": 1000,
+      "sha256": "48d5f638a4b77d9b292c550ad7eeb0e68cbfb5e80f64ee6ca34faf216087ab45"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s0-build.log",
+      "path": "positive-f4-s0-build.log",
+      "bytes": 2838,
+      "sha256": "36d9bf4142aabdb08ed7963ad0a37dc32422ae5f980fdca258ddf42de0b90a8d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s0-run.exit.json",
+      "path": "positive-f4-s0-run.exit.json",
+      "bytes": 322,
+      "sha256": "67b61b71438a860822495f8e6bfb6879c051f25d494cd26494b2df64ce769994"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s0-run.log",
+      "path": "positive-f4-s0-run.log",
+      "bytes": 197,
+      "sha256": "72e716860369ff9ac0531217a04364ce0dc0c6e5f06153d51752243cf9ab3863"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s1-build.exit.json",
+      "path": "positive-f4-s1-build.exit.json",
+      "bytes": 1001,
+      "sha256": "710e9b336f02b2310767b9ee0f95069e6e1c8f76a741d9dd920da027a2b45144"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s1-build.log",
+      "path": "positive-f4-s1-build.log",
+      "bytes": 2838,
+      "sha256": "36d9bf4142aabdb08ed7963ad0a37dc32422ae5f980fdca258ddf42de0b90a8d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s1-run.exit.json",
+      "path": "positive-f4-s1-run.exit.json",
+      "bytes": 322,
+      "sha256": "8243fb4fe66b1d785376ed2b917c733f096797bc4be543363a60de60e3ea7ec1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s1-run.log",
+      "path": "positive-f4-s1-run.log",
+      "bytes": 197,
+      "sha256": "0c1feab05b7dd8e5f258ad221d8c639949b75224b78e0b0b6b8bbb7fd1a8ab37"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/results.json",
+      "path": "results.json",
+      "bytes": 2631,
+      "sha256": "4321edd58e5f829dbbfa1679f36662969e4fd9f13a6a095767367fa1eaeb590a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/skip-handoff-build.exit.json",
+      "path": "skip-handoff-build.exit.json",
+      "bytes": 1010,
+      "sha256": "7e37bfc99dd9943e1432f9c1894c4d2ce5d08746ff4d412896285bc38b168f8c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/skip-handoff-build.log",
+      "path": "skip-handoff-build.log",
+      "bytes": 2893,
+      "sha256": "edd68de6d7b333bb36391a4d155d6d1010171cafe811e1040da75e315325aa1e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/skip-handoff-run.exit.json",
+      "path": "skip-handoff-run.exit.json",
+      "bytes": 319,
+      "sha256": "d3be73a450ff23ba460e449986f78ca7fbdf2d7619d048f1d7fb8f3bdc0b7fb1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/skip-handoff-run.log",
+      "path": "skip-handoff-run.log",
+      "bytes": 193,
+      "sha256": "b69468ae8f3e9d1ed79646981098f9101c92f7c6b172618e73a3a57fe1ab708a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/skip-handoff.v",
+      "path": "skip-handoff.v",
+      "bytes": 30271,
+      "sha256": "94e830769b9d910154a8a1997a780f1f0ba96082d3f06f7fbf4177cc363e6a89"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/drop-redirect-kill",
+      "path": "drop-redirect-kill",
+      "bytes": 271744,
+      "sha256": "986afbed06ccd1b0681178911d4ad4dbb5cfc843999d31e5a693d024b1a8df17",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/overwrite-held",
+      "path": "overwrite-held",
+      "bytes": 271659,
+      "sha256": "7381c0c9ee31470f257ff64de44b4dcc7bf80394c18ae044d4d1a0c0dbc6feea",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s0",
+      "path": "positive-f1-s0",
+      "bytes": 199529,
+      "sha256": "4d909e8f46cbaa05c001a60a39ea0d595f9cb6c65ed53a052ed287684168ba8f",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f1-s1",
+      "path": "positive-f1-s1",
+      "bytes": 203272,
+      "sha256": "ad0de43241bf686c9fdae304b9ec3b40e28c3016522309a924dc67d8f58bf3c1",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s0",
+      "path": "positive-f2-s0",
+      "bytes": 222431,
+      "sha256": "eb83b94da19e345161359f29ef9197da2bcae871089beb7be0467b3560cbadd1",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f2-s1",
+      "path": "positive-f2-s1",
+      "bytes": 226172,
+      "sha256": "3ac0cf22f9d625cd2134d3bf1729a0bf38229b60026565c5a537be1cd79bdbbc",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s0",
+      "path": "positive-f4-s0",
+      "bytes": 267992,
+      "sha256": "195fb71bfa9850fd25ed787be44ce9e99759503a19c74b9662f8c0bd1c35188e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/positive-f4-s1",
+      "path": "positive-f4-s1",
+      "bytes": 271733,
+      "sha256": "33ae083538093877925acfcb2e17752725750ccae1c734fc58660700affe2125",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/skip-handoff",
+      "path": "skip-handoff",
+      "bytes": 271871,
+      "sha256": "5ab20729762293d0c1ef75ecafd6aa7e26cbda38249f7ae48a466b6e4cd4c38d",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v3/results.json",
+      "archive_path": "focused/stage3-incomplete-payload-v3/metadata/results.json",
+      "sha256": "4321edd58e5f829dbbfa1679f36662969e4fd9f13a6a095767367fa1eaeb590a"
+    }
+  ]
+}

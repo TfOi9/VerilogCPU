@@ -1,0 +1,41 @@
+{
+  "completed": true,
+  "passed": true,
+  "sources_unchanged": true,
+  "source_sha256": {
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_completion_writeback_network.v": "77f44700493bbcd6ded13393cc5b7cc9791604268ccbde724939af85cb8988fe",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_ranked_select.v": "5d431c0a9f2c2bba8bf5d921c785fd8c485f253ac43d51eafae2a3cdeee72f11",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_reorder_buffer.v": "cb13fe26dce336c397afc7af19af5a3731e46825c1b47e46b99fb3e96da79c00",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_physical_register_file.v": "e6df809a811a34fd8b22b34390f877aab38f9cf567f318134a797a49856f7564"
+  },
+  "checks": [
+    {
+      "name": "integration-2x4-build",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.058778165839612484,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "integration-2x4-run",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.03873599995858967,
+      "log_sha256": "b5bc75cc7feec5042fef09fe5e98c32f53e979809b83b7c18fa48bef61459ba9"
+    },
+    {
+      "name": "integration-4x7-build",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.11180666694417596,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "integration-4x7-run",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.07220033300109208,
+      "log_sha256": "1d31e504a07d73d19d76974aabebd63c87363d2a9c64aac777ae209649349b5a"
+    }
+  ]
+}

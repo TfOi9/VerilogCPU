@@ -1,0 +1,40 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage3-work/validation",
+  "status": "failed_or_incomplete",
+  "scope": "Earlier official simulator build failed; no successful screen is claimed",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage3-build-incomplete/raw-evidence.tar.gz",
+    "sha256": "ea948fa48ea1e9e01904a017b83d1169eb082652d007b69781b588c3be0b6b9d",
+    "bytes": 3204
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/official-build.exit.json",
+      "path": "official-build.exit.json",
+      "bytes": 478,
+      "sha256": "b2f093853446d1bea0b84175fd2d8f897cbc2ef753663137785f95be3dc0dedc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/official-build.log",
+      "path": "official-build.log",
+      "bytes": 13517,
+      "sha256": "e529f6dbae2a18f666a59ed406cc317cc2222b8e316930bb53ad54439bde5f2f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/screen-results.json",
+      "path": "screen-results.json",
+      "bytes": 3604,
+      "sha256": "d9b6dcc305f77ce0ce802cc7b53e581488ea95122ec7a1efac1b4f491363957d"
+    }
+  ],
+  "external_references": [],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/validation/screen-results.json",
+      "archive_path": "focused/stage3-build-incomplete/metadata/screen-results.json",
+      "sha256": "d9b6dcc305f77ce0ce802cc7b53e581488ea95122ec7a1efac1b4f491363957d"
+    }
+  ]
+}

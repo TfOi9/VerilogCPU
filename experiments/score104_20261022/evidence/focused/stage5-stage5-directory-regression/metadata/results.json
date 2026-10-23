@@ -1,0 +1,182 @@
+{
+  "completed": true,
+  "passed": true,
+  "tests": [
+    {
+      "name": "w1-d1",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_directory_tb",
+            "-P",
+            "rv32_store_directory_tb.WAYS=1",
+            "-P",
+            "rv32_store_directory_tb.DIRECTORY=1",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d1",
+            "../RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "rtl/rv32_l1_data_cache.v",
+            "tb/rv32_store_directory_tb.v"
+          ],
+          "exit_code": 0,
+          "log": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d1-0.log",
+          "seconds": 0.037721834145486355
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d1"
+          ],
+          "exit_code": 0,
+          "log": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d1-1.log",
+          "seconds": 0.026693332940340042
+        }
+      ]
+    },
+    {
+      "name": "w1-d8",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_directory_tb",
+            "-P",
+            "rv32_store_directory_tb.WAYS=1",
+            "-P",
+            "rv32_store_directory_tb.DIRECTORY=8",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d8",
+            "../RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "rtl/rv32_l1_data_cache.v",
+            "tb/rv32_store_directory_tb.v"
+          ],
+          "exit_code": 0,
+          "log": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d8-0.log",
+          "seconds": 0.026633750181645155
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d8"
+          ],
+          "exit_code": 0,
+          "log": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w1-d8-1.log",
+          "seconds": 0.022541290847584605
+        }
+      ]
+    },
+    {
+      "name": "w2-d1",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_directory_tb",
+            "-P",
+            "rv32_store_directory_tb.WAYS=2",
+            "-P",
+            "rv32_store_directory_tb.DIRECTORY=1",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d1",
+            "../RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "rtl/rv32_l1_data_cache.v",
+            "tb/rv32_store_directory_tb.v"
+          ],
+          "exit_code": 0,
+          "log": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d1-0.log",
+          "seconds": 0.0292094589676708
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d1"
+          ],
+          "exit_code": 0,
+          "log": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d1-1.log",
+          "seconds": 0.028305042069405317
+        }
+      ]
+    },
+    {
+      "name": "w2-d8",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_directory_tb",
+            "-P",
+            "rv32_store_directory_tb.WAYS=2",
+            "-P",
+            "rv32_store_directory_tb.DIRECTORY=8",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d8",
+            "../RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "rtl/rv32_l1_data_cache.v",
+            "tb/rv32_store_directory_tb.v"
+          ],
+          "exit_code": 0,
+          "log": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d8-0.log",
+          "seconds": 0.02876354195177555
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d8"
+          ],
+          "exit_code": 0,
+          "log": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/stage5-directory-regression/w2-d8-1.log",
+          "seconds": 0.02604520902968943
+        }
+      ]
+    }
+  ]
+}

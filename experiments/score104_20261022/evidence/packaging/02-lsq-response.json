@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+    "--run",
+    "/private/tmp/verilogcpu-score104-20261022/02-lsq-response",
+    "--out",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/evidence/02-lsq-response"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 0.48376179090701044,
+  "script_sha256": "ef501dc7e2cbc7a649f0615e16a1b80d577b949eacde582625af6b0cc8626706",
+  "log_sha256": "73b241f6e27157b53e59900e7ad334ede4f153faa07e341397c8b422ce5292d0"
+}

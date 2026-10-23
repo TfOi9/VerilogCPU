@@ -1,0 +1,352 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit",
+  "status": "recorded_pass",
+  "scope": "Original Stage5 component evidence, with expected negative controls classified by its report",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage5-deep-unit/raw-evidence.tar.gz",
+    "sha256": "ba773d42c9d145f6d5681aa368397fa2b8a86cb776c8a3c4698a6af9cf78472b",
+    "bytes": 6233
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/bypass-1-build.log",
+      "path": "bypass-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/bypass-1.log",
+      "path": "bypass-1.log",
+      "bytes": 125,
+      "sha256": "d3d6a80f6415158bc6d7176df056498f48734e76276550b2fff9185f2e7e4c59"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/bypass-2-build.log",
+      "path": "bypass-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/bypass-2.log",
+      "path": "bypass-2.log",
+      "bytes": 125,
+      "sha256": "46a747705e01aa796dd305b4eb69ea9793787aa42c88923a6b65d153a0089829"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/bypass-4-build.log",
+      "path": "bypass-4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/bypass-4.log",
+      "path": "bypass-4.log",
+      "bytes": 125,
+      "sha256": "b98fa49a94b65835966648af8caaed47521a99c7fffa1b6ae9acfe3b2b422bf4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-1-build.log",
+      "path": "cache-1-1-build.log",
+      "bytes": 226,
+      "sha256": "bab39fccf7ace7442e9257ecc4effa10ab5b741401a9feb4bf044d69a2a67232"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-1.log",
+      "path": "cache-1-1.log",
+      "bytes": 130,
+      "sha256": "f79497253e0d5320a6ab7f13de7a1b1a50ae829df9b62626fb4fc8d884a82cc3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-16-build.log",
+      "path": "cache-1-16-build.log",
+      "bytes": 226,
+      "sha256": "bab39fccf7ace7442e9257ecc4effa10ab5b741401a9feb4bf044d69a2a67232"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-16.log",
+      "path": "cache-1-16.log",
+      "bytes": 132,
+      "sha256": "88ec2c93cef542c56d4d46c39c50916dccddf10f6dbe961096ab5fd035d0d6a9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-4-build.log",
+      "path": "cache-1-4-build.log",
+      "bytes": 226,
+      "sha256": "bab39fccf7ace7442e9257ecc4effa10ab5b741401a9feb4bf044d69a2a67232"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-4.log",
+      "path": "cache-1-4.log",
+      "bytes": 131,
+      "sha256": "02b83292cf371fe1bf71f16549f9b3f5f2f889507838fc32c617a35ac03256d6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-8-build.log",
+      "path": "cache-1-8-build.log",
+      "bytes": 226,
+      "sha256": "bab39fccf7ace7442e9257ecc4effa10ab5b741401a9feb4bf044d69a2a67232"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-8.log",
+      "path": "cache-1-8.log",
+      "bytes": 131,
+      "sha256": "51c710d273811d4063ef67f7bc83441ce1f50da4fdc0a821b36dd78f43c5eb1b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-1-build.log",
+      "path": "cache-2-1-build.log",
+      "bytes": 226,
+      "sha256": "bab39fccf7ace7442e9257ecc4effa10ab5b741401a9feb4bf044d69a2a67232"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-1.log",
+      "path": "cache-2-1.log",
+      "bytes": 130,
+      "sha256": "9cbc764fa8732065936af0053578c4461d825ecb32f406e8baa2195e3e5a8b85"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-16-build.log",
+      "path": "cache-2-16-build.log",
+      "bytes": 226,
+      "sha256": "bab39fccf7ace7442e9257ecc4effa10ab5b741401a9feb4bf044d69a2a67232"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-16.log",
+      "path": "cache-2-16.log",
+      "bytes": 131,
+      "sha256": "2b5bd580316529a1c107819b7800935cccebe6fdc00babaa9decf6199b495e27"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-4-build.log",
+      "path": "cache-2-4-build.log",
+      "bytes": 226,
+      "sha256": "bab39fccf7ace7442e9257ecc4effa10ab5b741401a9feb4bf044d69a2a67232"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-4.log",
+      "path": "cache-2-4.log",
+      "bytes": 130,
+      "sha256": "ecb926ffe64fed77e1485b7e5da3a708e86f8cfe5203e5eab1ea17e6d3a607ad"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-8-build.log",
+      "path": "cache-2-8-build.log",
+      "bytes": 226,
+      "sha256": "bab39fccf7ace7442e9257ecc4effa10ab5b741401a9feb4bf044d69a2a67232"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-8.log",
+      "path": "cache-2-8.log",
+      "bytes": 130,
+      "sha256": "8465ec393711e7af2481f92139bbc2bf4c866fba41977347916b3737f883f75f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/lsq-bypass-1-build.log",
+      "path": "lsq-bypass-1-build.log",
+      "bytes": 232,
+      "sha256": "baad8930e5bf0824406de12a863ec75396b9b98fb6b6ca5cff0844472d5156ac"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/lsq-bypass-1.log",
+      "path": "lsq-bypass-1.log",
+      "bytes": 120,
+      "sha256": "28202d59e7eebbe6a0de9049b26d4d9092e0e741804731426d644d3bc67fbda1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/lsq-bypass-2-build.log",
+      "path": "lsq-bypass-2-build.log",
+      "bytes": 232,
+      "sha256": "baad8930e5bf0824406de12a863ec75396b9b98fb6b6ca5cff0844472d5156ac"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/lsq-bypass-2.log",
+      "path": "lsq-bypass-2.log",
+      "bytes": 120,
+      "sha256": "dc45ab0168afc1158ad34d4cd9f2370c6da9790d1aa9f2968826a88b3dad7340"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/lsq-bypass-4-build.log",
+      "path": "lsq-bypass-4-build.log",
+      "bytes": 232,
+      "sha256": "baad8930e5bf0824406de12a863ec75396b9b98fb6b6ca5cff0844472d5156ac"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/lsq-bypass-4.log",
+      "path": "lsq-bypass-4.log",
+      "bytes": 120,
+      "sha256": "de1be70c84d3e351183a725d690809f4a1a6f29625a64c061463210282ea8bc1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/results.json",
+      "path": "results.json",
+      "bytes": 16133,
+      "sha256": "4b3b05ef4946db0b31dda95b91718a860784f0c6f116b153458cfee71a877b6c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/rob-bypass-2-build.log",
+      "path": "rob-bypass-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/rob-bypass-2.log",
+      "path": "rob-bypass-2.log",
+      "bytes": 140,
+      "sha256": "78b7adfc3e706ac47a4550a3ba8b94e0ddcda2335d16d078580142d4f8417d8a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/rob-bypass-4-build.log",
+      "path": "rob-bypass-4-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/rob-bypass-4.log",
+      "path": "rob-bypass-4.log",
+      "bytes": 140,
+      "sha256": "78b7adfc3e706ac47a4550a3ba8b94e0ddcda2335d16d078580142d4f8417d8a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/rv32_posted_store_tb-build.log",
+      "path": "rv32_posted_store_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/rv32_posted_store_tb.log",
+      "path": "rv32_posted_store_tb.log",
+      "bytes": 129,
+      "sha256": "ca73919cd44fabf3a0de0ab7f56477ff4d8d10f469620a45cac3327bfa7ccae1"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/bypass-1",
+      "path": "bypass-1",
+      "bytes": 106805,
+      "sha256": "ef019e9eb1baa73d9b1e6179de5000070521d325e8e0e9e5309575da470e30e2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/bypass-2",
+      "path": "bypass-2",
+      "bytes": 169290,
+      "sha256": "2f7fc9ac85dc0f80adc52fa93aa4c90950a428578e71d07be4ee67b1b1b056a4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/bypass-4",
+      "path": "bypass-4",
+      "bytes": 277770,
+      "sha256": "0de7b68bdc0717652b6fae0a769ab7d6d738a818096371aec3f54b5606d92284",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-1",
+      "path": "cache-1-1",
+      "bytes": 197881,
+      "sha256": "a5b7cb09323de6be6663df5fb6fae57c289c628c449786d52333752767e8fa71",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-16",
+      "path": "cache-1-16",
+      "bytes": 199049,
+      "sha256": "68cd03d210f5f0abc6249ea28232fc2477dc754e65bfbe26626b43792ece5c93",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-4",
+      "path": "cache-1-4",
+      "bytes": 198154,
+      "sha256": "f6b8279a6bf0d51bb419be667a844da7e1d33405124badce92b714585c02f07c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-1-8",
+      "path": "cache-1-8",
+      "bytes": 198444,
+      "sha256": "af6a96b937848079c984464f5c6c87ed2c00d7e640455a4d7781fe1cb20e55bc",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-1",
+      "path": "cache-2-1",
+      "bytes": 190943,
+      "sha256": "8c30c947430d3afb8ae598313e5bba15b3d822412108314e30d32ac5b5a073d4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-16",
+      "path": "cache-2-16",
+      "bytes": 192111,
+      "sha256": "e215d62bb17e73ff5792d036c384988b00eb8a3dd072efe8c05965dd557e42cb",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-4",
+      "path": "cache-2-4",
+      "bytes": 191216,
+      "sha256": "6ea7757eaa2ca3f13808952c117d3a30c8e40c6b35bf7806d83421fcb409d3a8",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/cache-2-8",
+      "path": "cache-2-8",
+      "bytes": 191506,
+      "sha256": "02c177e9e9398733dc2fe10e9dbe11b1945ffe03a72342df9cec618144881e5e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/lsq-bypass-1",
+      "path": "lsq-bypass-1",
+      "bytes": 1559820,
+      "sha256": "1fbb850cdbb4eec3fa7c17bc3a6114c381d580675bce67e998208985e5c5106b",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/lsq-bypass-2",
+      "path": "lsq-bypass-2",
+      "bytes": 1576277,
+      "sha256": "8097427f36229a7dab7c93cf421c5f78c146ad359761d3c1330afcf7dd5a33d4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/lsq-bypass-4",
+      "path": "lsq-bypass-4",
+      "bytes": 1576455,
+      "sha256": "356c5dd84b14482a00b28451bd2acfaee4b150de3022e9e29568068841367212",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/rob-bypass-2",
+      "path": "rob-bypass-2",
+      "bytes": 1087193,
+      "sha256": "09793a4796b0f10a39db87d0183532ab4bbc8adf4d7eb6c150ed40beffc7f78c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/rob-bypass-4",
+      "path": "rob-bypass-4",
+      "bytes": 2052616,
+      "sha256": "4e5692ab9b34f314a8822336f7a3c4f402317925168138256adf8e1b9cd24fd4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/rv32_posted_store_tb",
+      "path": "rv32_posted_store_tb",
+      "bytes": 1593216,
+      "sha256": "7d0c30fceeea1dc2773d03f5bdf36faad7c42d2eb56219e8865d44c56ebf7f88",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/deep-unit/results.json",
+      "archive_path": "focused/stage5-deep-unit/metadata/results.json",
+      "sha256": "4b3b05ef4946db0b31dda95b91718a860784f0c6f116b153458cfee71a877b6c"
+    }
+  ]
+}

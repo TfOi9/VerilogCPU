@@ -1,0 +1,251 @@
+diff --git a/rtl/rv32_completion_writeback_network.v b/rtl/rv32_completion_writeback_network.v
+index eaa1c61..94eca28 100644
+--- a/rtl/rv32_completion_writeback_network.v
++++ b/rtl/rv32_completion_writeback_network.v
+@@ -86,9 +86,7 @@ module rv32_completion_writeback_network #(
+     reg [(BE_WIDTH*PHYS_REG_ADDR_WIDTH)-1:0] writeback_phys_reg;
+     reg [(BE_WIDTH*32)-1:0] writeback_value_reg;
+ 
+-    integer arb_source_index;
+     integer arb_scan_offset;
+-    integer arb_start_index;
+     integer pop_lane_index;
+     integer pop_selected_index;
+     integer ready_source_index;
+@@ -163,7 +161,6 @@ module rv32_completion_writeback_network #(
+ 
+     localparam TREE_DATA_WIDTH = ROB_TAG_WIDTH + 104 + PHYS_REG_ADDR_WIDTH;
+     wire [SOURCE_COUNT-1:0] tree_valid;
+-    wire [(SOURCE_COUNT*TREE_SLOT_WIDTH)-1:0] tree_age;
+     wire [(SOURCE_COUNT*TREE_DATA_WIDTH)-1:0] tree_input;
+     wire [(BE_WIDTH*TREE_DATA_WIDTH)-1:0] tree_output;
+     wire [BE_WIDTH-1:0] tree_selected_valid;
+@@ -173,14 +170,8 @@ module rv32_completion_writeback_network #(
+     generate
+         for (tree_source = 0; tree_source < SOURCE_COUNT;
+                 tree_source = tree_source + 1) begin: tree_source_data
+-            wire [31:0] unused_age_full;
+             assign tree_valid[tree_source] = buffer_valid[tree_source] ||
+                 (FALLTHROUGH != 0 && source_valid_i[tree_source]);
+-            assign unused_age_full =
+-                tree_source >= arb_start_index ? tree_source-arb_start_index :
+-                tree_source+SOURCE_COUNT-arb_start_index;
+-            assign tree_age[tree_source*TREE_SLOT_WIDTH +: TREE_SLOT_WIDTH] =
+-                unused_age_full[TREE_SLOT_WIDTH-1:0];
+             assign source_lookup_tag_o[tree_source*ROB_TAG_WIDTH +: ROB_TAG_WIDTH] =
+                 buffer_valid[tree_source] ? buffer_rob_tag[tree_source] :
+                 source_rob_tag_i[tree_source*ROB_TAG_WIDTH +: ROB_TAG_WIDTH];
+@@ -203,22 +194,103 @@ module rv32_completion_writeback_network #(
+                  buffer_value[tree_source], buffer_rob_tag[tree_source]}};
+         end
+     endgenerate
+-    rv32_ranked_select #(.ENTRIES(SOURCE_COUNT), .PORTS(BE_WIDTH),
+-        .SLOT_WIDTH(TREE_SLOT_WIDTH), .AGE_WIDTH(TREE_SLOT_WIDTH),
+-        .DATA_WIDTH(TREE_DATA_WIDTH)) tree_completion (
+-        .enable_i(!reset_i && !flush_i && !recover_i), .valid_i(tree_valid),
+-        .age_i(tree_age), .data_i(tree_input), .locked_i(stalled_lane),
+-        .locked_slot_i(stalled_slot),
+-        .valid_o(tree_selected_valid), .slot_o(selected_slot),
+-        .mask_o(tree_selected_mask), .data_o(tree_output));
++    wire cyclic_enable = !reset_i && !flush_i && !recover_i;
++    function integer cyclic_count_width;
++        input integer value;
++        integer remaining;
++        begin
++            remaining = value;
++            cyclic_count_width = 0;
++            while (remaining > 0) begin
++                cyclic_count_width = cyclic_count_width + 1;
++                remaining = remaining >> 1;
++            end
++        end
++    endfunction
+ 
+-    always @* begin
+-        arb_start_index = 0;
+-        for (arb_source_index = 0; arb_source_index < SOURCE_COUNT;
+-                arb_source_index = arb_source_index + 1)
+-            if (round_robin_start_reg[arb_source_index])
+-                arb_start_index = arb_source_index;
+-    end
++    localparam CYCLIC_LEAVES = 1 << TREE_SLOT_WIDTH;
++    localparam CYCLIC_COUNT_WIDTH = cyclic_count_width(SOURCE_COUNT > BE_WIDTH ? SOURCE_COUNT : BE_WIDTH);
++    wire [SOURCE_COUNT-1:0] cyclic_eligible;
++    wire [CYCLIC_COUNT_WIDTH-1:0] cyclic_rank [0:SOURCE_COUNT-1];
++    wire [CYCLIC_COUNT_WIDTH-1:0] cyclic_ordinal [0:BE_WIDTH];
++    genvar cyclic_entry, cyclic_other, cyclic_node, cyclic_port;
++
++    assign cyclic_ordinal[0] = {CYCLIC_COUNT_WIDTH{1'b0}};
++    generate
++        for (cyclic_port = 0; cyclic_port < BE_WIDTH;
++                cyclic_port = cyclic_port + 1) begin: unlocked_prefix
++            assign cyclic_ordinal[cyclic_port+1] = cyclic_ordinal[cyclic_port] +
++                {{(CYCLIC_COUNT_WIDTH-1){1'b0}}, !stalled_lane[cyclic_port]};
++        end
++        for (cyclic_entry = 0; cyclic_entry < SOURCE_COUNT;
++                cyclic_entry = cyclic_entry + 1) begin: candidate
++            localparam [TREE_SLOT_WIDTH-1:0] SLOT = cyclic_entry;
++            wire [BE_WIDTH-1:0] reserved;
++            wire [CYCLIC_COUNT_WIDTH-1:0] count [1:2*CYCLIC_LEAVES-1];
++            for (cyclic_port = 0; cyclic_port < BE_WIDTH;
++                    cyclic_port = cyclic_port + 1) begin: lock_match
++                assign reserved[cyclic_port] = stalled_lane[cyclic_port] &&
++                    stalled_slot[cyclic_port*TREE_SLOT_WIDTH +: TREE_SLOT_WIDTH] == SLOT;
++            end
++            assign cyclic_eligible[cyclic_entry] = tree_valid[cyclic_entry] && !(|reserved);
++            for (cyclic_other = 0; cyclic_other < CYCLIC_LEAVES;
++                    cyclic_other = cyclic_other + 1) begin: earlier
++                if (cyclic_other < SOURCE_COUNT && cyclic_other != cyclic_entry) begin: present
++                    wire precedes;
++                    // The one-hot start lies on the arc after this slot through the other slot.
++                    if (cyclic_other > cyclic_entry) begin: wrapped
++                        assign precedes = |round_robin_start_reg[cyclic_other:cyclic_entry+1];
++                    end else if (cyclic_entry == SOURCE_COUNT-1) begin: last_slot
++                        assign precedes = |round_robin_start_reg[cyclic_other:0];
++                    end else begin: unwrapped
++                        assign precedes = (|round_robin_start_reg[cyclic_other:0]) ||
++                            (|round_robin_start_reg[SOURCE_COUNT-1:cyclic_entry+1]);
++                    end
++                    assign count[CYCLIC_LEAVES+cyclic_other] =
++                        {{(CYCLIC_COUNT_WIDTH-1){1'b0}}, cyclic_eligible[cyclic_other] && precedes};
++                end else begin: absent
++                    assign count[CYCLIC_LEAVES+cyclic_other] = {CYCLIC_COUNT_WIDTH{1'b0}};
++                end
++            end
++            for (cyclic_node = 1; cyclic_node < CYCLIC_LEAVES;
++                    cyclic_node = cyclic_node + 1) begin: sum_tree
++                assign count[cyclic_node] = count[2*cyclic_node] + count[2*cyclic_node+1];
++            end
++            assign cyclic_rank[cyclic_entry] = count[1];
++        end
++        for (cyclic_port = 0; cyclic_port < BE_WIDTH;
++                cyclic_port = cyclic_port + 1) begin: output_port
++            wire [TREE_DATA_WIDTH+TREE_SLOT_WIDTH-1:0] payload [1:2*CYCLIC_LEAVES-1];
++            for (cyclic_entry = 0; cyclic_entry < CYCLIC_LEAVES;
++                    cyclic_entry = cyclic_entry + 1) begin: data_leaf
++                if (cyclic_entry < SOURCE_COUNT) begin: present
++                    localparam [TREE_SLOT_WIDTH-1:0] SLOT = cyclic_entry;
++                    wire selected;
++                    assign selected = cyclic_enable &&
++                        (stalled_lane[cyclic_port] ?
++                         stalled_slot[cyclic_port*TREE_SLOT_WIDTH +: TREE_SLOT_WIDTH] == SLOT :
++                         cyclic_eligible[cyclic_entry] && cyclic_rank[cyclic_entry] == cyclic_ordinal[cyclic_port]);
++                    assign tree_selected_mask[cyclic_port*SOURCE_COUNT+cyclic_entry] = selected;
++                    assign payload[CYCLIC_LEAVES+cyclic_entry] =
++                        {(TREE_DATA_WIDTH+TREE_SLOT_WIDTH){selected}} &
++                        {SLOT, tree_input[cyclic_entry*TREE_DATA_WIDTH +: TREE_DATA_WIDTH]};
++                end else begin: absent
++                    assign payload[CYCLIC_LEAVES+cyclic_entry] = {(TREE_DATA_WIDTH+TREE_SLOT_WIDTH){1'b0}};
++                end
++            end
++            for (cyclic_node = 1; cyclic_node < CYCLIC_LEAVES;
++                    cyclic_node = cyclic_node + 1) begin: data_tree
++                assign payload[cyclic_node] = payload[2*cyclic_node] | payload[2*cyclic_node+1];
++            end
++            assign tree_selected_valid[cyclic_port] = cyclic_enable &&
++                (stalled_lane[cyclic_port] || (|tree_selected_mask[cyclic_port*SOURCE_COUNT +: SOURCE_COUNT]));
++            assign selected_slot[cyclic_port*TREE_SLOT_WIDTH +: TREE_SLOT_WIDTH] =
++                !cyclic_enable ? {TREE_SLOT_WIDTH{1'b0}} : stalled_lane[cyclic_port] ?
++                stalled_slot[cyclic_port*TREE_SLOT_WIDTH +: TREE_SLOT_WIDTH] :
++                payload[1][TREE_DATA_WIDTH +: TREE_SLOT_WIDTH];
++            assign tree_output[cyclic_port*TREE_DATA_WIDTH +: TREE_DATA_WIDTH] = payload[1][TREE_DATA_WIDTH-1:0];
++        end
++    endgenerate
+ 
+     always @* begin
+         completion_valid_reg = tree_selected_valid;
+diff --git a/rtl/rv32_load_store_queue.v b/rtl/rv32_load_store_queue.v
+index a85ae4f..2eb6c4d 100644
+--- a/rtl/rv32_load_store_queue.v
++++ b/rtl/rv32_load_store_queue.v
+@@ -177,6 +177,24 @@ module rv32_load_store_queue #(
+     reg [ROB_TAG_WIDTH-1:0] pending_rob_tag [0:MAX_INFLIGHT-1];
+     reg [LSQ_TAG_WIDTH-1:0] pending_lsq_tag [0:MAX_INFLIGHT-1];
+     reg [31:0] pending_address [0:MAX_INFLIGHT-1];
++    wire [MAX_INFLIGHT-1:0] response_select;
++    wire [MAX_INFLIGHT-1:0] response_load_terms;
++    wire fast_response_load_live;
++    wire response_load_live;
++    genvar response_entry;
++    generate
++        for (response_entry = 0; response_entry < MAX_INFLIGHT;
++                response_entry = response_entry + 1) begin: response_decode
++            localparam [INFLIGHT_INDEX_WIDTH-1:0] RESPONSE_SLOT = response_entry;
++            assign response_select[response_entry] = response_slot == RESPONSE_SLOT;
++            assign response_load_terms[response_entry] =
++                response_select[response_entry] && pending_valid[response_entry] &&
++                !pending_write[response_entry] && !pending_discard[response_entry];
++        end
++    endgenerate
++    // Unknown or out-of-range indices retain the array lookup's X result.
++    assign fast_response_load_live =
++        (|response_select) ? (|response_load_terms) : 1'bx;
+     wire [INFLIGHT_INDEX_WIDTH-1:0] confirm_slot = cache_store_confirm_id_i;
+     wire [LSQ_TAG_WIDTH-1:0] confirm_lsq_tag = pending_lsq_tag[confirm_slot];
+     wire [LSQ_INDEX_WIDTH-1:0] confirm_lsq_slot = confirm_lsq_tag[LSQ_INDEX_WIDTH-1:0];
+@@ -235,6 +253,8 @@ module rv32_load_store_queue #(
+     reg data_match;
+     reg inflight_match;
+     reg inflight_identity_match;
++    assign response_load_live = FAST_RETURN != 0 ? fast_response_load_live :
++        (!inflight_write && !inflight_discard && inflight_match);
+     reg [1:0] pending_width [0:MAX_INFLIGHT-1];
+     reg pending_unsigned [0:MAX_INFLIGHT-1];
+     reg [LSQ_INDEX_WIDTH-1:0] load_slot;
+@@ -305,7 +325,7 @@ module rv32_load_store_queue #(
+         end else if (LOAD_VALUE_ENTRIES != 0) begin
+             // Later invalidations hide fills that overlap a Store.
+             if (pending_width[response_slot] == `RV32_MEMORY_WORD &&
+-                    response_fire && !inflight_write && !inflight_discard && inflight_match &&
++                    response_fire && response_load_live &&
+                     !cache_response_error_i && !recover_i) begin
+                 lv_valid[lv_fill_index] <= 1'b1;
+                 lv_tag[lv_fill_index] <= inflight_address[LOAD_VALUE_TAG_HIGH:LOAD_VALUE_TAG_LOW];
+@@ -573,7 +593,7 @@ module rv32_load_store_queue #(
+ 
+     assign response_payload = LOAD_FALLTHROUGH != 0 && !source_valid;
+     assign response_bypass = LOAD_FALLTHROUGH != 0 && !source_valid &&
+-        inflight && !inflight_write && !inflight_discard && inflight_match &&
++        inflight && response_load_live &&
+         cache_response_valid_i;
+     assign response_value = cache_response_error_i ? 32'd0 :
+         extend_value(cache_response_read_data_i >> (inflight_address[1:0]*8),
+@@ -654,7 +674,7 @@ module rv32_load_store_queue #(
+         store_data_valid_i && data_match && !data_valid[data_slot];
+     assign cache_response_ready_o = !reset_i && !flush_i &&
+         !recover_i && inflight &&
+-        (inflight_write || inflight_discard || !inflight_match ||
++        (!response_load_live ||
+             !source_valid || completion_ready_i);
+ 
+     always @* begin
+@@ -1206,8 +1226,7 @@ module rv32_load_store_queue #(
+                     end
+                 end
+                 // Store acknowledgments do not consume the completion register.
+-                if (!(response_fire && !inflight_write &&
+-                        !inflight_discard && inflight_match) &&
++                if (!(response_fire && response_load_live) &&
+                         (!source_valid || completion_ready_i) &&
+                         source_candidate >= 0) begin
+                     source_valid <= 1'b1;
+@@ -1231,8 +1250,7 @@ module rv32_load_store_queue #(
+                                 load_unsigned[source_candidate]);
+                         report_sent[source_candidate] <= 1'b1;
+                     end
+-                end else if (!(response_fire && !inflight_write &&
+-                        !inflight_discard && inflight_match) &&
++                end else if (!(response_fire && response_load_live) &&
+                         (!source_valid || completion_ready_i) &&
+                         (fast_store_address || fast_store_data)) begin
+                     source_valid <= 1'b1;
+@@ -1244,8 +1262,7 @@ module rv32_load_store_queue #(
+                     source_exception_tval <= fast_store_tval;
+                     report_sent[fast_store_slot] <= 1'b1;
+                 end else if (FAST_RETURN != 0 &&
+-                        !(response_fire && !inflight_write &&
+-                            !inflight_discard && inflight_match) &&
++                        !(response_fire && response_load_live) &&
+                         (!source_valid || completion_ready_i) &&
+                         load_address_valid_i && load_address_ready_o &&
+                         (lv_capture || (!parallel_load_blocked[LSQ_ENTRIES] &&

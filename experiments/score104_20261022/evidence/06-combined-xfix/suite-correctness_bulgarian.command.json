@@ -1,0 +1,11 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "1200",
+  "/private/tmp/verilogcpu-score104-20261022/06-combined-xfix/official/sim",
+  "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026-Testcases/correctness_bulgarian/program.data",
+  "159",
+  "30000000",
+  "10"
+]

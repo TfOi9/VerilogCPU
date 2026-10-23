@@ -1,0 +1,62 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage2-work/evidence",
+  "status": "summary_only",
+  "scope": "Frozen Stage2 delivery metadata",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage2-summary/raw-evidence.tar.gz",
+    "sha256": "9341824e21dc5cbc523120c8431f62dd21042f846799c1cc4a204e21fdca8a66",
+    "bytes": 31582
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage2-work/evidence/delivery-manifest.json",
+      "path": "delivery-manifest.json",
+      "bytes": 1702,
+      "sha256": "fdecc8c232e56f68ecb64bfe44bc29a8a8635e883d3cad4a13bdc452b940d806"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage2-work/evidence/input-snapshot.json",
+      "path": "input-snapshot.json",
+      "bytes": 23527,
+      "sha256": "d529c9ad38c8195ea62e4dddf9a3c048648d1bd4342c04bb5139f6cc5aef2577"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage2-work/evidence/reference-lsq.v",
+      "path": "reference-lsq.v",
+      "bytes": 75425,
+      "sha256": "ba0e3fca67a1de53e007768c98e2d4016ceaf14d21c56d2dccaac65986e66076"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage2-work/evidence/results.json",
+      "path": "results.json",
+      "bytes": 1608,
+      "sha256": "b3363008c43f96322e1a447e43afa14931f512bdc3587b7ca4608af6d2ff41bf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage2-work/evidence/stage2-lsq-response-decode.patch",
+      "path": "stage2-lsq-response-decode.patch",
+      "bytes": 24138,
+      "sha256": "5bf86139ffaf90e235ce75b8285d669255527f4fafa1903b1318ffdfcf2a410f"
+    }
+  ],
+  "external_references": [],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage2-work/evidence/delivery-manifest.json",
+      "archive_path": "focused/stage2-summary/metadata/delivery-manifest.json",
+      "sha256": "fdecc8c232e56f68ecb64bfe44bc29a8a8635e883d3cad4a13bdc452b940d806"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage2-work/evidence/input-snapshot.json",
+      "archive_path": "focused/stage2-summary/metadata/input-snapshot.json",
+      "sha256": "d529c9ad38c8195ea62e4dddf9a3c048648d1bd4342c04bb5139f6cc5aef2577"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage2-work/evidence/results.json",
+      "archive_path": "focused/stage2-summary/metadata/results.json",
+      "sha256": "b3363008c43f96322e1a447e43afa14931f512bdc3587b7ca4608af6d2ff41bf"
+    }
+  ]
+}

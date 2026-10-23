@@ -1,0 +1,11 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "1200",
+  "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic/official/sim",
+  "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026-Testcases/correctness_array_test2/program.data",
+  "43",
+  "30000000",
+  "10"
+]

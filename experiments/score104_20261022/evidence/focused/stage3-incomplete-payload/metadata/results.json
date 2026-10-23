@@ -1,0 +1,51 @@
+{
+  "completed": false,
+  "passed": false,
+  "tests": [
+    {
+      "name": "positive-f1-s0",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "388ad60c0127a03fb255f5fe0c81c8d16e188357037bec39ed919ec0e7ddcce3"
+    },
+    {
+      "name": "positive-f1-s1",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "3d6b869015e2bba82da723f5f17e757be5cf684a4e77fc4b6ff00a182f100926"
+    },
+    {
+      "name": "positive-f2-s0",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "48b735e6e2044faf1afb81474b03a55ce23a25f1a8b5a59748129354b59ae429"
+    },
+    {
+      "name": "positive-f2-s1",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "dd738492f67236c44926742e0017d40e31227b717e129ff42ad5b200617cf45f"
+    },
+    {
+      "name": "positive-f4-s0",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "72e716860369ff9ac0531217a04364ce0dc0c6e5f06153d51752243cf9ab3863"
+    },
+    {
+      "name": "positive-f4-s1",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "0c1feab05b7dd8e5f258ad221d8c639949b75224b78e0b0b6b8bbb7fd1a8ab37"
+    }
+  ],
+  "source_sha256": {
+    "/private/tmp/verilogcpu-score104-stage3-work/third_party/cpu2026/scripts/ram/sram_fakeram.sv": "c0a2389d5c3211fbd2fbca22a2e2e86edc38eafa9260407d72a55841274098cc",
+    "/private/tmp/verilogcpu-score104-stage3-work/rtl/rv32im_decoder.v": "3ce6671c29569caa6078ab0207a97af73ab4a7244cba962fd1d513c6cc093b84",
+    "/private/tmp/verilogcpu-score104-stage3-work/rtl/rv32_branch_predictor.v": "2a3f4bc299aaf69fcb76a8b13b0c8965e1f296c2c137f9ac5625c8f4a055a371",
+    "/private/tmp/verilogcpu-score104-stage3-work/rtl/rv32_fetch_pipeline.v": "dee93603f9e0ffa060bcebc1829d8658b17788decadac03a54a067d2c8be6cb5",
+    "/private/tmp/verilogcpu-score104-stage3-work/tb/rv32_fetch_payload_capture_tb.v": "7ef6253afeff8ad91b6b7c8304aff7ef15b63ac46d32ac9735c90c18993f90de",
+    "/private/tmp/verilogcpu-score104-stage3-work/rtl/rv32im_defs.vh": "f53bfa40d9f8847dd83af31ba01553722820e7f238f04fb9eb4b6fdba4312432",
+    "/private/tmp/verilogcpu-score104-stage3-work/tools/test_fetch_payload_capture.py": "483d319042f6b7393aee8bac7140e43f1b35e238f1ec9a06addc69be4265e8ba"
+  }
+}

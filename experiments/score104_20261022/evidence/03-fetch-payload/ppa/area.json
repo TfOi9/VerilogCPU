@@ -1,0 +1,1015 @@
+{
+  "mode": "opt",
+  "logic_area_um2": 28774.592279964458,
+  "sequential_area_um2": 7485.372,
+  "combinational_area_um2": 21289.22027996446,
+  "sram_area_um2": 6895.831500999985,
+  "area_um2": 35670.42378096444,
+  "module_tree": {
+    "instance": "student_top",
+    "module": "student_top",
+    "source_module": "student_top",
+    "direct_area_um2": 35670.42378096444,
+    "direct": {
+      "logic_area_um2": 28774.592279964458,
+      "sequential_area_um2": 7485.372,
+      "combinational_area_um2": 21289.22027996446,
+      "sram_area_um2": 6895.831500999985,
+      "area_um2": 35670.42378096444
+    },
+    "logic_area_um2": 28774.592279964458,
+    "sequential_area_um2": 7485.372,
+    "combinational_area_um2": 21289.22027996446,
+    "sram_area_um2": 6895.831500999985,
+    "area_um2": 35670.42378096444,
+    "children": [],
+    "percent_of_total": 100.0
+  },
+  "sram_instances": [
+    {
+      "instance": "student_top/core.fetch_pipeline.line_buffer_sram.data_array.lane_0",
+      "module": "fakeram_asap7_64x128",
+      "depth": 64,
+      "width": 128,
+      "area_um2": 343.985357
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_0",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_1",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_10",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_11",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_12",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_13",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_14",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_15",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_2",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_3",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_4",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_5",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_6",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_7",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_8",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].data_array.lane_9",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[0].tag_array.lane_0",
+      "module": "fakeram_asap7_128x15",
+      "depth": 128,
+      "width": 15,
+      "area_um2": 80.621568
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_0",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_1",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_10",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_11",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_12",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_13",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_14",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_15",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_2",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_3",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_4",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_5",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_6",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_7",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_8",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].data_array.lane_9",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[1].tag_array.lane_0",
+      "module": "fakeram_asap7_128x15",
+      "depth": 128,
+      "width": 15,
+      "area_um2": 80.621568
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_0",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_1",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_10",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_11",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_12",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_13",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_14",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_15",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_2",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_3",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_4",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_5",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_6",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_7",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_8",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].data_array.lane_9",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[2].tag_array.lane_0",
+      "module": "fakeram_asap7_128x15",
+      "depth": 128,
+      "width": 15,
+      "area_um2": 80.621568
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_0",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_1",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_10",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_11",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_12",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_13",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_14",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_15",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_2",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_3",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_4",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_5",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_6",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_7",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_8",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].data_array.lane_9",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[0].banked_arrays.bank[3].tag_array.lane_0",
+      "module": "fakeram_asap7_128x15",
+      "depth": 128,
+      "width": 15,
+      "area_um2": 80.621568
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_0",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_1",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_10",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_11",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_12",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_13",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_14",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_15",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_2",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_3",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_4",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_5",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_6",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_7",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_8",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].data_array.lane_9",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[0].tag_array.lane_0",
+      "module": "fakeram_asap7_128x15",
+      "depth": 128,
+      "width": 15,
+      "area_um2": 80.621568
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_0",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_1",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_10",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_11",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_12",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_13",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_14",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_15",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_2",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_3",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_4",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_5",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_6",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_7",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_8",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].data_array.lane_9",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[1].tag_array.lane_0",
+      "module": "fakeram_asap7_128x15",
+      "depth": 128,
+      "width": 15,
+      "area_um2": 80.621568
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_0",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_1",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_10",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_11",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_12",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_13",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_14",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_15",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_2",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_3",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_4",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_5",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_6",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_7",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_8",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].data_array.lane_9",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[2].tag_array.lane_0",
+      "module": "fakeram_asap7_128x15",
+      "depth": 128,
+      "width": 15,
+      "area_um2": 80.621568
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_0",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_1",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_10",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_11",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_12",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_13",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_14",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_15",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_2",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_3",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_4",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_5",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_6",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_7",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_8",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].data_array.lane_9",
+      "module": "fakeram_asap7_128x8",
+      "depth": 128,
+      "width": 8,
+      "area_um2": 42.99817
+    },
+    {
+      "instance": "student_top/dcache.cache_way[1].banked_arrays.bank[3].tag_array.lane_0",
+      "module": "fakeram_asap7_128x15",
+      "depth": 128,
+      "width": 15,
+      "area_um2": 80.621568
+    },
+    {
+      "instance": "student_top/icache.cache_way[0].data_array.lane_0",
+      "module": "fakeram_asap7_64x128",
+      "depth": 64,
+      "width": 128,
+      "area_um2": 343.985357
+    },
+    {
+      "instance": "student_top/icache.cache_way[0].tag_array.lane_0",
+      "module": "fakeram_asap7_64x22",
+      "depth": 64,
+      "width": 22,
+      "area_um2": 59.122483
+    }
+  ],
+  "sram_model": {
+    "name": "fakeram-asap7-v1",
+    "upstream": "ABKGroup/FakeRAM2.0",
+    "commit": "49dad15badc28a55363813e105c830c7776fc588",
+    "estimated": true,
+    "area_per_bit_um2": 0.0419904,
+    "clock_to_q_formula_ns": "0.071262 + 0.0000167155 * depth + 0.001243254 * width",
+    "setup_ns": 0.05,
+    "hold_ns": 0.05,
+    "min_period_ns": 0.157
+  },
+  "timing_analyzed": true
+}

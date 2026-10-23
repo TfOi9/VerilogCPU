@@ -1,0 +1,153 @@
+{
+  "original_root": "/private/tmp/verilogcpu-dcache-line128-20261022",
+  "status": "summary_only",
+  "scope": "Earlier independent line128 candidate provenance; not a PPA qualification",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage4-line128-summary/raw-evidence.tar.gz",
+    "sha256": "f0fd4c156f13340b3572866170c322ca30014116980cd547b764fd6cfb2ce35f",
+    "bytes": 35149
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/buffer-lifetime.log",
+      "path": "buffer-lifetime.log",
+      "bytes": 29,
+      "sha256": "9a3559c43c6f2da2cce243c89d22882972c5885193c4eed822dbeec95196be2e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/cache-unit.log",
+      "path": "cache-unit.log",
+      "bytes": 6513,
+      "sha256": "c7280f43c9777cd3161b32e9825f75d9b33788a4116ba29e4b37279ec2807701"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/dcache-line128.patch",
+      "path": "dcache-line128.patch",
+      "bytes": 1569,
+      "sha256": "db28a6a08fa6be2c09df9feb0983528a1208cd04125892d5862c065472f28ca6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-cache.v",
+      "path": "equivalence-cache.v",
+      "bytes": 70291,
+      "sha256": "7e0b383bb8e70e9ebbd15c83035b802805bc8d4b1e95e8c1dc79854ec7195809"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence-reference.v",
+      "path": "equivalence-reference.v",
+      "bytes": 61315,
+      "sha256": "27abbdd0abd2571786defce3bfb69da6698dfdf6e07718927a513debb72dddf3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay.log",
+      "path": "error-replay.log",
+      "bytes": 123,
+      "sha256": "fb0d6d76096994c19f5cf2d2941ad68e5587abe85ff9351a9c858a4806559690"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/focused-results.json",
+      "path": "focused-results.json",
+      "bytes": 3256,
+      "sha256": "a913cd5d3ee085fcf38b6cdad25d325f4743b0a1e06c4846a23911c9ce23419a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/macro-model.json",
+      "path": "macro-model.json",
+      "bytes": 900,
+      "sha256": "ce2f6d0a9c6678c86810607ca77a342a80d28343b155594d30e1469ee7a934d5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/manifest.json",
+      "path": "manifest.json",
+      "bytes": 1070,
+      "sha256": "9f50075914d5313e7ac5362aa9cd9c51bab2e58f576c00aab83ec5e4218e471e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank.log",
+      "path": "mshr-bank.log",
+      "bytes": 12844,
+      "sha256": "c40b1f3f88a3b2e7a5078d844a7b44e75b78a4c07359b86eeadb653dcca0732b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/report.md",
+      "path": "report.md",
+      "bytes": 3750,
+      "sha256": "12486eeb9cdccdd81fd32dfe251d87d6db33422e4db66acd6449b84fd0c436c0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/run_equivalence.py",
+      "path": "run_equivalence.py",
+      "bytes": 3101,
+      "sha256": "834830a6a904ecbf98013710f98b06caccab8b17cc1de535d2476b05af71573d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/run_equivalence_final.py",
+      "path": "run_equivalence_final.py",
+      "bytes": 3147,
+      "sha256": "8ea1d9f2277345b1ce3e87bfa0922e94a7a10134d831e447f3a3bc5b005daf2c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/run_equivalence_v2.py",
+      "path": "run_equivalence_v2.py",
+      "bytes": 3107,
+      "sha256": "aa99571b34562eb5dcff0a5a972c38445e50348a85f942b5fa5fcf9262a5699e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/rv32_cache_multi_mshr_large_memory_tb.v",
+      "path": "rv32_cache_multi_mshr_large_memory_tb.v",
+      "bytes": 24535,
+      "sha256": "a921ceceed99e5e273fa94b0e7cb2651ce0640fd0d7f6cc5c6d42e3a645e09d4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/rv32_cache_multi_mshr_large_memory_v2_tb.v",
+      "path": "rv32_cache_multi_mshr_large_memory_v2_tb.v",
+      "bytes": 24537,
+      "sha256": "e8894b8613953fbd427d24dd3fe7cf0a242ac8b9ee3f9e5ad9fd433c570c79a6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/tier3-paths.log",
+      "path": "tier3-paths.log",
+      "bytes": 622,
+      "sha256": "dde6a03f264b3032794295918461dbd4f6eaf48af82239e43d9e9a8a31a2e02c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/verilog2005.log",
+      "path": "verilog2005.log",
+      "bytes": 1578,
+      "sha256": "5bdf4b19dabafdfc8dd443f1b3c32a9d26132434b9fb84419626ee4230b95d17"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/dcache-2005.vvp",
+      "path": "dcache-2005.vvp",
+      "bytes": 174033,
+      "sha256": "a7e8b82bac4a1cec327b69c63492c04fccef73b3374e6f8f3b16b0fe2b6672cd",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/focused-results.json",
+      "archive_path": "focused/stage4-line128-summary/metadata/focused-results.json",
+      "sha256": "a913cd5d3ee085fcf38b6cdad25d325f4743b0a1e06c4846a23911c9ce23419a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/macro-model.json",
+      "archive_path": "focused/stage4-line128-summary/metadata/macro-model.json",
+      "sha256": "ce2f6d0a9c6678c86810607ca77a342a80d28343b155594d30e1469ee7a934d5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/manifest.json",
+      "archive_path": "focused/stage4-line128-summary/metadata/manifest.json",
+      "sha256": "9f50075914d5313e7ac5362aa9cd9c51bab2e58f576c00aab83ec5e4218e471e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/report.md",
+      "archive_path": "focused/stage4-line128-summary/metadata/report.md",
+      "sha256": "12486eeb9cdccdd81fd32dfe251d87d6db33422e4db66acd6449b84fd0c436c0"
+    }
+  ]
+}

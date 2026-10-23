@@ -1,0 +1,8 @@
+{
+  "configuration": "BE_WIDTH=1,SOURCE_COUNT=3",
+  "classification": "unsupported_testbench_configuration",
+  "baseline_revision": "0d429af",
+  "baseline_and_candidate_failure_logs_identical": true,
+  "evidence": "tb/rv32_completion_writeback_integration_tb.v:328-357 unconditionally allocates and checks two lanes; 375-380 uses source 3. Existing Makefile uses BE2/SOURCES4 and BE4/SOURCES7.",
+  "rtl_repair_required": false
+}

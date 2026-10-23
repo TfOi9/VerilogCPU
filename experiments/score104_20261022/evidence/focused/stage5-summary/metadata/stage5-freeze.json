@@ -1,0 +1,11 @@
+{
+  "candidate_cache_sha256": "2536a685346067e181328ad66505129e3293469768d497df2d3664278ba9d70c",
+  "baseline_cache_sha256": "81c8011c7161dbbc6fffe1d227193dccb563ee142249b0c15ec3acc1c70e4ea4",
+  "rtl_patch": "/private/tmp/verilogcpu-score104-stage5-work/stage5-rtl.patch",
+  "files": {
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v": "2536a685346067e181328ad66505129e3293469768d497df2d3664278ba9d70c",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v": "7c30919e3395e79a49bca89897ce431e81bf056d1b88ff93ba497e3828011bf2",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tools/test_store_hint_way.py": "e012687255bb5daef487812d4ba2ca4eefa188c9b88183fd190988fea1998912"
+  },
+  "directed_results": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt3/results.json"
+}

@@ -1,0 +1,51 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage3-xfix/evidence",
+  "status": "summary_only",
+  "scope": "Final X-fix delivery metadata; intermediate probes below are not acceptance",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage3-xfix-summary/raw-evidence.tar.gz",
+    "sha256": "aa62199eee93414b0ee1469f4dc68fcff2344c5c0c9985a7d97e5e79baca6f81",
+    "bytes": 6640
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-xfix/evidence/delivery-manifest.json",
+      "path": "delivery-manifest.json",
+      "bytes": 931,
+      "sha256": "7d770c5b59c5c9275b3a23a4ef2bd67e579964cf8b64163e52b08e507f5ab9d8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-xfix/evidence/review.md",
+      "path": "review.md",
+      "bytes": 1900,
+      "sha256": "86c7c2c28c2862b857f0d6bf7cda91fcafb6f129de1c5533189e83a398898cb7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-xfix/evidence/stage3-xfix-and-tests.patch",
+      "path": "stage3-xfix-and-tests.patch",
+      "bytes": 17030,
+      "sha256": "b26907ec77456ade76011ce7af3eaaccf451c525c56cd565464a247b72ff1ffa"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-xfix/evidence/stage3-xfix.patch",
+      "path": "stage3-xfix.patch",
+      "bytes": 908,
+      "sha256": "210a7e29d79d4ebf95648db04a01216acd90916f3649a2d83844f814351bb7a5"
+    }
+  ],
+  "external_references": [],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-xfix/evidence/delivery-manifest.json",
+      "archive_path": "focused/stage3-xfix-summary/metadata/delivery-manifest.json",
+      "sha256": "7d770c5b59c5c9275b3a23a4ef2bd67e579964cf8b64163e52b08e507f5ab9d8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-xfix/evidence/review.md",
+      "archive_path": "focused/stage3-xfix-summary/metadata/review.md",
+      "sha256": "86c7c2c28c2862b857f0d6bf7cda91fcafb6f129de1c5533189e83a398898cb7"
+    }
+  ]
+}

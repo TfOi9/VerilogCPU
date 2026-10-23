@@ -1,0 +1,76 @@
+{
+  "completed": true,
+  "passed": true,
+  "tests": [
+    {
+      "name": "positive-f1-s0",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "2ac51b00d53ff96a457adf08a4954ff9f7b56b0e52af1c3bd76bdb9e5ee08822"
+    },
+    {
+      "name": "positive-f1-s1",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "fbc0137fc193350f18e46a1959fdbe35a298e3d89f1eefe4e8776b97111c91e1"
+    },
+    {
+      "name": "positive-f2-s0",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "8f7c795c1b6fbb235fa01d5737fb8319625d6bfff9f6211ef1dd7e74f201abb3"
+    },
+    {
+      "name": "positive-f2-s1",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "c25e41fda781b3c0b8c5b21c964773fb8c29b6f24b7e01b4e4aa415523f127d3"
+    },
+    {
+      "name": "positive-f4-s0",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "a30135441d92e19b5a6f5d3b7fbf8e4c504929bc4f97d76f1e35a3275c349470"
+    },
+    {
+      "name": "positive-f4-s1",
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "efff315b0789024939637506d7b93ac139a333d1c0d1577685e9ea1bd0b68d43"
+    },
+    {
+      "name": "overwrite-held",
+      "passed": true,
+      "negative_control": true,
+      "log_sha256": "165c4a1241234988d087d7d67c123c4f51cd6836c8356a41660bb9564ba8bce5"
+    },
+    {
+      "name": "skip-handoff",
+      "passed": true,
+      "negative_control": true,
+      "log_sha256": "d617d05cd322d2bbe91862d12dc8ddc3be446723414de0c95af3d32b51c356c7"
+    },
+    {
+      "name": "drop-redirect-kill",
+      "passed": true,
+      "negative_control": true,
+      "log_sha256": "acb93b6dc8ab22250b5d39b2b616dd3ff7ee2eef11b502e8acd3baa97e3cc4a5"
+    },
+    {
+      "name": "unknown-pc-reset",
+      "passed": true,
+      "negative_control": true,
+      "log_sha256": "da0da0675bc97af2caa391256800d9629badd182905d1b44def0114cb524970b"
+    }
+  ],
+  "source_sha256": {
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/third_party/cpu2026/scripts/ram/sram_fakeram.sv": "c0a2389d5c3211fbd2fbca22a2e2e86edc38eafa9260407d72a55841274098cc",
+    "/private/tmp/verilogcpu-score104-stage3-xfix/rtl/rv32im_decoder.v": "3ce6671c29569caa6078ab0207a97af73ab4a7244cba962fd1d513c6cc093b84",
+    "/private/tmp/verilogcpu-score104-stage3-xfix/rtl/rv32_branch_predictor.v": "2a3f4bc299aaf69fcb76a8b13b0c8965e1f296c2c137f9ac5625c8f4a055a371",
+    "/private/tmp/verilogcpu-score104-stage3-xfix/rtl/rv32_fetch_pipeline.v": "e0397970180c27c7459fc844d51e24e7a92b26e175193c726f9552ce7fdb3f54",
+    "/private/tmp/verilogcpu-score104-stage3-xfix/tb/rv32_fetch_payload_capture_tb.v": "7ef6253afeff8ad91b6b7c8304aff7ef15b63ac46d32ac9735c90c18993f90de",
+    "/private/tmp/verilogcpu-score104-stage3-xfix/rtl/rv32im_defs.vh": "f53bfa40d9f8847dd83af31ba01553722820e7f238f04fb9eb4b6fdba4312432",
+    "/private/tmp/verilogcpu-score104-stage3-xfix/tools/test_fetch_payload_capture.py": "d018dfe929d1d99952f2fb64ab4589a991cfe4a9c6f6df69676e1d5c500c6401"
+  },
+  "sources_unchanged": true
+}

@@ -1,0 +1,17 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "600",
+  "/opt/homebrew/opt/python@3.14/bin/python3.14",
+  "-B",
+  "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/framework/scripts/build.py",
+  "--filelist",
+  "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/source/verilog/filelist.f",
+  "--out",
+  "/private/tmp/verilogcpu-score104-20261022/02-lsq-response/official",
+  "--jobs",
+  "2",
+  "--verilator",
+  "/opt/homebrew/bin/verilator"
+]

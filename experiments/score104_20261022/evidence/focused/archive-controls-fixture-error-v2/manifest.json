@@ -1,0 +1,33 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-archive-controls-20261023-v2",
+  "status": "recorded_failure",
+  "scope": "Historical synthetic test-fixture failure only: unnormalized macOS /var path differed from resolved /private/var snapshot keys. The fixture now resolves its root; no CPU gate or candidate failure.",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/archive-controls-fixture-error-v2/raw-evidence.tar.gz",
+    "sha256": "91315094cdb46f715e1cf75c941ea5866b290fd6069edb682608aab66efe3b27",
+    "bytes": 9661
+  },
+  "files": [
+    {
+      "path": "archive_final_qualification.py",
+      "original": "/private/tmp/verilogcpu-score104-archive-controls-20261023-v2/archive_final_qualification.py",
+      "sha256": "dd81771777171bf3f5bc146e69fa51bc19dcc04f7efc8bb0fef33318a64cb97b",
+      "bytes": 23909
+    },
+    {
+      "path": "results.json",
+      "original": "/private/tmp/verilogcpu-score104-archive-controls-20261023-v2/results.json",
+      "sha256": "df3d7333316d624afe2b37862f839e6493918d15e8719c80005107191e76f522",
+      "bytes": 4531
+    },
+    {
+      "path": "test_archive_final_qualification.py",
+      "original": "/private/tmp/verilogcpu-score104-archive-controls-20261023-v2/test_archive_final_qualification.py",
+      "sha256": "0059eb61ea3d2480e68180933e7aa7329cd5cab29a4aeb8da3330fa60c741f5d",
+      "bytes": 11776
+    }
+  ],
+  "external_references": []
+}

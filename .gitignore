@@ -63,3 +63,4 @@ env/
 
 # Preserve the reviewed performance evidence, including raw logs and models.
 !/experiments/ipc112_20261022/evidence/**
+!/experiments/score104_20261022/evidence/**

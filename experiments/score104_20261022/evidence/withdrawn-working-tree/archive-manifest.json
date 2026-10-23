@@ -1,0 +1,32 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-20261022/withdrawn-working-tree",
+  "scope": "Working tree implementations and tests withdrawn after measured candidate selection; not qualification",
+  "status": "withdrawn_not_qualified",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "source_files": 16,
+  "files_sha256": {
+    "Makefile": "fe27472220cf59d831e7adbb2146a752946efacc93386499983a291845ccea75",
+    "docs/dcache.md": "935701e3567d79fa1d02a5f2eb5efc680689f401706436d2bde638e9c379f174",
+    "docs/fetch.md": "fb89155bac339503533b2c547c061b14b152ec74ab4af6fd377b3c273a93e8a2",
+    "docs/lsq.md": "9c3fc369da2790e49a78974e67beee99eb45d061e42e3c127e34185a2f0bdf62",
+    "docs/store-hint-way.md": "8c64b7c399954866b00aaecdfb557cba34b8ad567129d4563fb8f9b3b85483f9",
+    "manifest.json": "cdb50275bcc09f0e98cc86c916bd6780e6e20f436d342e4d41f9e5173b657bb0",
+    "rtl/rv32_fetch_pipeline.v": "e0397970180c27c7459fc844d51e24e7a92b26e175193c726f9552ce7fdb3f54",
+    "rtl/rv32_l1_data_cache.v": "9a334bcb0ad82b0cf577cfbbcf7acccd18555b95d330d5d78638b01c69ba3b40",
+    "rtl/rv32_load_store_queue.v": "a80a2f9d6cca3e2f91fd07c7220f385c2704074f890f3ca266236a3e74f104bf",
+    "tb/rv32_fetch_payload_capture_tb.v": "7ef6253afeff8ad91b6b7c8304aff7ef15b63ac46d32ac9735c90c18993f90de",
+    "tb/rv32_fetch_payload_x_tb.v": "b21beb6675837c76542d16dc754399e3901cf493b085370edde0679daa367516",
+    "tb/rv32_lsq_response_decode_tb.v": "422e4a83b2a3e255d15734f692fe6b6cb50e227f8fc019a16c261a830b4f1387",
+    "tb/rv32_store_hint_way_tb.v": "7ffe4207ef646dcbc9bf64b741ebbca507f2ef7db0dde2b680f18cd88f164153",
+    "tools/test_fetch_payload_capture.py": "d018dfe929d1d99952f2fb64ab4589a991cfe4a9c6f6df69676e1d5c500c6401",
+    "tools/test_fetch_payload_x.py": "09e9b97d95235d30b2389c65e8bbe9c7bdade379327582aa6376f04076e0958b",
+    "tools/test_lsq_response_decode.py": "6d7ea6f9a1cc22c85b31c30adfac8bb0956360e44fce1727efac3b823361f9c2",
+    "tools/test_store_hint_way.py": "4825adb4d2204a38c8246182cdc96970baeae3cb25f661e0fff2c17f18e1e55f"
+  },
+  "raw_archive": {
+    "path": "withdrawn-working-tree/files.tar.gz",
+    "sha256": "209456e1ff68b154b9fccefbae92e5e437a071a8bcdd44ab578a387d50e596d2",
+    "bytes": 67927
+  }
+}

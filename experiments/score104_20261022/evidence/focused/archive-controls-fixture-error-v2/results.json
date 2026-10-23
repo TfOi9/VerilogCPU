@@ -1,0 +1,118 @@
+{
+  "completed": true,
+  "passed": false,
+  "scope": "Synthetic archive controls only; delivery checks call the unchanged audit RTL identity helper and a copied official serializer. No CPU simulation or PPA is performed.",
+  "source_sha256": {
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/test_archive_final_qualification.py": "0059eb61ea3d2480e68180933e7aa7329cd5cab29a4aeb8da3330fa60c741f5d",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/archive_final_qualification.py": "dd81771777171bf3f5bc146e69fa51bc19dcc04f7efc8bb0fef33318a64cb97b",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/audit_final.py": "7f61b2ebbac28beebe44fe3389fd7bf20ec9b6b15dd5504f1f9f2915bf96d19f",
+    "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/oj_io.py": "6c2930aeabec7abfe7c9d2ba649877ae4d192bb394cbf4f4e7a34c1093878cd6"
+  },
+  "tests": [
+    {
+      "name": "completed-positive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reject-completed",
+      "passed": true,
+      "detail": "incomplete or failed report: fixture"
+    },
+    {
+      "name": "reject-passed",
+      "passed": true,
+      "detail": "incomplete or failed report: fixture"
+    },
+    {
+      "name": "reject-sources_unchanged",
+      "passed": true,
+      "detail": "source drift: fixture"
+    },
+    {
+      "name": "reject-returncode",
+      "passed": true,
+      "detail": "failed process: fixture"
+    },
+    {
+      "name": "tar-content-positive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reject-tar-member-hash",
+      "passed": true,
+      "detail": "archive member hash mismatch"
+    },
+    {
+      "name": "delivery-positive",
+      "passed": false,
+      "error": "KeyError: '/private/var/folders/2t/gfbbckg53tdbxdp0_sqg7y080000gn/T/score104-archive-controls-a0xtjcjp/positive/testcases/fixture/program.data'"
+    },
+    {
+      "name": "reject-other-rtl-with-consistent-receipt",
+      "passed": true,
+      "detail": "RTL identity hashes differ from selected source"
+    },
+    {
+      "name": "reject-stdin-hash",
+      "passed": false,
+      "error": "KeyError: '/private/var/folders/2t/gfbbckg53tdbxdp0_sqg7y080000gn/T/score104-archive-controls-a0xtjcjp/stdin-hash/testcases/fixture/program.data'"
+    },
+    {
+      "name": "reject-stdin-content-with-consistent-hash",
+      "passed": false,
+      "error": "KeyError: '/private/var/folders/2t/gfbbckg53tdbxdp0_sqg7y080000gn/T/score104-archive-controls-a0xtjcjp/stdin-content/testcases/fixture/program.data'"
+    },
+    {
+      "name": "reject-stdin-recipe-latency",
+      "passed": false,
+      "error": "KeyError: '/private/var/folders/2t/gfbbckg53tdbxdp0_sqg7y080000gn/T/score104-archive-controls-a0xtjcjp/latency/testcases/fixture/program.data'"
+    },
+    {
+      "name": "reject-stdin-serializer-hash",
+      "passed": false,
+      "error": "KeyError: '/private/var/folders/2t/gfbbckg53tdbxdp0_sqg7y080000gn/T/score104-archive-controls-a0xtjcjp/serializer/testcases/fixture/program.data'"
+    },
+    {
+      "name": "reject-stdin-filename-escape",
+      "passed": false,
+      "error": "KeyError: '/private/var/folders/2t/gfbbckg53tdbxdp0_sqg7y080000gn/T/score104-archive-controls-a0xtjcjp/stdin-path/testcases/fixture/program.data'"
+    },
+    {
+      "name": "reject-case-outside-frozen-root",
+      "passed": true,
+      "detail": "delivery smoke case is outside the frozen testcase root"
+    },
+    {
+      "name": "reject-program-recipe-hash",
+      "passed": false,
+      "error": "KeyError: '/private/var/folders/2t/gfbbckg53tdbxdp0_sqg7y080000gn/T/score104-archive-controls-a0xtjcjp/program-hash/testcases/fixture/program.data'"
+    },
+    {
+      "name": "reject-default-build-receipt-hash",
+      "passed": true,
+      "detail": "hash mismatch: /var/folders/2t/gfbbckg53tdbxdp0_sqg7y080000gn/T/score104-archive-controls-a0xtjcjp/build-receipt/delivery/default-build.exit.json"
+    },
+    {
+      "name": "index-positive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "reject-index-candidate-mismatch",
+      "passed": true,
+      "detail": "index selected candidate differs from the archived run"
+    },
+    {
+      "name": "reject-index-output-outside-root",
+      "passed": true,
+      "detail": "archive must be under the existing index directory"
+    },
+    {
+      "name": "reject-incomplete-audit-before-output",
+      "passed": true,
+      "detail": "rejected before creating final or partial archive"
+    }
+  ]
+}

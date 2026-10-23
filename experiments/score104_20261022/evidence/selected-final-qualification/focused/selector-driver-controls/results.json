@@ -1,0 +1,57 @@
+{
+  "completed": true,
+  "passed": true,
+  "driver_sha256": "c828a4c5fedc6ca26fb1cb6ea97fd6d856fca64349b5a72e75dd36e0f3066f55",
+  "cases": [
+    {
+      "name": "comb-mismatch",
+      "actual_accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "name": "seq-mismatch",
+      "actual_accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "name": "protocol-exit0",
+      "actual_accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "name": "protocol-exit1",
+      "actual_accepted": true,
+      "expected_accepted": true
+    },
+    {
+      "name": "comb-watchdog",
+      "actual_accepted": false,
+      "expected_accepted": false
+    },
+    {
+      "name": "seq-watchdog",
+      "actual_accepted": false,
+      "expected_accepted": false
+    },
+    {
+      "name": "comb-mismatch-timeout",
+      "actual_accepted": false,
+      "expected_accepted": false
+    },
+    {
+      "name": "seq-mismatch-timeout",
+      "actual_accepted": false,
+      "expected_accepted": false
+    },
+    {
+      "name": "protocol-timeout",
+      "actual_accepted": false,
+      "expected_accepted": false
+    },
+    {
+      "name": "shell-timeout",
+      "actual_accepted": false,
+      "expected_accepted": false
+    }
+  ]
+}

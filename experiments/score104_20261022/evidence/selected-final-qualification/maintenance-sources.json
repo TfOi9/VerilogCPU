@@ -1,0 +1,616 @@
+{
+  "scope": "Gate-hashed tests, tools and Makefile plus audit/archive tools; RTL and framework are in frozen-run",
+  "files": {
+    "Makefile": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/Makefile",
+      "sha256": "85162de766140f86da6607fe769eb5a26430fce84a42339817e64209cd78fec7",
+      "bytes": 74904
+    },
+    "tb/rv32_main_memory_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_main_memory_tb.v",
+      "sha256": "e7f74ea1526fafb2836b469bea8e38aef9340b1221444ea045d253e0044f1c48",
+      "bytes": 12487
+    },
+    "tb/rv32_fetch_line_buffer_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_fetch_line_buffer_tb.v",
+      "sha256": "6d0b97bb553db76828f53e916f26a4e4596bf7b76dc1cdb6da3d802afeb0e3a6",
+      "bytes": 8904
+    },
+    "tb/rv32_load_store_queue_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_load_store_queue_tb.v",
+      "sha256": "0a73897d4fe91594bc90b73fb35e4803246e1d951f36104bcce45a267a11370d",
+      "bytes": 44396
+    },
+    "tb/rv32_decode_rename_dispatch_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_decode_rename_dispatch_tb.v",
+      "sha256": "e1f13558013d77a8c7138a70466d63990c9cb44d4ba0fe258a321a1a8861ccc1",
+      "bytes": 22142
+    },
+    "tb/rv32_mdu_reservation_stations_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_mdu_reservation_stations_tb.v",
+      "sha256": "4006e5214a8a8c5a88743b1bf6628e8815bc3b60edf1ed2f8c178b16945a6044",
+      "bytes": 28723
+    },
+    "tb/rv32_lsq_tagged_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_lsq_tagged_tb.v",
+      "sha256": "5eef2f5a9f67fc804fad1e628e09b6aa5b1f5a1ebda1469e1735131cd5f6f2b3",
+      "bytes": 6573
+    },
+    "tb/rv32_posted_store_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_posted_store_tb.v",
+      "sha256": "b389278a7a991b250e466888d45e9ac64794d997fd8085626c9804d3298a1f11",
+      "bytes": 17692
+    },
+    "tb/rv32_reorder_buffer_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_reorder_buffer_tb.v",
+      "sha256": "fa1b0e6556e68bf3ba9e57ef25e33eb94dda260eb4e425c2de8907dcc7e5347e",
+      "bytes": 32812
+    },
+    "tb/rv32_fetch_pipeline_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_fetch_pipeline_tb.v",
+      "sha256": "91678ac54901dd9dbaf94ec20d967e9d6d19071592108a4a1efa54aff6d87190",
+      "bytes": 26361
+    },
+    "tb/rv32_cache_posted_random_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cache_posted_random_tb.v",
+      "sha256": "7c0c3119c3cfc0aa0dbaf192095511785d0a642b138ae47e3ee81f8f1bb9c0de",
+      "bytes": 12722
+    },
+    "tb/rv32_rename_unit_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_rename_unit_tb.v",
+      "sha256": "a9a48e88a9c7463189e8d72f37e1cba3a63bb99ff0c7c7d85f5eb30e7025969d",
+      "bytes": 33452
+    },
+    "tb/rv32_completion_cyclic_sequence_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_completion_cyclic_sequence_tb.v",
+      "sha256": "814c13169e788069cb15512c0c01e685f6ce2e40a42f0b3c1631b4549e660aba",
+      "bytes": 8467
+    },
+    "tb/rv32_store_confirm_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_confirm_tb.v",
+      "sha256": "cf5f94d5cec79cc21521e241361d1c0cd923834a7594b62f424d178b8042e57f",
+      "bytes": 9463
+    },
+    "tb/rv32_lsq_handoff_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_lsq_handoff_tb.v",
+      "sha256": "f3b706f228944e060101bc2402854c65f896d82b00fe89ddaa6632d858c85dab",
+      "bytes": 30681
+    },
+    "tb/rv32_branch_predictor_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_branch_predictor_tb.v",
+      "sha256": "0b267ddf1e5727076816cb02da15f6783a5cecc75b93f049bd68b0c2a49360f9",
+      "bytes": 15513
+    },
+    "tb/rv32_fetch_reset_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_fetch_reset_tb.v",
+      "sha256": "e8a95391e949579095fcf827b7e4dc8b5fcaf9b7479b2937b7fa44139312eb38",
+      "bytes": 6911
+    },
+    "tb/rv32_cache_hum_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cache_hum_tb.v",
+      "sha256": "0b513946817c1eb644b999a4c2b163d0bb29d68af453097e1805aaddeb0d5c24",
+      "bytes": 11617
+    },
+    "tb/rv32_cpu_core_dual_issue_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cpu_core_dual_issue_tb.v",
+      "sha256": "d3d5bda63dac4c74fa351771ede38b088bee1321d2e53ea4faf0a0be595ba71e",
+      "bytes": 8085
+    },
+    "tb/rv32_cache_mshr_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cache_mshr_tb.v",
+      "sha256": "6bc96d7752c883140b1525bddf494fc089a65fdad4af4fa7076212923ccba9a1",
+      "bytes": 16761
+    },
+    "tb/rv32_result_bypass_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_result_bypass_tb.v",
+      "sha256": "ceaab210c872488d92ff56fa0b58a6f803568771423028952c5c339016a3cea2",
+      "bytes": 11395
+    },
+    "tb/rv32_l1_cache_wide_bridge_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_l1_cache_wide_bridge_tb.v",
+      "sha256": "75a790616bca59b980045f9d025c6bebd3fa57f71636454e5797acef9016428c",
+      "bytes": 15616
+    },
+    "tb/rv32_l1_instruction_cache_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_l1_instruction_cache_tb.v",
+      "sha256": "158ac5599e72147cce6acdc384717079586010a5e205266204f6105bedf2eb3a",
+      "bytes": 12936
+    },
+    "tb/rv32_lsq_posted_wrap_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_lsq_posted_wrap_tb.v",
+      "sha256": "c005aa84b9a47c2e95db08123929e663fbb2c721f8dc9fecd678833650eb3524",
+      "bytes": 5811
+    },
+    "tb/rv32_integer_reservation_station_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_integer_reservation_station_tb.v",
+      "sha256": "a882586d664f89d0a167fe07cd866463670ab164b1236f939d5091e3b3bc23c7",
+      "bytes": 21883
+    },
+    "tb/rv32_cpu_core_alignment_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cpu_core_alignment_tb.v",
+      "sha256": "bc54a1be8d632b503aed325d4b577ba808a2a30e07202ea022bef91ebc2d0c2a",
+      "bytes": 5503
+    },
+    "tb/rv32_cpu_core_posted_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cpu_core_posted_tb.v",
+      "sha256": "a09c57b18300dc1982df11ba9f3dbc3c1d8a84d82e091bcd604c851227e4dbd4",
+      "bytes": 15354
+    },
+    "tb/rv32_cpu_core_width_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cpu_core_width_tb.v",
+      "sha256": "556ca94230f2c62cca87885821a452847e9fbb490c25942dcf83f036b429607d",
+      "bytes": 15591
+    },
+    "tb/rv32_cache_error_replay_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cache_error_replay_tb.v",
+      "sha256": "0134888d5d8cc1c1e2bd034f77ed9c9dd998d0b0c434aa0d14ea1fbcd1abb1d5",
+      "bytes": 15516
+    },
+    "tb/rv32_completion_writeback_network_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_completion_writeback_network_tb.v",
+      "sha256": "1ebd65f142758be54a3f699acdea2c760054ccc9928b3d8bd65e54769f7e1411",
+      "bytes": 19119
+    },
+    "tb/rv32_issue_arbiter_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_issue_arbiter_tb.v",
+      "sha256": "3603ee35c556d71b93d7c51b5d5035e39ff4ca4111760f2c0b0c5abec105b43f",
+      "bytes": 1643
+    },
+    "tb/rv32_fetch_icache_integration_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_fetch_icache_integration_tb.v",
+      "sha256": "2cc05604ccc7f1ae1714a97cf8240f2045a8a7608f89aadf8edbf3d0752d1f21",
+      "bytes": 7526
+    },
+    "tb/rv32_cache_multi_mshr_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cache_multi_mshr_tb.v",
+      "sha256": "cde6620136c127a64f6d1e530f43a282b9e862e9cad4471958b7bc6feda684d6",
+      "bytes": 24531
+    },
+    "tb/rv32_l1_data_cache_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_l1_data_cache_tb.v",
+      "sha256": "8845471bd18ee49c9a40215a96fab595178b4f22b75c76aa437642f1d8cd97d0",
+      "bytes": 16018
+    },
+    "tb/rv32_l1_cache_parameter_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_l1_cache_parameter_tb.v",
+      "sha256": "c0de3c10aaa2bb5371f0fd728f50c5d19290fe645c15fa914b8d05c484487f4b",
+      "bytes": 12457
+    },
+    "tb/rv32_completion_writeback_integration_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_completion_writeback_integration_tb.v",
+      "sha256": "86e8c68f3eb402eab0ba1baac70ecc5f195d00749c27dc9c4fa789ba915eb778",
+      "bytes": 19571
+    },
+    "tb/rv32_l1_cache_axi_bridge_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_l1_cache_axi_bridge_tb.v",
+      "sha256": "255061e5e90cd7d7c54d3fb2795c596f9bf4176a95cb62c84f711ee89301ceda",
+      "bytes": 14267
+    },
+    "tb/rv32_physical_register_file_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_physical_register_file_tb.v",
+      "sha256": "fcaf0156287eca0a8437cca1788921cbeb03d4fd82b2f7569b20ff792c3d1cec",
+      "bytes": 13968
+    },
+    "tb/rv32m_multiplier_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32m_multiplier_tb.v",
+      "sha256": "64b585a045d4bf09072e7e84d88ba4da7d348f619967992b64e4e982886a3f82",
+      "bytes": 21763
+    },
+    "tb/rv32_result_bypass_rob_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_result_bypass_rob_tb.v",
+      "sha256": "108d1383fe8489d7f68e3e311f6220a540bc6ed9a211c061e2d857325892ac0d",
+      "bytes": 15220
+    },
+    "tb/rv32_main_memory.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_main_memory.v",
+      "sha256": "9f4d0536f975c82984eaa88000e082eb70e82eaeed009fb1bb3392553ce5f49a",
+      "bytes": 5640
+    },
+    "tb/rv32_l1_cache_mshr_bridge_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_l1_cache_mshr_bridge_tb.v",
+      "sha256": "83354cbfc9dbda6b8a25df446b94d6632e7b6246a7ee39d2f2dbba258149d4be",
+      "bytes": 15542
+    },
+    "tb/rv32_lsq_rob_integration_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_lsq_rob_integration_tb.v",
+      "sha256": "9752df6ece19ef3e4ec6f36940d0ef95636ddafc257e4ac1895881e554a300a3",
+      "bytes": 13271
+    },
+    "tb/rv32_memory_reservation_station_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_memory_reservation_station_tb.v",
+      "sha256": "ae514e1ccab1701118760bc5e35801235589e7da2ceb5be9e754681bca0208ec",
+      "bytes": 7809
+    },
+    "tb/rv32_completion_cyclic_select_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_completion_cyclic_select_tb.v",
+      "sha256": "bd8d9fa83413dbb619311e91d1292371468a9b68b5f2f98fc26b266495b6d5e7",
+      "bytes": 10338
+    },
+    "tb/rv32_memory_rs_equivalence_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_memory_rs_equivalence_tb.v",
+      "sha256": "675ae779a03b16bdf9fc3ec2bdaa3efb178031bb52b7ab31e028d51babf6fb3c",
+      "bytes": 9362
+    },
+    "tb/rv32_l1_cache_axi_pipeline_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_l1_cache_axi_pipeline_tb.v",
+      "sha256": "e8e3f440ca1a0ad0c5b8661bc287eb45044f0c91e86d6f6e684caf308c8fd387",
+      "bytes": 18779
+    },
+    "tb/rv32_dispatch_integration_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_dispatch_integration_tb.v",
+      "sha256": "ccec6eac49d721af4e66e0d4589800e9120be1e86d5e42415b8ad0a27a27da9e",
+      "bytes": 19994
+    },
+    "tb/rv32_cache_error_new_s1_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cache_error_new_s1_tb.v",
+      "sha256": "3c5378d8ad1ff9d26e7fcb21e99784c0a6188d5f236a0abfe7c200d0946d61bc",
+      "bytes": 16639
+    },
+    "tb/rv32_response_owner_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_response_owner_tb.v",
+      "sha256": "9ab8a298ac10c350a099fca96d97408a6741425589cf12442052539a0f380104",
+      "bytes": 5360
+    },
+    "tb/rv32i_alu_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32i_alu_tb.v",
+      "sha256": "897e786f61076b945e114912d86721f4903994b2e6776c6df432a6be5e2ee605",
+      "bytes": 22588
+    },
+    "tb/rv32_ranked_select_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_ranked_select_tb.v",
+      "sha256": "ec6cab204577345a225cc70fe9a7ab899486b23b0a14be390dcfd5f4ae4270cd",
+      "bytes": 4231
+    },
+    "tb/rv32_cpu_core_tagged_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_cpu_core_tagged_tb.v",
+      "sha256": "add08661fc2a0047f160beb5477c1b597ba396f48b5c2763910a55ccc872b5cd",
+      "bytes": 22746
+    },
+    "tb/rv32m_divider_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32m_divider_tb.v",
+      "sha256": "ee0d4b42171b39b4ce915204199f7d021e15110ee96d86b94fdd43d80e220668",
+      "bytes": 19725
+    },
+    "tb/rv32_int_rs_reuse_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_int_rs_reuse_tb.v",
+      "sha256": "7f56841660a141eb0acc3f74a0009bf0405c058e43f550197b987270d25466e5",
+      "bytes": 8109
+    },
+    "tb/rv32_lsq_dcache_integration_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_lsq_dcache_integration_tb.v",
+      "sha256": "b2dd6478486563de2a98395fb3cd41ba87840cf078cd58318c6bdef3563498cb",
+      "bytes": 12349
+    },
+    "tb/rv32im_decoder_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32im_decoder_tb.v",
+      "sha256": "2e4238b20706a2f27eeb4f3edabdad48ca023fb4fd4a6f03866f144e43fb2573",
+      "bytes": 21093
+    },
+    "tb/rv32_fetch_sram_buffer_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_fetch_sram_buffer_tb.v",
+      "sha256": "a7503036591f41a7583d92e191fb39ead15edeef9c3bd27896b00b20cbbe460e",
+      "bytes": 9250
+    },
+    "tb/rv32_l1_cache_parallel_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_l1_cache_parallel_tb.v",
+      "sha256": "162a9e6a274cb8c27960b2004380f5117ba09f57572f939d4e56932e410bc7cc",
+      "bytes": 14711
+    },
+    "tb/rv32_store_directory_tb.v": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_directory_tb.v",
+      "sha256": "96643a9ec96800922ec75abae27dc89360132b4641079ff4cf7c16c9f85101e5",
+      "bytes": 13733
+    },
+    "tools/test_fetch_buffer_tags.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_fetch_buffer_tags.py",
+      "sha256": "f664257293ef20dd4cde2dabf4eb303e4ba94103bb27cf78d3e47d3eb3b10bec",
+      "bytes": 2754
+    },
+    "tools/test_image_pipeline.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_image_pipeline.py",
+      "sha256": "4a98f790ff5920c8429afe1aadc9278bdae625685302e93651007598568950ed",
+      "bytes": 3533
+    },
+    "tools/test_load_value_aliases.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_load_value_aliases.py",
+      "sha256": "9a40cf3cc2d15306b7a1cd017e7b53fc29074ef86decf83dff9e090487f7899a",
+      "bytes": 5866
+    },
+    "tools/test_parameter_matrix.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_parameter_matrix.py",
+      "sha256": "3c9e00bce280e77861f6bc10dc87d18dda9697d597cceb886f65a49fe398d749",
+      "bytes": 2772
+    },
+    "tools/test_lvb_fill_equivalence.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_lvb_fill_equivalence.py",
+      "sha256": "49625942c5519d3016624bd1c1d754f4775966d0e78c484837b68897d412b441",
+      "bytes": 14368
+    },
+    "tools/prove_lvb_fill_priority.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/prove_lvb_fill_priority.py",
+      "sha256": "251528bdb17ce5322342199151a62711c27604627c045b4ebb8eeca598a777c2",
+      "bytes": 1823
+    },
+    "tools/run_width_regression.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/run_width_regression.py",
+      "sha256": "971dfc2b83219adf3805af50703290a97a53030e4fbe98bb0eb0319b6f6d980b",
+      "bytes": 8404
+    },
+    "tools/test_cpu_optimizations.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_cpu_optimizations.py",
+      "sha256": "fd31135da1866be62e7544b6e485beff78c9bfda1f6b432bd5b64a54539f32c5",
+      "bytes": 2853
+    },
+    "tools/test_synthesis.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_synthesis.py",
+      "sha256": "148f2335afeed73b42665b2df7d2782f6c6b0cf2a9841b9d66c68ddb584082bd",
+      "bytes": 7225
+    },
+    "tools/test_core_watchdog.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_core_watchdog.py",
+      "sha256": "a5203d6dde93eeda5d40b18666c24e7a02984a01ee238124e2e57f09ee953afa",
+      "bytes": 1076
+    },
+    "tools/make_image.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/make_image.py",
+      "sha256": "972af353ffbe4ceaaa17b78aae84d8e18867f41485db08779e8ce5ac29fce4d8",
+      "bytes": 12780
+    },
+    "tools/build_configured.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/build_configured.py",
+      "sha256": "e52a93b20e053f754d9da597ff4517eb673942120815282e863bca897037bc12",
+      "bytes": 5072
+    },
+    "tools/setup_synthesis.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/setup_synthesis.py",
+      "sha256": "3ac8f3a0145f71a227d8adbbef032db5afd1675e7ac19b4a30751255f2f92785",
+      "bytes": 7449
+    },
+    "tools/generate_issue_vectors.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/generate_issue_vectors.py",
+      "sha256": "21730d6024f577bcef7a8ea78d9b690cf9c0cd3d8c0483d0d6e00b9e5cd1c192",
+      "bytes": 1768
+    },
+    "tools/generate_divider_vectors.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/generate_divider_vectors.py",
+      "sha256": "dbd955c6d39e145d100bd2c6d395c0d850b7f5f07972f4a8cb6ca6318d1f3d84",
+      "bytes": 3526
+    },
+    "tools/test_hum.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_hum.py",
+      "sha256": "bdd4cd26971592485a6eb490e412b2de2a2b5d07445654503991c55c584a1f5e",
+      "bytes": 5508
+    },
+    "tools/generate_multiplier_vectors.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/generate_multiplier_vectors.py",
+      "sha256": "88500183b3f56e3fc0998cb11970117bbf4f1c2ba7d620fc3f96589a0bb3f74a",
+      "bytes": 3800
+    },
+    "tools/report_bus_pipeline.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/report_bus_pipeline.py",
+      "sha256": "e709a830efaf5efc5cb8b08f7a7a180d804e6436e99660fae5ffcbbf0b7de3ed",
+      "bytes": 19882
+    },
+    "tools/test_cache_error_replay.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_cache_error_replay.py",
+      "sha256": "9eb23bc34a6bbaee48d1fe63c5f784808fb176dea94fac832199d6fd393583b2",
+      "bytes": 5546
+    },
+    "tools/generate_core_vectors.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/generate_core_vectors.py",
+      "sha256": "909fc73930e5147e892ca4b3c5280b6495b7d73558513308f643ab5dfe3497bc",
+      "bytes": 7827
+    },
+    "tools/test_cache_config.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_cache_config.py",
+      "sha256": "c2cf48ce8e7935271b268ffed5d2e92a47335f1d3e23ca4a9113784c1ac167ef",
+      "bytes": 1196
+    },
+    "tools/test_deep_cpu.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_deep_cpu.py",
+      "sha256": "45fc197e81688c67898bfaf0122c0cfe19cd8c7be55f45f475e0b1d15f05f602",
+      "bytes": 3526
+    },
+    "tools/test_load_value_bounds.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_load_value_bounds.py",
+      "sha256": "2614f7d1e257660663b25d63df403001f3d92754cd074c6ca603c895bfadf276",
+      "bytes": 4920
+    },
+    "tools/test_prf_reset.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_prf_reset.py",
+      "sha256": "a09de71826d9e6e5f059428d4b1b1de6c882f9a356130e02c2e6394d44913d15",
+      "bytes": 2298
+    },
+    "tools/test_mshr.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_mshr.py",
+      "sha256": "b3a16b8b29beb1936508b022b1ecf80b3fbe50bdd9076aa89d60a355b1558f30",
+      "bytes": 5252
+    },
+    "tools/test_performance.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_performance.py",
+      "sha256": "ee4a5a0d41f5bb97a3ef48ee84df1d8b072f28ae624f7e2a15ddb852a5da85c8",
+      "bytes": 6179
+    },
+    "tools/test_mshr_waiter_overflow.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_mshr_waiter_overflow.py",
+      "sha256": "4909b4f8d1e3bb99953c136442704024e3d88cf31ba5d7ab631104a88b4a5aac",
+      "bytes": 2336
+    },
+    "tools/run_performance.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/run_performance.py",
+      "sha256": "b8ce13f22c3f768b18b3dac839f8f036533fe1137d65d15ba97ead387c1141db",
+      "bytes": 11726
+    },
+    "tools/test_completion_cyclic_select.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_completion_cyclic_select.py",
+      "sha256": "c828a4c5fedc6ca26fb1cb6ea97fd6d856fca64349b5a72e75dd36e0f3066f55",
+      "bytes": 11052
+    },
+    "tools/test_tier3_paths.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_tier3_paths.py",
+      "sha256": "7f68f17ffbf2f9524765223d20a4809f174f9d8851465bf46621a4b104d60062",
+      "bytes": 5925
+    },
+    "tools/generate_rob_vectors.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/generate_rob_vectors.py",
+      "sha256": "b718ef782785efe37b67ceecb189c21752946fbd96f4ec9700e01e8fcdca7407",
+      "bytes": 2906
+    },
+    "tools/test_fetch_reset.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_fetch_reset.py",
+      "sha256": "cd79a1023307f1590a7d2fbf01ce680c468bef0b3b669b1d28e0c982affb301d",
+      "bytes": 4989
+    },
+    "tools/report_performance.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/report_performance.py",
+      "sha256": "3c909e6a17d65ee9d83d72d39d4bddd914a42a11367ce4b3f3fde82cd3e46b90",
+      "bytes": 22210
+    },
+    "tools/test_int_rs_reuse.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_int_rs_reuse.py",
+      "sha256": "0f235865b8628845da8c63db2c96d2ca649c960c33383712f0d1ca141b4c76a1",
+      "bytes": 2389
+    },
+    "tools/generate_writeback_vectors.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/generate_writeback_vectors.py",
+      "sha256": "b5967c7125183863a5ea489426774fb5d90f97342ac1ac7f358de44bda76c3d1",
+      "bytes": 1415
+    },
+    "tools/test_store_confirm.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_store_confirm.py",
+      "sha256": "c67d4f2335357dbdaaafe44d265c2f595fe7d5254940f5760dc8f06b4c34aeee",
+      "bytes": 4034
+    },
+    "tools/test_load_values.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_load_values.py",
+      "sha256": "7aadd8083f143d0c8eb95828a547d6f298a7d598150ce707b75b12a706f18f9c",
+      "bytes": 5487
+    },
+    "tools/generate_int_rs_vectors.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/generate_int_rs_vectors.py",
+      "sha256": "ca24c45514c1e4e688f6d511a6f7f863d75b6e3d323e82f00b8f2fb6022a85dd",
+      "bytes": 14166
+    },
+    "tools/test_lsq_handoff.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_lsq_handoff.py",
+      "sha256": "9511f69d1165e31f78b095824bd24529adc2ed4087354834bc4b27339acacbf2",
+      "bytes": 3656
+    },
+    "tools/run_synthesis.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/run_synthesis.py",
+      "sha256": "c970cc1e6c2a08abddf4007e666c37389f34b8863a94647ace319ef0d08feaa8",
+      "bytes": 14560
+    },
+    "tools/run_parameter_matrix.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/run_parameter_matrix.py",
+      "sha256": "93b160a6a5f8bd58417a1e35497885c1f84722e31e1f69d76f1860cd8bb6bcd6",
+      "bytes": 12128
+    },
+    "tools/generate_mdu_rs_vectors.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/generate_mdu_rs_vectors.py",
+      "sha256": "b2def0f407fb85e7d6d94ae671470a9e3569b426e04e3af44cf6b4e3370184f8",
+      "bytes": 3147
+    },
+    "tools/test_mshr_buffer_lifetime.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_mshr_buffer_lifetime.py",
+      "sha256": "63684b219e7c3d0da4338efdc152b34f4197c763ce12f048546dc2288f955861",
+      "bytes": 2578
+    },
+    "tools/test_store_directory.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_store_directory.py",
+      "sha256": "bbc7ab93a9391bd33dc8398521ded3eb9fddd759553e123291047c46ae8382be",
+      "bytes": 4846
+    },
+    "tools/test_response_owner.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_response_owner.py",
+      "sha256": "018ba150ab935e0f09bf7018c452ccd77d34ff958abb4f841391131dad4e9e22",
+      "bytes": 2639
+    },
+    "experiments/tier3_20261019/measure.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/tier3_20261019/measure.py",
+      "sha256": "f5eced207e70699b69408f632b8bb3541eb6f00e0b458e9ec6161bc6eb13f20b",
+      "bytes": 7130
+    },
+    "experiments/tier3_20261019/qualify_oj.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/tier3_20261019/qualify_oj.py",
+      "sha256": "27f47550bf51acd20459f6b18cde9ab3c4f960ca1b063272a390c263a5432bd6",
+      "bytes": 6889
+    },
+    "experiments/tier3_20261019/archive_run.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/tier3_20261019/archive_run.py",
+      "sha256": "cca7bc6a76a0300f57ee5a112ca2bdccc07130687e13e39e6da5a58d88671983",
+      "bytes": 2466
+    },
+    "experiments/tier3_20261019/audit_git_delivery.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/tier3_20261019/audit_git_delivery.py",
+      "sha256": "8556756c9c525db2daab5f210feed7e84f2bcaea67833fd6ebc738891119d77b",
+      "bytes": 1692
+    },
+    "experiments/tier3_20261019/qualify_retirement.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/tier3_20261019/qualify_retirement.py",
+      "sha256": "cd9958bb5231226c91fbe22ad6d12b79776076096b5e831cb93524235d4ef64d",
+      "bytes": 3098
+    },
+    "experiments/tier3_20261019/run_gate.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/tier3_20261019/run_gate.py",
+      "sha256": "2028ff42b51bb33175cd6ed36fcda8a2ba472ecfef7042758a8588daffa776fa",
+      "bytes": 2316
+    },
+    "experiments/tier3_20261019/audit_final.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/tier3_20261019/audit_final.py",
+      "sha256": "409d9345507cb28640b6639de2474a1c46baca3eed23750a66a8a5dd75ede491",
+      "bytes": 4759
+    },
+    "experiments/tier3_20261019/build_oj_package.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/tier3_20261019/build_oj_package.py",
+      "sha256": "63682f43402814e2c7ce6b94261530dbc6b0ec34f2ba2f145abad73f73999b29",
+      "bytes": 1867
+    },
+    "experiments/ipc112_20261022/measure.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/measure.py",
+      "sha256": "62250ff438599bb189bc79ee019a45f6f31aa8082e1456031d8144c65e704f77",
+      "bytes": 6502
+    },
+    "experiments/ipc112_20261022/audit_final.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/audit_final.py",
+      "sha256": "7f61b2ebbac28beebe44fe3389fd7bf20ec9b6b15dd5504f1f9f2915bf96d19f",
+      "bytes": 14912
+    },
+    "experiments/ipc112_20261022/test_audit_final.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/test_audit_final.py",
+      "sha256": "175291bee97bff71a8643559a4bbace72a1df23e691897187021b8be14d39c10",
+      "bytes": 11499
+    },
+    "experiments/ipc112_20261022/package_evidence.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+      "sha256": "ef501dc7e2cbc7a649f0615e16a1b80d577b949eacde582625af6b0cc8626706",
+      "bytes": 10859
+    },
+    "experiments/ipc112_20261022/test_package_evidence.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/test_package_evidence.py",
+      "sha256": "848d81c4a9ae2a66d0df97ef269864e6db4dacf399c33eeb108a4bce847d3a24",
+      "bytes": 7116
+    },
+    "experiments/ipc112_20261022/qualify_retirement.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/qualify_retirement.py",
+      "sha256": "441a9617db0ef7a01e29322d08b8defc01e92515e573c6ffbf18e9dd8773e3b7",
+      "bytes": 3454
+    },
+    "experiments/score104_20261022/archive_final_qualification.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/archive_final_qualification.py",
+      "sha256": "16cee4bfebc49ef3bf4ced51a93634e69352b8133ae79cd9bd560a4df9311fcd",
+      "bytes": 30049
+    },
+    "experiments/score104_20261022/test_archive_final_qualification.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/test_archive_final_qualification.py",
+      "sha256": "4f052356f980a5ededc885571292bbfa71dfd53386f2733900e290719c32ca16",
+      "bytes": 14314
+    },
+    "experiments/score104_20261022/verify_completed_matrix.py": {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/verify_completed_matrix.py",
+      "sha256": "1e6486e542a0b22ee1b03063e42a53eecf679c4f489a96a56202bd8a98343b7f",
+      "bytes": 13747
+    }
+  },
+  "archive_sha256": "8d692aaa6b5fac7c2d3642b9deab9c5d7a6ef6faf5d2e4ad266cdb6bdec79382"
+}

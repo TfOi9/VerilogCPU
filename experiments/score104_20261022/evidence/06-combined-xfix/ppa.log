@@ -1,0 +1,114 @@
+Warning: Replacing memory \bht with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_branch_predictor.v:272
+Warning: Replacing memory \bht_next with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_branch_predictor.v:248, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_branch_predictor.v:211
+Warning: Replacing memory \enqueue_error with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_fetch_pipeline.v:476
+Warning: Replacing memory \enqueue_predicted_next_pc with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_fetch_pipeline.v:470
+Warning: Replacing memory \enqueue_instruction with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_fetch_pipeline.v:468
+Warning: Replacing memory \enqueue_pc with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_fetch_pipeline.v:466
+Warning: Replacing memory \registers with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_physical_register_file.v:122
+Warning: Replacing memory \ready_work with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_rename_unit.v:258, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_rename_unit.v:213
+Warning: Replacing memory \rat_work with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_rename_unit.v:251, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_rename_unit.v:209
+Warning: Replacing memory \rrat_work with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_rename_unit.v:195, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_rename_unit.v:183
+Warning: Replacing memory \issue_locked_slot with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:554
+Warning: Replacing memory \issue_locked with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:553
+Warning: Replacing memory \entry_rhs_phys with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:547
+Warning: Replacing memory \entry_rhs_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:546
+Warning: Replacing memory \entry_rhs_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:545
+Warning: Replacing memory \entry_lhs_phys with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:543
+Warning: Replacing memory \entry_lhs_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:542
+Warning: Replacing memory \entry_lhs_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:541
+Warning: Replacing memory \entry_rob_tag with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:539
+Warning: Replacing memory \entry_immediate with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:538
+Warning: Replacing memory \entry_pc with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:537
+Warning: Replacing memory \entry_op with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:536
+Warning: Replacing memory \entry_busy with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:535
+Warning: Replacing memory \entry_allocate_valid_reg with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:451
+Warning: Replacing memory \allocation_slot_reg with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:442
+Warning: Replacing memory \allocation_slot_valid_reg with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:441
+Warning: Replacing memory \issue_slot_reg with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:403
+Warning: Replacing memory \issue_slot_valid_reg with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:402
+Warning: Replacing memory \dispatch_rhs_captured_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:320
+Warning: Replacing memory \dispatch_rhs_captured_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:342, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:318
+Warning: Replacing memory \dispatch_lhs_captured_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:316
+Warning: Replacing memory \dispatch_lhs_captured_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:328, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:314
+Warning: Replacing memory \effective_rhs_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:271
+Warning: Replacing memory \effective_rhs_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:292, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:269
+Warning: Replacing memory \effective_lhs_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:267
+Warning: Replacing memory \effective_lhs_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:280, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_integer_reservation_station.v:265
+Warning: Replacing memory \stage1_partial_product with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32m_multiplier.v:264
+Warning: Replacing memory \entry_rhs_phys with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:492
+Warning: Replacing memory \entry_rhs_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:491
+Warning: Replacing memory \entry_rhs_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:490
+Warning: Replacing memory \entry_lhs_phys with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:488
+Warning: Replacing memory \entry_lhs_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:487
+Warning: Replacing memory \entry_lhs_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:486
+Warning: Replacing memory \entry_rob_tag with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:484
+Warning: Replacing memory \entry_op with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:483
+Warning: Replacing memory \entry_busy with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:482
+Warning: Replacing memory \entry_allocate_valid_reg with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:399
+Warning: Replacing memory \allocation_slot_reg with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:390
+Warning: Replacing memory \allocation_slot_valid_reg with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:389
+Warning: Replacing memory \dispatch_rhs_captured_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:285
+Warning: Replacing memory \dispatch_rhs_captured_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:307, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:283
+Warning: Replacing memory \dispatch_lhs_captured_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:281
+Warning: Replacing memory \dispatch_lhs_captured_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:292, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:279
+Warning: Replacing memory \effective_rhs_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:237
+Warning: Replacing memory \effective_rhs_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:257, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:235
+Warning: Replacing memory \effective_lhs_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:233
+Warning: Replacing memory \effective_lhs_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:245, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_mdu_reservation_stations.v:231
+Warning: Replacing memory \alloc_slot with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:328, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:172
+Warning: Replacing memory \captured_data_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:148
+Warning: Replacing memory \captured_data_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:158, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:147
+Warning: Replacing memory \captured_base_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:146
+Warning: Replacing memory \captured_base_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:150, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:145
+Warning: Replacing memory \effective_data_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:128
+Warning: Replacing memory \effective_data_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:136, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:127
+Warning: Replacing memory \effective_base_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:126
+Warning: Replacing memory \effective_base_ready with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:130, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_memory_reservation_station.v:125
+Warning: Replacing memory \older_store_mask with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:982, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:974
+Warning: Replacing memory \load_blocked with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:760
+Warning: Replacing memory \forwarding_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:759
+Warning: Replacing memory \forwarding_mask with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:758
+Warning: Replacing memory \alloc_slot with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:1381, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:714, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:702
+Warning: Replacing memory \entry_size with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:685
+Warning: Replacing memory \entry_distance with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:683
+Warning: Replacing memory \lv_valid with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_load_store_queue.v:323
+Warning: Replacing memory \buffer_exception_tval with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_completion_writeback_network.v:465
+Warning: Replacing memory \buffer_exception_cause with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_completion_writeback_network.v:462
+Warning: Replacing memory \buffer_exception_valid with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_completion_writeback_network.v:460
+Warning: Replacing memory \buffer_next_pc with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_completion_writeback_network.v:457
+Warning: Replacing memory \buffer_control_taken with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_completion_writeback_network.v:455
+Warning: Replacing memory \buffer_control_valid with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_completion_writeback_network.v:453
+Warning: Replacing memory \buffer_value with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_completion_writeback_network.v:451
+Warning: Replacing memory \buffer_rob_tag with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_completion_writeback_network.v:447
+Warning: Replacing memory \buffer_valid with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_completion_writeback_network.v:432
+Warning: Replacing memory \s1_way_valid with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_instruction_cache.v:251
+Warning: Replacing memory \m_tail with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1168
+Warning: Replacing memory \m_head with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1167
+Warning: Replacing memory \m_count with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1166
+Warning: Replacing memory \s1_way_dirty with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:887
+Warning: Replacing memory \s1_way_valid with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:886
+Warning: Replacing memory \pf_stream_line with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:405
+Warning: Replacing memory \read_id with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_cache_axi_bridge.v:139
+Warning: Replacing memory \read_owner with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_cache_axi_bridge.v:138
+Warning: Replacing memory \r_count with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_cache_axi_bridge.v:696, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_cache_axi_bridge.v:675
+Warning: Replacing memory \m_victim_address with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1200
+Warning: Replacing memory \m_tail with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1228, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1168
+Warning: Replacing memory \m_line with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1198, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1043
+Warning: Replacing memory \m_way with list of registers. See /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1199, /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/source/rtl/rv32_l1_data_cache.v:1043
+Synthesis mode: opt (flattened and optimized)
+
+Total area:           35,873.173 um^2
+  Combinational:      21,488.471 um^2
+  Sequential:         7,488.871 um^2
+  SRAM:               6,895.831 um^2
+
+Estimated frequency:  402.67 MHz
+Minimum period:       2.4834 ns
+Clock target:         2.000 ns
+Worst setup slack:    -0.4832 ns
+
+Critical path:
+  _608637_/QN
+    -> _588344_/D
+
+Reports: /private/tmp/verilogcpu-score104-20261022/06-combined-xfix/ppa/opt/report.txt, report.json, timing.rpt

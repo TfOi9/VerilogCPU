@@ -1,0 +1,48 @@
+{
+  "scope": "Current root Stage1 and Stage5 tests, drivers and component documentation; copied before optional candidate reverts. No production source mutation.",
+  "files": [
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_completion_cyclic_select_tb.v",
+      "path": "tb/rv32_completion_cyclic_select_tb.v",
+      "sha256": "bd8d9fa83413dbb619311e91d1292371468a9b68b5f2f98fc26b266495b6d5e7",
+      "bytes": 10338
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_completion_cyclic_sequence_tb.v",
+      "path": "tb/rv32_completion_cyclic_sequence_tb.v",
+      "sha256": "814c13169e788069cb15512c0c01e685f6ce2e40a42f0b3c1631b4549e660aba",
+      "bytes": 8467
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_completion_cyclic_select.py",
+      "path": "tools/test_completion_cyclic_select.py",
+      "sha256": "15467bce61dff4200c96ad0ae73302089f0d3206238de28e586e95ac5dca1f42",
+      "bytes": 10875
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/docs/writeback.md",
+      "path": "docs/writeback.md",
+      "sha256": "38e703a98665276a80b58b76a2006d5045b20d0da1833e6cff164dc6ad54b4e1",
+      "bytes": 6408
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v",
+      "path": "tb/rv32_store_hint_way_tb.v",
+      "sha256": "7ffe4207ef646dcbc9bf64b741ebbca507f2ef7db0dde2b680f18cd88f164153",
+      "bytes": 20612
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_store_hint_way.py",
+      "path": "tools/test_store_hint_way.py",
+      "sha256": "4825adb4d2204a38c8246182cdc96970baeae3cb25f661e0fff2c17f18e1e55f",
+      "bytes": 7540
+    },
+    {
+      "original": "/Users/zhaoruicheng/Downloads/VerilogCPU/docs/store-hint-way.md",
+      "path": "docs/store-hint-way.md",
+      "sha256": "8c64b7c399954866b00aaecdfb557cba34b8ad567129d4563fb8f9b3b85483f9",
+      "bytes": 5308
+    }
+  ],
+  "full_goal_qualified": false
+}

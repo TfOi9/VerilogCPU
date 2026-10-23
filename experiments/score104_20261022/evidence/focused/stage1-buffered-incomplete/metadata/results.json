@@ -1,0 +1,104 @@
+{
+  "completed": false,
+  "passed": false,
+  "checks": [
+    {
+      "name": "buffered-1x3-vectors",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.04379487503319979,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "buffered-1x3-build",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.03015349991619587,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "buffered-1x3",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.016284000128507614,
+      "log_sha256": "4881a2ce89d6f8d5850401bdbdf5224e259480fbcfd9c606c068ec0d1300ecdc"
+    },
+    {
+      "name": "buffered-2x4-vectors",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.03648141701705754,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "buffered-2x4-build",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.021090458147227764,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "buffered-2x4",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.028612833004444838,
+      "log_sha256": "3cbc94c904f7a14d2ffba513db3ee80ad197bb81aa7fd3b2bbf710b9934470fc"
+    },
+    {
+      "name": "buffered-4x6-vectors",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.03653199994005263,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "buffered-4x6-build",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.025081624975427985,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "buffered-4x6",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.2009490830823779,
+      "log_sha256": "adc1b19a2ab233d710548c022b3e80036ee3f80c5c5b8a8cdb53d6ba8fa36c3f"
+    },
+    {
+      "name": "buffered-4x7-vectors",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.043992375023663044,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "buffered-4x7-build",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.026737374952062964,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "buffered-4x7",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.4820296252146363,
+      "log_sha256": "caa5e6107b01d1d5ec6ce2d7bf2a47d7acde182b905c44730abd5c21af073ed0"
+    },
+    {
+      "name": "integration-1x3-build",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.03906070813536644,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "integration-1x3",
+      "passed": false,
+      "exit_code": 0,
+      "elapsed_s": 0.022731540957465768,
+      "log_sha256": "657ea14cdd63dc49f6f3a1ce8899dbaceb97cf2dc27e60f24a40e7341ccb3169"
+    }
+  ]
+}

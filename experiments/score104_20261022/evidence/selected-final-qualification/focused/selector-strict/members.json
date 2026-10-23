@@ -1,0 +1,742 @@
+{
+  "bad-unlocked-ordinal-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-unlocked-ordinal-build.command.json",
+    "sha256": "99270e02e3a9a51854e7b9418d57202ce507590e414bd721a3059f47c99f6952",
+    "bytes": 634
+  },
+  "bad-unlocked-ordinal-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-unlocked-ordinal-build.exit.json",
+    "sha256": "6d948a37cb0e08299eaa1b3a1985b113a95d5b48e4b46fe0c2dad2482a287443",
+    "bytes": 229
+  },
+  "bad-unlocked-ordinal-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-unlocked-ordinal-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "bad-unlocked-ordinal.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-unlocked-ordinal.command.json",
+    "sha256": "a16faae64febe58745a4ea55a4d7da312f5075c61a70df740a0f7ca14007109e",
+    "bytes": 144
+  },
+  "bad-unlocked-ordinal.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-unlocked-ordinal.exit.json",
+    "sha256": "f7e2a25ab857b679c86b07238ae5ce7dc6e19b39c2b2f5456a7fe5d0f35e32d4",
+    "bytes": 222
+  },
+  "bad-unlocked-ordinal.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-unlocked-ordinal.log",
+    "sha256": "26b92629de4f225afebee08070939e5fde5234ab5b1f2f6e2934e0c28ab00624",
+    "bytes": 198
+  },
+  "bad-unlocked-ordinal.v": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-unlocked-ordinal.v",
+    "sha256": "0be099d63e1cab26dc9b19b32f02fdb25b662fae47e9e557551b1793a0a8570e",
+    "bytes": 28482
+  },
+  "bad-wrap-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-wrap-build.command.json",
+    "sha256": "84dc14d59974caafae4c4e316f50bb717326d9ca607f3250abe5f3c3f578bfe5",
+    "bytes": 610
+  },
+  "bad-wrap-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-wrap-build.exit.json",
+    "sha256": "e333843139c350e69928bbdaeb58771722d435e3aa760fa0f1de7a69fa93c656",
+    "bytes": 217
+  },
+  "bad-wrap-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-wrap-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "bad-wrap.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-wrap.command.json",
+    "sha256": "efb8c97a79205892fbe418a6422a7b67b53c41fff57cc9f215aa91153b30d821",
+    "bytes": 132
+  },
+  "bad-wrap.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-wrap.exit.json",
+    "sha256": "94326dccb9976ee229c20d22b00de8bc307ed2e570904db908275d1a83d67f4f",
+    "bytes": 210
+  },
+  "bad-wrap.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-wrap.log",
+    "sha256": "3cc0e1fc924909b1ad7a2183d140e05d1ac8dc92372798158f5f02ff94952c6e",
+    "bytes": 196
+  },
+  "bad-wrap.v": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/bad-wrap.v",
+    "sha256": "4f75979129b7bdafcc68203a7c37d4f3d7cd69a662be782a90d3e0ee3d6dfa11",
+    "bytes": 28498
+  },
+  "ranked-sequence-reference.v": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/ranked-sequence-reference.v",
+    "sha256": "6ce1155a807610bb5008f6e3fe8f5fc42ee70cf04bdaa7f5a8dd5dccafe16a00",
+    "bytes": 24312
+  },
+  "results.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/results.json",
+    "sha256": "5bec661fc0b662b4470d60ba76836f61dbfafd0cfc08e67604663b6bfad832de",
+    "bytes": 13312
+  },
+  "selector-1x1-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x1-build.command.json",
+    "sha256": "d808ba02304a6a792989a00b7bc362c863f366a942deb0b0118956be1a631433",
+    "bytes": 626
+  },
+  "selector-1x1-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x1-build.exit.json",
+    "sha256": "51998d5e5a5ff99ee0acfe7c868874a6771ad4725f27a773b7b8131ae57cbee4",
+    "bytes": 220
+  },
+  "selector-1x1-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x1-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "selector-1x1-lint.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x1-lint.command.json",
+    "sha256": "0a428331a2abf0f3d55beca31a89242302941e7e20f39f7180fdfd8eb539dba6",
+    "bytes": 307
+  },
+  "selector-1x1-lint.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x1-lint.exit.json",
+    "sha256": "ed3ef387948c95258d590c145f6c56a21718033f4a14a501b73b64dca4a3a403",
+    "bytes": 220
+  },
+  "selector-1x1-lint.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x1-lint.log",
+    "sha256": "e097882eabdba63d8c423f4aeb9b7888251b0b8c8b04fec6931078b339be6f6a",
+    "bytes": 304
+  },
+  "selector-1x1.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x1.command.json",
+    "sha256": "c9a660b040d55f589539d5cabfe00049901aed47200ce86ee3fe404def220374",
+    "bytes": 137
+  },
+  "selector-1x1.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x1.exit.json",
+    "sha256": "445b035fbdb7ae7414be6d6423e7f879603f6c311f47fb7c1d5a29d1e31f64b1",
+    "bytes": 215
+  },
+  "selector-1x1.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x1.log",
+    "sha256": "d2d45f36180271e28f2f0a08064acbee117926f651a5b863100cb2f4245c7b19",
+    "bytes": 178
+  },
+  "selector-1x4-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x4-build.command.json",
+    "sha256": "36ca0f85e09cd1056c3069667bb04186766e2ef0e2a53f0a2d6e20cb951202cd",
+    "bytes": 626
+  },
+  "selector-1x4-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x4-build.exit.json",
+    "sha256": "a60f81a41243a2af6d00036da65f082ca943af73a54441a42953d0793a80ee89",
+    "bytes": 221
+  },
+  "selector-1x4-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x4-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "selector-1x4-lint.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x4-lint.command.json",
+    "sha256": "f84fa32cf3767823f3756fc8a1ddca03aa02153c4d470d218a04311a77cc6e15",
+    "bytes": 307
+  },
+  "selector-1x4-lint.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x4-lint.exit.json",
+    "sha256": "ef3997316db3e832dbd0923523a421d1bebb00803b6aa2ae5bfc78dc3f6029ae",
+    "bytes": 218
+  },
+  "selector-1x4-lint.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x4-lint.log",
+    "sha256": "5121eab7e7bb19343794245e1679814231efc1b8d1791c1c11905450f92c9862",
+    "bytes": 304
+  },
+  "selector-1x4.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x4.command.json",
+    "sha256": "661321748361b18c29f57f27ac67e4d3842a8d6e6b50ffbb4ec1d31ae2378586",
+    "bytes": 137
+  },
+  "selector-1x4.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x4.exit.json",
+    "sha256": "7081527b8e932cce00d824cf7b85d98a31a9e62d0b15a7c63ed0dc769f2fce87",
+    "bytes": 215
+  },
+  "selector-1x4.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-1x4.log",
+    "sha256": "6160ea6916e53897042bb603a256db276a01fa40566e235b3dbedafb410c1fde",
+    "bytes": 180
+  },
+  "selector-2x4-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-2x4-build.command.json",
+    "sha256": "7a91e098d10bbb793a4d84601be1a37ac619d335e27ec174ceeb0a58d3fe3b83",
+    "bytes": 626
+  },
+  "selector-2x4-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-2x4-build.exit.json",
+    "sha256": "55f5eb1954ae36b138695f856c64a840eca9dc0a897b7a28058d56d7483a831e",
+    "bytes": 220
+  },
+  "selector-2x4-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-2x4-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "selector-2x4-lint.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-2x4-lint.command.json",
+    "sha256": "f74cc3b078c68043b512b1e057cfe5f06506753e8e068ee6824497afd8ab31bb",
+    "bytes": 307
+  },
+  "selector-2x4-lint.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-2x4-lint.exit.json",
+    "sha256": "6bd6acbc99b58d8c86c2b0b069e6b2eae279efc1f0cbdc814c9b94b9dd4d6c4b",
+    "bytes": 219
+  },
+  "selector-2x4-lint.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-2x4-lint.log",
+    "sha256": "934a660ed99ac410f0e4904bdb2d7c6abe13e6c770c3c39fb3225b44ef815917",
+    "bytes": 304
+  },
+  "selector-2x4.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-2x4.command.json",
+    "sha256": "8c138910495e738d8482a5d87df5f61d0062abe3be2ed74e6083fbbcdc60aca7",
+    "bytes": 137
+  },
+  "selector-2x4.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-2x4.exit.json",
+    "sha256": "66c6cc5d882592979c01e02adc53758d4c956a573f032dd7fb642fe638c41dfc",
+    "bytes": 215
+  },
+  "selector-2x4.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-2x4.log",
+    "sha256": "0fc832156fbd73f8a5bcfc46e43e444144c5496a228605b0d6106d246e5046eb",
+    "bytes": 182
+  },
+  "selector-3x1-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-3x1-build.command.json",
+    "sha256": "7fe3883ab8dd6cf8c0f9224290f43637dc1b45b15e31f76c253c130d043a42a1",
+    "bytes": 626
+  },
+  "selector-3x1-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-3x1-build.exit.json",
+    "sha256": "574bf4789705a8a1ecb49cf08fc41ac5ac97a245ff12195a23227869c6d274bc",
+    "bytes": 220
+  },
+  "selector-3x1-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-3x1-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "selector-3x1-lint.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-3x1-lint.command.json",
+    "sha256": "bb39c33224f2cc2e4bfca26f0fd4f23e8a2c771175b1bf0a9fdd47e457caa89f",
+    "bytes": 307
+  },
+  "selector-3x1-lint.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-3x1-lint.exit.json",
+    "sha256": "f8b2e2417f2b8cf83c76fc46a33c8f53e7f93aa5b9db40ab39d176c6e9b31d8e",
+    "bytes": 219
+  },
+  "selector-3x1-lint.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-3x1-lint.log",
+    "sha256": "9bcdee8e55d0e12a75ac4018c6767f5ffe17ac638f25e84a182a001ab23d5cf5",
+    "bytes": 304
+  },
+  "selector-3x1.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-3x1.command.json",
+    "sha256": "a89587f3e040fd942efeaf355eaa000517d0799b546a6d630645d2c40fe3190f",
+    "bytes": 137
+  },
+  "selector-3x1.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-3x1.exit.json",
+    "sha256": "30cacc4eade862e0d750a2722cd896003a70a4802bc539b27aad6dfef595c4ba",
+    "bytes": 215
+  },
+  "selector-3x1.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-3x1.log",
+    "sha256": "b19ff19e29b29a7f51e570cb6893afee7b318583a45cd1f593c19e3c1f8ca927",
+    "bytes": 182
+  },
+  "selector-4x2-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-4x2-build.command.json",
+    "sha256": "3567fa7dd2a810e24f83ca6c3132c5571f6a5d051cead9c689a09ad96d937c8a",
+    "bytes": 626
+  },
+  "selector-4x2-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-4x2-build.exit.json",
+    "sha256": "fbcf62a0340a51e46f42f8ed812822740d426fd09955b51b2a94c0b48d45a55d",
+    "bytes": 221
+  },
+  "selector-4x2-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-4x2-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "selector-4x2-lint.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-4x2-lint.command.json",
+    "sha256": "939c77f8a9ed87b29dbcc221fd10a00d49f4e712fbf6a26915d478f6d3315e24",
+    "bytes": 307
+  },
+  "selector-4x2-lint.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-4x2-lint.exit.json",
+    "sha256": "467cb4b1ed901efe6e8dc18ea38af5683c595e79f1227a30493571a2457faaa4",
+    "bytes": 216
+  },
+  "selector-4x2-lint.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-4x2-lint.log",
+    "sha256": "6ec0e698eba9294a3a59ab66f90c6ed2e519d77bfd0a7e83b1115d908cad3924",
+    "bytes": 304
+  },
+  "selector-4x2.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-4x2.command.json",
+    "sha256": "4e99650c850cf65a4f5dce3cfc5b670e4696baecde40d9ad26df0dafd745862d",
+    "bytes": 137
+  },
+  "selector-4x2.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-4x2.exit.json",
+    "sha256": "e5d709735ef2c46e328c2104d576415f6609190a1d7c6bc91319e882d83804b2",
+    "bytes": 213
+  },
+  "selector-4x2.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-4x2.log",
+    "sha256": "46ddccb1a8a4ec25340c1766ebe83958de255c399c7569c755de92a6f42cd365",
+    "bytes": 184
+  },
+  "selector-5x2-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-5x2-build.command.json",
+    "sha256": "ded45f6d746c691de87ca2b3f94aa78357fc3f83f01ae928b173abf266dab7c7",
+    "bytes": 626
+  },
+  "selector-5x2-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-5x2-build.exit.json",
+    "sha256": "2519a5318492ca3cdff87bfbfee3b4936fee0243257cd9c8b62f8416d931a24d",
+    "bytes": 221
+  },
+  "selector-5x2-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-5x2-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "selector-5x2-lint.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-5x2-lint.command.json",
+    "sha256": "553e09841544e8313d4cb4c51316b953c8d57cd52281d574a5dd2afde16336f2",
+    "bytes": 307
+  },
+  "selector-5x2-lint.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-5x2-lint.exit.json",
+    "sha256": "921d4097e27307c89ad2c09fc188c11ef00241499533197ef28595504fd82607",
+    "bytes": 219
+  },
+  "selector-5x2-lint.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-5x2-lint.log",
+    "sha256": "e004a09f0a42837e3932862b509910547242b49ab021e00573398e91a1f34ad0",
+    "bytes": 304
+  },
+  "selector-5x2.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-5x2.command.json",
+    "sha256": "4c02b86282f48c6eeb911a3ae9dda3862653deddfc6339f5769bf97ed5887bea",
+    "bytes": 137
+  },
+  "selector-5x2.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-5x2.exit.json",
+    "sha256": "002c6523778fe7299c7be4836b4cda074011cd5638779a1d55e76d7737312319",
+    "bytes": 213
+  },
+  "selector-5x2.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-5x2.log",
+    "sha256": "f70a968aa667fea177cea370880db3cd37de5038886b41d7355d7151f1556f04",
+    "bytes": 184
+  },
+  "selector-6x4-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-6x4-build.command.json",
+    "sha256": "3cf64675a162e19abd0cda0533ae96b2af60515e72366ed08799ed6d61dab272",
+    "bytes": 626
+  },
+  "selector-6x4-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-6x4-build.exit.json",
+    "sha256": "745eba07d748aa83bfc9b4357384cf6b9a969cdbfb00fe73b48815eb730596f7",
+    "bytes": 220
+  },
+  "selector-6x4-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-6x4-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "selector-6x4-lint.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-6x4-lint.command.json",
+    "sha256": "f5714cad5edf303fe1541e8b8b3150ec11f274ec61dd11066b8d58937422417e",
+    "bytes": 307
+  },
+  "selector-6x4-lint.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-6x4-lint.exit.json",
+    "sha256": "43882d9d464d8600b61f9440eb1dfcdfe59363c228bacb4944bd9ec704a40231",
+    "bytes": 219
+  },
+  "selector-6x4-lint.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-6x4-lint.log",
+    "sha256": "1a8c83b151737af66111633f5b6699345c298a6a3f118488d0633c23bd30012b",
+    "bytes": 304
+  },
+  "selector-6x4.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-6x4.command.json",
+    "sha256": "3e729518e33f4c01ea9ad4bf5a59270ac33160886017abc6509b546c8ec9c684",
+    "bytes": 137
+  },
+  "selector-6x4.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-6x4.exit.json",
+    "sha256": "c418dc14165b28f252ea0ad246e86525db0899bf203de2815c75a8c046664edf",
+    "bytes": 212
+  },
+  "selector-6x4.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-6x4.log",
+    "sha256": "c956519742dc2f3cfb91922331c59c58c876c239683fdfd7a7836cce834f7c9f",
+    "bytes": 186
+  },
+  "selector-7x4-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-7x4-build.command.json",
+    "sha256": "780ac42ed1264745a93f1c5a9ab81894206323396f96fd41420b66df280363e5",
+    "bytes": 626
+  },
+  "selector-7x4-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-7x4-build.exit.json",
+    "sha256": "3c3b8854706dc9954ca5eb3167a3f8ff9b3cbc855d1bd95ea5f5321f6b85fdb4",
+    "bytes": 220
+  },
+  "selector-7x4-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-7x4-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "selector-7x4-lint.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-7x4-lint.command.json",
+    "sha256": "ad7cc5ddfe98abd0ceb2b0cbba6d3c0c8dd1ed169d9b8d410d41570c7abcdd55",
+    "bytes": 307
+  },
+  "selector-7x4-lint.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-7x4-lint.exit.json",
+    "sha256": "f521b7a6ffab1e97445c05a8c04d70ae8d63ac84973e237bcd5c8ecf74fbb488",
+    "bytes": 219
+  },
+  "selector-7x4-lint.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-7x4-lint.log",
+    "sha256": "4c2a9038f82e92fffe5c89bd8b6d675db5878a39ee15b5856a13ef80c23875c9",
+    "bytes": 304
+  },
+  "selector-7x4.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-7x4.command.json",
+    "sha256": "fbec05f226b7788088bfa3deb3ac9bb1d3a7d7b3199b244cd56f38cff4a8036f",
+    "bytes": 137
+  },
+  "selector-7x4.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-7x4.exit.json",
+    "sha256": "baae5b26758c578a2b97a22270f959a82e8f07e36902873a5ddb32576dbbd798",
+    "bytes": 212
+  },
+  "selector-7x4.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-7x4.log",
+    "sha256": "bf3c2cb13566a224fe23fd655d5a7a9f1b97a11edc66bb63a8feaa8e986aae62",
+    "bytes": 188
+  },
+  "selector-8x4-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-8x4-build.command.json",
+    "sha256": "3f2dc06e42134358d11e0aec383a864fc95637d9f2103b345495797e5d3297f6",
+    "bytes": 626
+  },
+  "selector-8x4-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-8x4-build.exit.json",
+    "sha256": "2390c049367ab31533c91e777071cb3cd1d155afacc1fb470b2019c5097f858f",
+    "bytes": 220
+  },
+  "selector-8x4-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-8x4-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "selector-8x4-lint.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-8x4-lint.command.json",
+    "sha256": "44e241525f57e3e21f66e51a1454d8a1ad8fea0b63ddc9a16ceebee8e551d07a",
+    "bytes": 307
+  },
+  "selector-8x4-lint.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-8x4-lint.exit.json",
+    "sha256": "6f110068593f11207c034d11bd2700f96d09f3dd18773766c236cfd3ceea9a11",
+    "bytes": 219
+  },
+  "selector-8x4-lint.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-8x4-lint.log",
+    "sha256": "95c730235e9e71366398236e48eccc3eaa7f7431e7ee33819cbff30ae8b1440e",
+    "bytes": 304
+  },
+  "selector-8x4.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-8x4.command.json",
+    "sha256": "082e202573e97305477a570cb2222eb44a6d64dfb75f89ef63134c4fb9e5c826",
+    "bytes": 137
+  },
+  "selector-8x4.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-8x4.exit.json",
+    "sha256": "47024264625848b83459edecf5b1c4f2763c570ed755313cdbaadfe6a8fe51b8",
+    "bytes": 211
+  },
+  "selector-8x4.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/selector-8x4.log",
+    "sha256": "018bab7b3e974bae8affea97fece80d66ab88b096febf8ce2cbbb1f37e6ca072",
+    "bytes": 188
+  },
+  "sequence-1x4-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4-build.command.json",
+    "sha256": "095620b2045dcf3a78f45f80e0087ef7eebb00bfa224f0e57ab860f479c62a5b",
+    "bytes": 670
+  },
+  "sequence-1x4-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4-build.exit.json",
+    "sha256": "499602e133d0672dc6d465e2db5d2307f4dd6a13ee24ad84eea1c4eb3bb6ff6b",
+    "bytes": 221
+  },
+  "sequence-1x4-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "sequence-1x4-nonuniform-ready-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4-nonuniform-ready-build.command.json",
+    "sha256": "8e455a6db5185b0c10f6786bba0711777bd1ec047651e1605a2bb2e67d90aa50",
+    "bytes": 687
+  },
+  "sequence-1x4-nonuniform-ready-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4-nonuniform-ready-build.exit.json",
+    "sha256": "9074b6219f96bc9b6407cd28ae083e3c39425f9a69d58213ec6ea4cfcc48750f",
+    "bytes": 237
+  },
+  "sequence-1x4-nonuniform-ready-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4-nonuniform-ready-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "sequence-1x4-nonuniform-ready.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4-nonuniform-ready.command.json",
+    "sha256": "29a50517c8befdafdc415bc11c61e5790509e71262753435171f901c684d122c",
+    "bytes": 153
+  },
+  "sequence-1x4-nonuniform-ready.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4-nonuniform-ready.exit.json",
+    "sha256": "5f1b7299f7692621c7220e62f131c9846c5ab0f064fdb6d9242029441840db0b",
+    "bytes": 231
+  },
+  "sequence-1x4-nonuniform-ready.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4-nonuniform-ready.log",
+    "sha256": "682503b391ea6144aac7411859f7781af3b1fa4508d594e4ac4d832997147630",
+    "bytes": 255
+  },
+  "sequence-1x4.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4.command.json",
+    "sha256": "b0de95cf6d50de13ed88f740624a9ea3882889193811d8e160708639b8c16d34",
+    "bytes": 136
+  },
+  "sequence-1x4.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4.exit.json",
+    "sha256": "5d0ac14d84fe16b20b606f1b57b9313e9a53325b0c83d95f72d1756cc07f52f4",
+    "bytes": 215
+  },
+  "sequence-1x4.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-1x4.log",
+    "sha256": "10d3b68fb18d96a5c9374596c5942fa96410f4c43ad13f5a3c4eac2cab478802",
+    "bytes": 226
+  },
+  "sequence-2x4-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4-build.command.json",
+    "sha256": "30687dfe76cc026844d324a798e7f2467b6e3c2884ea4e615dd66aa92ede2473",
+    "bytes": 670
+  },
+  "sequence-2x4-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4-build.exit.json",
+    "sha256": "a37d43e9ad298ef5c5fa776e5500c058b3c32994d61d378b3303e48754a09c3b",
+    "bytes": 221
+  },
+  "sequence-2x4-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "sequence-2x4-nonuniform-ready-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4-nonuniform-ready-build.command.json",
+    "sha256": "e522ed2e76accfbc96d6570eb3db1cb14659551a491d5c8c569fafe5e1091e8a",
+    "bytes": 687
+  },
+  "sequence-2x4-nonuniform-ready-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4-nonuniform-ready-build.exit.json",
+    "sha256": "c27f3fe361e3f0b5456f556cd03ac1ff1b9bdbb554dce4cba4661237fc3f29c6",
+    "bytes": 238
+  },
+  "sequence-2x4-nonuniform-ready-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4-nonuniform-ready-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "sequence-2x4-nonuniform-ready.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4-nonuniform-ready.command.json",
+    "sha256": "8cfa9b64730d65b738fc41dda375b7e9e84d964334235047f30fda359fc9bc45",
+    "bytes": 153
+  },
+  "sequence-2x4-nonuniform-ready.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4-nonuniform-ready.exit.json",
+    "sha256": "98b683316f41dce59affb4e3eb67ce26b5d793db5d1d2719b8ba42a5e0b3902b",
+    "bytes": 231
+  },
+  "sequence-2x4-nonuniform-ready.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4-nonuniform-ready.log",
+    "sha256": "682503b391ea6144aac7411859f7781af3b1fa4508d594e4ac4d832997147630",
+    "bytes": 255
+  },
+  "sequence-2x4.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4.command.json",
+    "sha256": "8899e74ed35f236405120d381b0b67ffa0be87b00d841b370d1864ce1d964b0f",
+    "bytes": 136
+  },
+  "sequence-2x4.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4.exit.json",
+    "sha256": "20d6dfcf11b9e7e0061a2f9b116aa3dd4caa580762d51254cc2d2adb97ef2cf7",
+    "bytes": 215
+  },
+  "sequence-2x4.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-2x4.log",
+    "sha256": "474bab59f2b01586a4814aa22c401a74a99d067e385bf9d5e693d972084c6aeb",
+    "bytes": 226
+  },
+  "sequence-bad-next-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-bad-next-build.command.json",
+    "sha256": "1975283de30edd7bcd69df6dca3e31a3e589b0426ad56d974143089f163d0842",
+    "bytes": 672
+  },
+  "sequence-bad-next-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-bad-next-build.exit.json",
+    "sha256": "b410d2ee82e1d21037f4496b8a549762d17bd531ec5a5240829c328108dfebac",
+    "bytes": 226
+  },
+  "sequence-bad-next-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-bad-next-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "sequence-bad-next.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-bad-next.command.json",
+    "sha256": "f6c79b5ef028533d789089f45b9ac13af7e8df2fd4e90868290205e3245aa95a",
+    "bytes": 141
+  },
+  "sequence-bad-next.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-bad-next.exit.json",
+    "sha256": "6614cad6913256f93d792890baef5e9ee6aea830a50f2f8fd09036523950eddb",
+    "bytes": 219
+  },
+  "sequence-bad-next.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-bad-next.log",
+    "sha256": "15727ae862a473db0731653f3a7647995c4fa6dcfcb35881ddce1bb0191009b8",
+    "bytes": 199
+  },
+  "sequence-bad-next.v": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-bad-next.v",
+    "sha256": "e3801d1aa0a76714df78cfe6b317164a2a5b702756ff44763d3f4892ff404fcf",
+    "bytes": 28510
+  },
+  "sequence-drop-lock-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-lock-build.command.json",
+    "sha256": "b0d57cb8041ee30d6f2a81429dc4d8bedb6e04092aa4b4df5d777130f9b060bb",
+    "bytes": 674
+  },
+  "sequence-drop-lock-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-lock-build.exit.json",
+    "sha256": "55159297c0bd6a4af1a905051d4f63421905d67dec81f93d5a992e6aadb4a863",
+    "bytes": 226
+  },
+  "sequence-drop-lock-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-lock-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "sequence-drop-lock.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-lock.command.json",
+    "sha256": "c3a54eaa39fc3798616b9abb48c1af781c3ec5f899d662e160249f79ccf1c51f",
+    "bytes": 142
+  },
+  "sequence-drop-lock.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-lock.exit.json",
+    "sha256": "f2757d47b65fcf295741358ea8e6117f6af28d167fb0a6404d90d199782a2418",
+    "bytes": 219
+  },
+  "sequence-drop-lock.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-lock.log",
+    "sha256": "c79a5b167fdd98cb76bb62dab260333eaa6cf0ace66d14c260a7352dc696d745",
+    "bytes": 211
+  },
+  "sequence-drop-lock.v": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-lock.v",
+    "sha256": "26e04cf770a95463d0d5fb060ad477cd2a18bbc5674fffb81342613fdf6bdb7d",
+    "bytes": 28486
+  },
+  "sequence-drop-recover-hold-build.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-recover-hold-build.command.json",
+    "sha256": "2ec675e20af14b16deda523c94304da489d6b5edd7fea0faa2a8faf80dea11eb",
+    "bytes": 690
+  },
+  "sequence-drop-recover-hold-build.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-recover-hold-build.exit.json",
+    "sha256": "0404c51664b6e8a0701224f4163304f9fabac75a967557d881a7411b7d2abe1e",
+    "bytes": 235
+  },
+  "sequence-drop-recover-hold-build.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-recover-hold-build.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "sequence-drop-recover-hold.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-recover-hold.command.json",
+    "sha256": "37a0531e4c42a116ffe3f187bfdc4c8b4445b33dd715a8bc90842d5a007029b3",
+    "bytes": 150
+  },
+  "sequence-drop-recover-hold.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-recover-hold.exit.json",
+    "sha256": "3da7e71019956fffb0ffd277140ab8cdd5c8173a5acc62c0bffa58b830e2e986",
+    "bytes": 228
+  },
+  "sequence-drop-recover-hold.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-recover-hold.log",
+    "sha256": "5aa647b1881288f9b666ba2f676cf8d46484a70b47fddaadc23458e4457e00da",
+    "bytes": 211
+  },
+  "sequence-drop-recover-hold.v": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/sequence-drop-recover-hold.v",
+    "sha256": "ca6f1ad8c9105eb02132a111e7c3e1986c1e05afac45d1b7dae23020fabd0b2e",
+    "bytes": 28482
+  },
+  "synth-1x4.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/synth-1x4.command.json",
+    "sha256": "63d4844ebf4f251a0a7ba5467cef58dcae1f534ea2299bc996de8b3f88639e9a",
+    "bytes": 433
+  },
+  "synth-1x4.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/synth-1x4.exit.json",
+    "sha256": "df68aff89a9477690797732cd93c5e017419773b228f70d51f5cd7da89384e0d",
+    "bytes": 211
+  },
+  "synth-1x4.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/synth-1x4.log",
+    "sha256": "ff983a20ca73098a545a4d3ad99c6276d10c8d65a530addcef1405dd1fef69e1",
+    "bytes": 36838
+  },
+  "synth-7x4.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/synth-7x4.command.json",
+    "sha256": "ef854924fad303e660c9388e8982593a646d75194075b33aedf449690e71f44f",
+    "bytes": 433
+  },
+  "synth-7x4.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/synth-7x4.exit.json",
+    "sha256": "d3329d99eb6f8b60fc652fd4fa4c1410c5cfc6350a962e264e3c0ba339757b78",
+    "bytes": 209
+  },
+  "synth-7x4.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-strict-20261023/synth-7x4.log",
+    "sha256": "97fa608eaccbe5eddcc6e96198f9762e19112cee707bac61407072c5c79f6fad",
+    "bytes": 143503
+  }
+}

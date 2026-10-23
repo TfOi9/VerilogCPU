@@ -1,0 +1,55 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage3-work",
+  "status": "summary_only",
+  "scope": "Original pre-X-fix Stage3 delivery; does not validate the later X fix",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage3-original-summary/raw-evidence.tar.gz",
+    "sha256": "c881b3493c04b3f0078d7352ceaf3a8826cc8bd0ab138a0264cfff14ac441fc2",
+    "bytes": 7794
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/rv32im_defs.vh",
+      "path": "rv32im_defs.vh",
+      "bytes": 30,
+      "sha256": "5d875c365adb6ecb87a6353e89f72d67510d1cb6df1d1cb3495aa5556f42c321"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/stage3-fetch-payload.patch",
+      "path": "stage3-fetch-payload.patch",
+      "bytes": 20180,
+      "sha256": "502c7c40316ff0f770175527921b342ca759bfe69ea85570fedb30d9d937cad4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/stage3-manifest.json",
+      "path": "stage3-manifest.json",
+      "bytes": 1969,
+      "sha256": "029812e173cfe31ea10589f742778b6f78641890d6a2ec5bdededcb4e11aee89"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/Makefile",
+      "path": "Makefile",
+      "bytes": 74751,
+      "sha256": "6b5589cd315a5915dbec68f4d0a9a71f7e61ae5758aa84e73038b792ef028da0",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/payload-smoke",
+      "path": "payload-smoke",
+      "bytes": 271508,
+      "sha256": "24c2af92d6941f6262ccde7538989444066ac2375a76594eb544b123653cd158",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage3-work/stage3-manifest.json",
+      "archive_path": "focused/stage3-original-summary/metadata/stage3-manifest.json",
+      "sha256": "029812e173cfe31ea10589f742778b6f78641890d6a2ec5bdededcb4e11aee89"
+    }
+  ]
+}

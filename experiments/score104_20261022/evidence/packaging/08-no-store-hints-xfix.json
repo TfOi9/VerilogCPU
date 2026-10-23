@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+    "--run",
+    "/private/tmp/verilogcpu-score104-20261022/08-no-store-hints-xfix",
+    "--out",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/evidence/08-no-store-hints-xfix",
+    "--require-ipc-area"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 0.5006749578751624,
+  "script_sha256": "ef501dc7e2cbc7a649f0615e16a1b80d577b949eacde582625af6b0cc8626706",
+  "log_sha256": "98f764cc2ec23d06072dc985ab8d74753d9e688b2464ef5d0de16bec13a242ae"
+}

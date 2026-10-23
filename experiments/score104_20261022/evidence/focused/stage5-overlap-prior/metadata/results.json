@@ -1,0 +1,176 @@
+{
+  "completed": true,
+  "passed": true,
+  "overlap_only": true,
+  "source_sha256": {
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v": "9a334bcb0ad82b0cf577cfbbcf7acccd18555b95d330d5d78638b01c69ba3b40",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v": "7ffe4207ef646dcbc9bf64b741ebbca507f2ef7db0dde2b680f18cd88f164153",
+    "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv": "c0a2389d5c3211fbd2fbca22a2e2e86edc38eafa9260407d72a55841274098cc",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_store_hint_way.py": "4825adb4d2204a38c8246182cdc96970baeae3cb25f661e0fff2c17f18e1e55f"
+  },
+  "tests": [
+    {
+      "name": "overlap-m2",
+      "passed": true,
+      "overlap": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/overlap-m2",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04771950002759695,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/overlap-m2-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/overlap-m2"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03157070814631879,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/overlap-m2-run.log",
+          "log_sha256": "e2034161c05e07a733447810330e431fc943373e89dd011ab73bfaa780e25e10"
+        }
+      ]
+    },
+    {
+      "name": "overlap-m4",
+      "passed": true,
+      "overlap": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/overlap-m4",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03549079201184213,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/overlap-m4-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/overlap-m4"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029412874951958656,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/overlap-m4-run.log",
+          "log_sha256": "e25ac9cf03a1c9eaddb71b605cea7523d167be71e731052a8bf99eef999e66b5"
+        }
+      ]
+    },
+    {
+      "name": "revocation-over-insertion",
+      "passed": true,
+      "overlap": true,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/revocation-over-insertion",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "-P",
+            "rv32_store_hint_way_tb.OVERLAP_ONLY=1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/revocation-over-insertion.v",
+            "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03471820801496506,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/revocation-over-insertion-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/revocation-over-insertion"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.025062792003154755,
+          "log": "/private/tmp/verilogcpu-score104-stage5-overlap-20261022-v1/revocation-over-insertion-run.log",
+          "log_sha256": "58a2a1eaea22a76e4142565181ca1e47eb86d0a81e2f003777c4fa5cb3d98d2c"
+        }
+      ]
+    }
+  ],
+  "sources_unchanged": true
+}

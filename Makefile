@@ -10,6 +10,10 @@ deep-unit:
 optimization-unit:
 	@$(TIMEOUT) 300 $(PYTHON) tools/test_cpu_optimizations.py
 
+.PHONY: completion-selector-unit
+completion-selector-unit:
+	@$(TIMEOUT) 900 $(PYTHON) tools/test_completion_cyclic_select.py
+
 .PHONY: build-configured smoke-configured test-configured regression-widths issue-lint issue-unit doctor lint unit build build-dual test test-dual core-lint core-unit memory-lint memory-unit main-memory-lint main-memory-unit icache-lint icache-unit dcache-lint dcache-unit cache-bridge-lint cache-bridge-unit predictor-lint predictor-unit fetch-lint fetch-unit dispatch-lint dispatch-unit smoke smoke-dual regression matrix matrix-lint matrix-functional matrix-unit perf perf-unit synth synth-matrix synth-unit synth-setup report image image-test
 
 PYTHON ?= $(shell command -v /opt/homebrew/bin/python3 2>/dev/null || command -v python3)
@@ -179,13 +183,16 @@ lint: mshr-lint issue-lint core-lint memory-lint main-memory-lint icache-lint dc
 		-o build/rv32_completion_writeback_network_lint_4x6.vvp \
 		rtl/rv32_ranked_select.v rtl/rv32_completion_writeback_network.v
 	@$(TIMEOUT) 30 verilator --lint-only --language 1364-2005 -Wall \
+		--top-module rv32_completion_writeback_network \
 		-GBE_WIDTH=1 -GSOURCE_COUNT=3 -GPHYS_REGS=48 \
 		-GPHYS_REG_ADDR_WIDTH=6 -GROB_TAG_WIDTH=6 \
 		-Irtl rtl/rv32_ranked_select.v rtl/rv32_completion_writeback_network.v
 	@$(TIMEOUT) 30 verilator --lint-only --language 1364-2005 -Wall \
+		--top-module rv32_completion_writeback_network \
 		-GBE_WIDTH=2 -GSOURCE_COUNT=4 \
 		-Irtl rtl/rv32_ranked_select.v rtl/rv32_completion_writeback_network.v
 	@$(TIMEOUT) 30 verilator --lint-only --language 1364-2005 -Wall \
+		--top-module rv32_completion_writeback_network \
 		-GBE_WIDTH=4 -GSOURCE_COUNT=6 -GPHYS_REGS=96 \
 		-GPHYS_REG_ADDR_WIDTH=7 -GROB_TAG_WIDTH=8 \
 		-Irtl rtl/rv32_ranked_select.v rtl/rv32_completion_writeback_network.v
@@ -196,7 +203,7 @@ lint: mshr-lint issue-lint core-lint memory-lint main-memory-lint icache-lint dc
 	@$(TIMEOUT) 30 yosys -q -p \
 		'read_verilog -D SYNTHESIS rtl/rv32_ranked_select.v rtl/rv32_completion_writeback_network.v; chparam -set BE_WIDTH 4 -set SOURCE_COUNT 6 -set PHYS_REGS 96 -set PHYS_REG_ADDR_WIDTH 7 -set ROB_TAG_WIDTH 8 rv32_completion_writeback_network; hierarchy -check -top rv32_completion_writeback_network; proc; memory; opt; select -assert-none t:$$dlatch t:$$div t:$$mod t:$$divfloor t:$$modfloor; check'
 
-unit: mshr-buffer-lifetime-unit fetch-buffer-tags-unit load-value-bounds-unit mshr-waiter-unit load-value-aliases-unit load-values-unit tier3-paths-unit lsq-handoff-unit prf-reset-unit mshr-unit store-confirm-unit store-directory-unit int-rs-reuse-unit response-owner-unit deep-unit issue-unit core-unit memory-unit main-memory-unit icache-unit dcache-unit cache-bridge-unit predictor-unit fetch-unit dispatch-unit
+unit: completion-selector-unit mshr-buffer-lifetime-unit fetch-buffer-tags-unit load-value-bounds-unit mshr-waiter-unit load-value-aliases-unit load-values-unit tier3-paths-unit lsq-handoff-unit prf-reset-unit mshr-unit store-confirm-unit store-directory-unit int-rs-reuse-unit response-owner-unit deep-unit issue-unit core-unit memory-unit main-memory-unit icache-unit dcache-unit cache-bridge-unit predictor-unit fetch-unit dispatch-unit
 	@mkdir -p build
 	@$(TIMEOUT) 30 iverilog -g2005 -Wall -I rtl \
 		-s rv32im_decoder_tb -o build/rv32im_decoder_tb.vvp \

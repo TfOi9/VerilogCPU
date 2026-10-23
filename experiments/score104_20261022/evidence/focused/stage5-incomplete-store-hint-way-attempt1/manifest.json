@@ -1,0 +1,78 @@
+{
+  "original_root": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1",
+  "status": "failed_or_incomplete",
+  "scope": "Earlier strict-lint / negative-control sensitivity attempt; excluded from passing coverage",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage5-incomplete-store-hint-way-attempt1/raw-evidence.tar.gz",
+    "sha256": "f02b37a2cadd062470c754a99a6a2171c9552115e0d29c253ad0a608d2b6ae49",
+    "bytes": 2005
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/failure-review.txt",
+      "path": "failure-review.txt",
+      "bytes": 355,
+      "sha256": "f7deef0524acc665e4364b76d0e832f0918a765021041121a872216d2777cd31"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/results.json",
+      "path": "results.json",
+      "bytes": 2425,
+      "sha256": "64b8464a335b7bb7023e30930f34dcc3bb19800e21295df2a2ef82aff45c83cf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/w1-h0-m1-nb0-build.json",
+      "path": "w1-h0-m1-nb0-build.json",
+      "bytes": 876,
+      "sha256": "baa2578d465b247df07e4c048f34c6330aa8a206695d14660c82bc24b9433ad4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/w1-h0-m1-nb0-build.log",
+      "path": "w1-h0-m1-nb0-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/w1-h0-m1-nb0-lint.json",
+      "path": "w1-h0-m1-nb0-lint.json",
+      "bytes": 772,
+      "sha256": "d3af750b58ea0913c092b1e42b45fb5d76fa59529a68ea7eff98229d9a3baad9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/w1-h0-m1-nb0-lint.log",
+      "path": "w1-h0-m1-nb0-lint.log",
+      "bytes": 1082,
+      "sha256": "3afd01a5313ae83cb7d8d0565b5c5678d6eb709f844008c18eedd68d077623e1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/w1-h0-m1-nb0-run.json",
+      "path": "w1-h0-m1-nb0-run.json",
+      "bytes": 345,
+      "sha256": "c9b75be08dc94eda34bdafcea84988955244dbb642f01f18190c8c8288741b4a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/w1-h0-m1-nb0-run.log",
+      "path": "w1-h0-m1-nb0-run.log",
+      "bytes": 218,
+      "sha256": "d1f15a2ac11a781f556dbafe554a39dc786f6dfa7217cbaba56113c22318d615"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/w1-h0-m1-nb0",
+      "path": "w1-h0-m1-nb0",
+      "bytes": 261517,
+      "sha256": "f36f8ad1f754b46a9f3a3e37f766c3d7f678aacf31f0a0ad82dd1a98c8ba5f9b",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/build/store-hint-way-attempt1/results.json",
+      "archive_path": "focused/stage5-incomplete-store-hint-way-attempt1/metadata/results.json",
+      "sha256": "64b8464a335b7bb7023e30930f34dcc3bb19800e21295df2a2ef82aff45c83cf"
+    }
+  ]
+}

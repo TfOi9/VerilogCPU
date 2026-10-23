@@ -1,0 +1,624 @@
+{
+  "completed": true,
+  "passed": true,
+  "source_sha256": {
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32_load_store_queue.v": "a80a2f9d6cca3e2f91fd07c7220f385c2704074f890f3ca266236a3e74f104bf",
+    "/private/tmp/verilogcpu-score104-stage2-work/tb/rv32_lsq_handoff_tb.v": "f3b706f228944e060101bc2402854c65f896d82b00fe89ddaa6632d858c85dab",
+    "/private/tmp/verilogcpu-score104-stage2-work/tools/test_lsq_handoff.py": "9511f69d1165e31f78b095824bd24529adc2ed4087354834bc4b27339acacbf2",
+    "/private/tmp/verilogcpu-score104-stage2-work/rtl/rv32im_defs.vh": "f53bfa40d9f8847dd83af31ba01553722820e7f238f04fb9eb4b6fdba4312432"
+  },
+  "tests": [
+    {
+      "name": "be1-lsq8-rob32-f0-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 1,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq8-rob32-f0-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq8-rob32-f0-t0-run.log": "d1d87a428dd194fd41786f53749272cf346200f333f5ddf6e8bace13e3e66b68"
+      }
+    },
+    {
+      "name": "be1-lsq8-rob32-f0-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 1,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq8-rob32-f0-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq8-rob32-f0-t1-run.log": "d1d87a428dd194fd41786f53749272cf346200f333f5ddf6e8bace13e3e66b68"
+      }
+    },
+    {
+      "name": "be1-lsq8-rob32-f1-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 1,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq8-rob32-f1-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq8-rob32-f1-t0-run.log": "30f479d0e57048f02edf88b552d4887b3456e89c6bab311eaba2d017e3fd6118"
+      }
+    },
+    {
+      "name": "be1-lsq8-rob32-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 1,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq8-rob32-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq8-rob32-f1-t1-run.log": "30f479d0e57048f02edf88b552d4887b3456e89c6bab311eaba2d017e3fd6118"
+      }
+    },
+    {
+      "name": "be1-lsq16-rob32-f0-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 1,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq16-rob32-f0-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq16-rob32-f0-t0-run.log": "d1d87a428dd194fd41786f53749272cf346200f333f5ddf6e8bace13e3e66b68"
+      }
+    },
+    {
+      "name": "be1-lsq16-rob32-f0-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 1,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq16-rob32-f0-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq16-rob32-f0-t1-run.log": "d1d87a428dd194fd41786f53749272cf346200f333f5ddf6e8bace13e3e66b68"
+      }
+    },
+    {
+      "name": "be1-lsq16-rob32-f1-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 1,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq16-rob32-f1-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq16-rob32-f1-t0-run.log": "30f479d0e57048f02edf88b552d4887b3456e89c6bab311eaba2d017e3fd6118"
+      }
+    },
+    {
+      "name": "be1-lsq16-rob32-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 1,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq16-rob32-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be1-lsq16-rob32-f1-t1-run.log": "30f479d0e57048f02edf88b552d4887b3456e89c6bab311eaba2d017e3fd6118"
+      }
+    },
+    {
+      "name": "be2-lsq8-rob32-f0-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob32-f0-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob32-f0-t0-run.log": "6ecb5ee733c334b1d957d7b50bd01257ff2b84414bbb6b330013cddc9567768c"
+      }
+    },
+    {
+      "name": "be2-lsq8-rob32-f0-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob32-f0-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob32-f0-t1-run.log": "6ecb5ee733c334b1d957d7b50bd01257ff2b84414bbb6b330013cddc9567768c"
+      }
+    },
+    {
+      "name": "be2-lsq8-rob32-f1-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob32-f1-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob32-f1-t0-run.log": "69d9152538f4c2e5b5ba6f1a4aa27b3c1212da7191795d023944cb101b5cc317"
+      }
+    },
+    {
+      "name": "be2-lsq8-rob32-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob32-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob32-f1-t1-run.log": "69d9152538f4c2e5b5ba6f1a4aa27b3c1212da7191795d023944cb101b5cc317"
+      }
+    },
+    {
+      "name": "be2-lsq16-rob32-f0-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob32-f0-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob32-f0-t0-run.log": "6ecb5ee733c334b1d957d7b50bd01257ff2b84414bbb6b330013cddc9567768c"
+      }
+    },
+    {
+      "name": "be2-lsq16-rob32-f0-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob32-f0-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob32-f0-t1-run.log": "6ecb5ee733c334b1d957d7b50bd01257ff2b84414bbb6b330013cddc9567768c"
+      }
+    },
+    {
+      "name": "be2-lsq16-rob32-f1-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob32-f1-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob32-f1-t0-run.log": "69d9152538f4c2e5b5ba6f1a4aa27b3c1212da7191795d023944cb101b5cc317"
+      }
+    },
+    {
+      "name": "be2-lsq16-rob32-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob32-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob32-f1-t1-run.log": "69d9152538f4c2e5b5ba6f1a4aa27b3c1212da7191795d023944cb101b5cc317"
+      }
+    },
+    {
+      "name": "be4-lsq8-rob32-f0-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob32-f0-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob32-f0-t0-run.log": "297e2b5bf30f56ba5ccaa00c5136da428e3ac436183f793099fd002590d0b798"
+      }
+    },
+    {
+      "name": "be4-lsq8-rob32-f0-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob32-f0-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob32-f0-t1-run.log": "297e2b5bf30f56ba5ccaa00c5136da428e3ac436183f793099fd002590d0b798"
+      }
+    },
+    {
+      "name": "be4-lsq8-rob32-f1-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob32-f1-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob32-f1-t0-run.log": "d59cb77c4bf5eb9dfbc9302b349c4e24a219ce207ba61c1c99e191602053250a"
+      }
+    },
+    {
+      "name": "be4-lsq8-rob32-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob32-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob32-f1-t1-run.log": "d59cb77c4bf5eb9dfbc9302b349c4e24a219ce207ba61c1c99e191602053250a"
+      }
+    },
+    {
+      "name": "be4-lsq16-rob32-f0-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob32-f0-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob32-f0-t0-run.log": "297e2b5bf30f56ba5ccaa00c5136da428e3ac436183f793099fd002590d0b798"
+      }
+    },
+    {
+      "name": "be4-lsq16-rob32-f0-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob32-f0-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob32-f0-t1-run.log": "297e2b5bf30f56ba5ccaa00c5136da428e3ac436183f793099fd002590d0b798"
+      }
+    },
+    {
+      "name": "be4-lsq16-rob32-f1-t0",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 0
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob32-f1-t0-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob32-f1-t0-run.log": "d59cb77c4bf5eb9dfbc9302b349c4e24a219ce207ba61c1c99e191602053250a"
+      }
+    },
+    {
+      "name": "be4-lsq16-rob32-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob32-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob32-f1-t1-run.log": "d59cb77c4bf5eb9dfbc9302b349c4e24a219ce207ba61c1c99e191602053250a"
+      }
+    },
+    {
+      "name": "be2-lsq8-rob16-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 16,
+        "ROB_INDEX_WIDTH": 4,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob16-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob16-f1-t1-run.log": "69d9152538f4c2e5b5ba6f1a4aa27b3c1212da7191795d023944cb101b5cc317"
+      }
+    },
+    {
+      "name": "be2-lsq8-rob64-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 64,
+        "ROB_INDEX_WIDTH": 6,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob64-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq8-rob64-f1-t1-run.log": "69d9152538f4c2e5b5ba6f1a4aa27b3c1212da7191795d023944cb101b5cc317"
+      }
+    },
+    {
+      "name": "be2-lsq16-rob16-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 16,
+        "ROB_INDEX_WIDTH": 4,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob16-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob16-f1-t1-run.log": "69d9152538f4c2e5b5ba6f1a4aa27b3c1212da7191795d023944cb101b5cc317"
+      }
+    },
+    {
+      "name": "be2-lsq16-rob64-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 64,
+        "ROB_INDEX_WIDTH": 6,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob64-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be2-lsq16-rob64-f1-t1-run.log": "69d9152538f4c2e5b5ba6f1a4aa27b3c1212da7191795d023944cb101b5cc317"
+      }
+    },
+    {
+      "name": "be4-lsq8-rob16-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 16,
+        "ROB_INDEX_WIDTH": 4,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob16-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob16-f1-t1-run.log": "d59cb77c4bf5eb9dfbc9302b349c4e24a219ce207ba61c1c99e191602053250a"
+      }
+    },
+    {
+      "name": "be4-lsq8-rob64-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 64,
+        "ROB_INDEX_WIDTH": 6,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob64-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq8-rob64-f1-t1-run.log": "d59cb77c4bf5eb9dfbc9302b349c4e24a219ce207ba61c1c99e191602053250a"
+      }
+    },
+    {
+      "name": "be4-lsq16-rob16-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 16,
+        "ROB_INDEX_WIDTH": 4,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob16-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob16-f1-t1-run.log": "d59cb77c4bf5eb9dfbc9302b349c4e24a219ce207ba61c1c99e191602053250a"
+      }
+    },
+    {
+      "name": "be4-lsq16-rob64-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 4,
+        "LSQ_ENTRIES": 16,
+        "LSQ_INDEX_WIDTH": 4,
+        "ROB_ENTRIES": 64,
+        "ROB_INDEX_WIDTH": 6,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": null,
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob64-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/be4-lsq16-rob64-f1-t1-run.log": "d59cb77c4bf5eb9dfbc9302b349c4e24a219ce207ba61c1c99e191602053250a"
+      }
+    },
+    {
+      "name": "negative-be2-lsq8-rob32-f1-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 1,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": "incoming load issues before edge",
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/negative-be2-lsq8-rob32-f1-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/negative-be2-lsq8-rob32-f1-t1-run.log": "52093b0628c88c4ace37b8c2c4df5a0d3c20744e98ddf7023aa90f91f112e583"
+      }
+    },
+    {
+      "name": "negative-be2-lsq8-rob32-f0-t1",
+      "passed": true,
+      "parameters": {
+        "BE_WIDTH": 2,
+        "LSQ_ENTRIES": 8,
+        "LSQ_INDEX_WIDTH": 3,
+        "ROB_ENTRIES": 32,
+        "ROB_INDEX_WIDTH": 5,
+        "FAST_MODE": 0,
+        "TAGGED_MODE": 1
+      },
+      "expected_rejection": "store acknowledgment overlaps completion",
+      "logs": {
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/negative-be2-lsq8-rob32-f0-t1-build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "/private/tmp/verilogcpu-score104-stage2-work/evidence/existing-regressions/handoff/negative-be2-lsq8-rob32-f0-t1-run.log": "79373864964bea2eb0bbb0c226599b98ed0e1d71fee81e42f5909bcf1ba81009"
+      }
+    }
+  ]
+}

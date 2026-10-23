@@ -1,0 +1,5005 @@
+{
+  "completed": true,
+  "passed": true,
+  "source_sha256": {
+    "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v": "74e997b344283cf3f95e7c5c4d66fa1d99f9f7994e92faa6f8a4aa6c8b6ddc04",
+    "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v": "0134888d5d8cc1c1e2bd034f77ed9c9dd998d0b0c434aa0d14ea1fbcd1abb1d5",
+    "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v": "3c5378d8ad1ff9d26e7fcb21e99784c0a6188d5f236a0abfe7c200d0946d61bc",
+    "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv": "c0a2389d5c3211fbd2fbca22a2e2e86edc38eafa9260407d72a55841274098cc",
+    "/private/tmp/verilogcpu-dcache-line128-20261022/source/tools/test_cache_error_replay.py": "9eb23bc34a6bbaee48d1fe63c5f784808fb176dea94fac832199d6fd393583b2"
+  },
+  "tests": [
+    {
+      "name": "held-positive-m2-w1-s2-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0276289579924196,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.01664083288051188,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e0-run.log",
+          "log_sha256": "c3f87123cc37ba9804c45d32ce1cbf3a1be2d3199aaa14a494914f1e454d5a10"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w1-s2-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02750524994917214,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.017143415985628963,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s2-e1-run.log",
+          "log_sha256": "07c10852b1c3d546338e72d6c4edd8ee9e9402a3e0e43ee13e662b2bdf2c9a4d"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w1-s4-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027235582936555147,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.017106082988902926,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e0-run.log",
+          "log_sha256": "13c3ee4dc7876d1fb057c77746f8438579f783f1ee66fc35d88b7fdb308e05e2"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w1-s4-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027269833954051137,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.017251749988645315,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s4-e1-run.log",
+          "log_sha256": "5094fe2328384f73c400fecd7cffcb63646a4afa311235fe116efe80bd770101"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w1-s8-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02854783390648663,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.018062125192955136,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e0-run.log",
+          "log_sha256": "6bdfa288e23236c9d81e871790e35b73dc63eb80bfedaafb53e873551c08dbc5"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w1-s8-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03037462499924004,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.01916970917955041,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w1-s8-e1-run.log",
+          "log_sha256": "692f9a6da7623cf1aeceb6535cda82ce265fb2e5737eef8e66a8c75d721c9ce6"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w2-s2-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0287623330950737,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.019983707927167416,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e0-run.log",
+          "log_sha256": "8a1a58f57685ecc9e1d70f3259782b990fb045dfe8407434433d29eb3e810e53"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w2-s2-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029515624977648258,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.020282499957829714,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s2-e1-run.log",
+          "log_sha256": "889afa5a1c60761864378c1528727c342013259c6d2f75181e6cb351153d9aaa"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w2-s4-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029935624916106462,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.019777958979830146,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e0-run.log",
+          "log_sha256": "1ff754336abe9872ddcd582add1ea1930e17ac61073347913d2d74b7bf15eb3d"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w2-s4-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02876033284701407,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02031158283352852,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s4-e1-run.log",
+          "log_sha256": "7832ce8daf87d7f47255db6f13d01a7e6902682eb21f7d00f752316966125ecf"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w2-s8-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.032025833148509264,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02130854199640453,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e0-run.log",
+          "log_sha256": "7617ffa7698b212997ef4dbfe7826283ce2ea00312c04050ef38053ba42e946d"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m2-w2-s8-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.034008333925157785,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02161204209551215,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m2-w2-s8-e1-run.log",
+          "log_sha256": "621981acbc36ceee3da3f82d05938059ac6077fd30b57a9e7ccbb13631c83923"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w1-s2-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02814354095607996,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.018168875016272068,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e0-run.log",
+          "log_sha256": "c3f87123cc37ba9804c45d32ce1cbf3a1be2d3199aaa14a494914f1e454d5a10"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w1-s2-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027131832903251052,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.017731707775965333,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s2-e1-run.log",
+          "log_sha256": "07c10852b1c3d546338e72d6c4edd8ee9e9402a3e0e43ee13e662b2bdf2c9a4d"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w1-s4-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.054376000072807074,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.017874417128041387,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e0-run.log",
+          "log_sha256": "13c3ee4dc7876d1fb057c77746f8438579f783f1ee66fc35d88b7fdb308e05e2"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w1-s4-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029654833022505045,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.01818704092875123,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s4-e1-run.log",
+          "log_sha256": "5094fe2328384f73c400fecd7cffcb63646a4afa311235fe116efe80bd770101"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w1-s8-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.031565665965899825,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.020392709178850055,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e0-run.log",
+          "log_sha256": "6bdfa288e23236c9d81e871790e35b73dc63eb80bfedaafb53e873551c08dbc5"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w1-s8-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03084375010803342,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.01848029182292521,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w1-s8-e1-run.log",
+          "log_sha256": "692f9a6da7623cf1aeceb6535cda82ce265fb2e5737eef8e66a8c75d721c9ce6"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w2-s2-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02720712497830391,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.019022291991859674,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e0-run.log",
+          "log_sha256": "8a1a58f57685ecc9e1d70f3259782b990fb045dfe8407434433d29eb3e810e53"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w2-s2-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028440583031624556,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.019720125012099743,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s2-e1-run.log",
+          "log_sha256": "889afa5a1c60761864378c1528727c342013259c6d2f75181e6cb351153d9aaa"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w2-s4-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028621042147278786,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.020119624910876155,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e0-run.log",
+          "log_sha256": "1ff754336abe9872ddcd582add1ea1930e17ac61073347913d2d74b7bf15eb3d"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w2-s4-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029035208048298955,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02016383409500122,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s4-e1-run.log",
+          "log_sha256": "7832ce8daf87d7f47255db6f13d01a7e6902682eb21f7d00f752316966125ecf"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w2-s8-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029427667148411274,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.022242250153794885,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e0-run.log",
+          "log_sha256": "7617ffa7698b212997ef4dbfe7826283ce2ea00312c04050ef38053ba42e946d"
+        }
+      ]
+    },
+    {
+      "name": "held-positive-m4-w2-s8-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.032444915967062116,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02174770785495639,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-positive-m4-w2-s8-e1-run.log",
+          "log_sha256": "621981acbc36ceee3da3f82d05938059ac6077fd30b57a9e7ccbb13631c83923"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w1-s2-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02715808409266174,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.019736000103875995,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e0-run.log",
+          "log_sha256": "0792312e82e7a6cb476289c8174604301fc74b5b51eb5ba65c2ebb9f36c04549"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w1-s2-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02908645896241069,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01691458304412663,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s2-e1-run.log",
+          "log_sha256": "d534945ceaae3790711d843357983d1ab84d02fd43ae4c59f8480eaf566ee040"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w1-s4-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02842379198409617,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.017888874979689717,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e0-run.log",
+          "log_sha256": "1c3299a099b71bfd6f433bd680ed27a845b22ee3be5945d2ccdb247aa4661e6d"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w1-s4-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029162625083699822,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01705229189246893,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s4-e1-run.log",
+          "log_sha256": "01dfe41c0a9ed301ff7260ad2947607d7d6e6005555e180faefc417c39bc651e"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w1-s8-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027356541948392987,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.017379416851326823,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e0-run.log",
+          "log_sha256": "4aa46c555c0294d2568fb8edb263a52d58ac718b492ea0c628c118cbbe89d40a"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w1-s8-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028043875005096197,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01748375012539327,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w1-s8-e1-run.log",
+          "log_sha256": "ad6eb07b35f987df2da2e3315a76d9e5b9a3fb85251a4cb5e2612b3fc84de4fe"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w2-s2-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02711033308878541,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.017729582963511348,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e0-run.log",
+          "log_sha256": "5ce50fc7cbb798d07167537d14a26cbee6d21d8362fe910e9b285e2b5b25a1cd"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w2-s2-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.05603924999013543,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.02440500003285706,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s2-e1-run.log",
+          "log_sha256": "22ae2d14ffb0c5d4ec4d84640e88b2d2c6c80d152ab491f8f3befba73729bfaa"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w2-s4-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029260624898597598,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01937795919366181,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e0-run.log",
+          "log_sha256": "463bb83908eb6b97bb0086c4965389ac90110442d806a019696dddec0a5c6563"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w2-s4-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02908716700039804,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.019518458051607013,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s4-e1-run.log",
+          "log_sha256": "230b7c50f742e047adcb31d4f6bb05068952cf5f93f04c1370a25094516246c2"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w2-s8-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.031730791786685586,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.022228792076930404,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e0-run.log",
+          "log_sha256": "c0e3b49ba9292c0fe5e8d8c5703ebf0fbe26d7520260e0155938acf170ba2fa3"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m2-w2-s8-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030515833059325814,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.02208141703158617,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m2-w2-s8-e1-run.log",
+          "log_sha256": "84dde5fbe97e4d98da0e14bef15dca7e741b7889e369a1e69d4b8d53e629d7f4"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w1-s2-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02721183397807181,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01783104194328189,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e0-run.log",
+          "log_sha256": "0792312e82e7a6cb476289c8174604301fc74b5b51eb5ba65c2ebb9f36c04549"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w1-s2-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02794374991208315,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.017278417013585567,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s2-e1-run.log",
+          "log_sha256": "d534945ceaae3790711d843357983d1ab84d02fd43ae4c59f8480eaf566ee040"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w1-s4-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02713179192505777,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.017894165823236108,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e0-run.log",
+          "log_sha256": "1c3299a099b71bfd6f433bd680ed27a845b22ee3be5945d2ccdb247aa4661e6d"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w1-s4-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.026346541941165924,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018266291124746203,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s4-e1-run.log",
+          "log_sha256": "01dfe41c0a9ed301ff7260ad2947607d7d6e6005555e180faefc417c39bc651e"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w1-s8-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027840958908200264,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018737250007689,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e0-run.log",
+          "log_sha256": "4aa46c555c0294d2568fb8edb263a52d58ac718b492ea0c628c118cbbe89d40a"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w1-s8-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02748499996960163,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018652915954589844,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w1-s8-e1-run.log",
+          "log_sha256": "ad6eb07b35f987df2da2e3315a76d9e5b9a3fb85251a4cb5e2612b3fc84de4fe"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w2-s2-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027817666996270418,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01910979184322059,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e0-run.log",
+          "log_sha256": "5ce50fc7cbb798d07167537d14a26cbee6d21d8362fe910e9b285e2b5b25a1cd"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w2-s2-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027430959045886993,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.019403166137635708,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s2-e1-run.log",
+          "log_sha256": "22ae2d14ffb0c5d4ec4d84640e88b2d2c6c80d152ab491f8f3befba73729bfaa"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w2-s4-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.06646462483331561,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.02189704100601375,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e0-run.log",
+          "log_sha256": "463bb83908eb6b97bb0086c4965389ac90110442d806a019696dddec0a5c6563"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w2-s4-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028551666997373104,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.02017870801500976,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s4-e1-run.log",
+          "log_sha256": "230b7c50f742e047adcb31d4f6bb05068952cf5f93f04c1370a25094516246c2"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w2-s8-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03020316711626947,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.02163162501528859,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e0-run.log",
+          "log_sha256": "c0e3b49ba9292c0fe5e8d8c5703ebf0fbe26d7520260e0155938acf170ba2fa3"
+        }
+      ]
+    },
+    {
+      "name": "held-negative-m4-w2-s8-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "missing-error",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_replay_tb",
+            "-P",
+            "rv32_cache_error_replay_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_replay_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_replay_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_replay_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/missing-error.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_replay_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030618124874308705,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.022374958032742143,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/held-negative-m4-w2-s8-e1-run.log",
+          "log_sha256": "84dde5fbe97e4d98da0e14bef15dca7e741b7889e369a1e69d4b8d53e629d7f4"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w1-s2-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.026777040911838412,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.016313500003889203,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e0-run.log",
+          "log_sha256": "ffd51c487bd64b33e3f2dbbeab570d4a392126d41464442d7ba54a3b3c5dd1ee"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w1-s2-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027035167207941413,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.01617616694420576,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s2-e1-run.log",
+          "log_sha256": "8809821cfd0bc3810879de3822bf5bba5afb12b8ae93a78e3638a82a80f73a82"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w1-s4-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.026066833874210715,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.01732333400286734,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e0-run.log",
+          "log_sha256": "ada5f8f65a651a973b8d38c5e3bcc4d72baaa1baa6411e29a9b5bbaee8429e1b"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w1-s4-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.026859124889597297,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.016796959098428488,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s4-e1-run.log",
+          "log_sha256": "2576876a97df09162d33f5d54178d9da8c5a9bff1ba69dda738a8811f50bbb48"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w1-s8-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027116458164528012,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.016789125045761466,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e0-run.log",
+          "log_sha256": "932e897c52f98b5cc61b1bccfb77769b20ad480fd39c49016195bfebe2bc155e"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w1-s8-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028362957993522286,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0174858751706779,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w1-s8-e1-run.log",
+          "log_sha256": "1ab62aa5384d9146313a17647dd30b1ae6671d86bfb713ee03acea6cd58abfb0"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w2-s2-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.025142709026113153,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.01861962489783764,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e0-run.log",
+          "log_sha256": "d8a5c99c3796ee50a5e1df0b62c81947ad13941097511728f37649607dbe5ff9"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w2-s2-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028432207880541682,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.017976082861423492,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s2-e1-run.log",
+          "log_sha256": "81598ec891036e2ca6582881b9cb7569af6560239357ec93d1f72e067ebaaf1c"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w2-s4-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02865300001576543,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.018878291128203273,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e0-run.log",
+          "log_sha256": "ed8bc5d64b21920264630adc500fae45c8ba77b6d08bef3df7b7ca7e6ac43985"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w2-s4-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029574125073850155,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.01911970810033381,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s4-e1-run.log",
+          "log_sha256": "ffc1c6256fac5aadfd3094b84946b4779c55df448b579d65f95b5c176e6eb3ce"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w2-s8-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03007337497547269,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.020369624951854348,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e0-run.log",
+          "log_sha256": "6d443137ba3adbb448420d391c0b4d31bf0413ae25b46b509effab120b61d423"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m2-w2-s8-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03160541690886021,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.020785000175237656,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m2-w2-s8-e1-run.log",
+          "log_sha256": "f9d026b11167a999c86c731bb2e6514761e2760e2c8330ac8755081205cf8d29"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w1-s2-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0271312918048352,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.017937583848834038,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e0-run.log",
+          "log_sha256": "ffd51c487bd64b33e3f2dbbeab570d4a392126d41464442d7ba54a3b3c5dd1ee"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w1-s2-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02982075000181794,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.017511917045339942,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s2-e1-run.log",
+          "log_sha256": "8809821cfd0bc3810879de3822bf5bba5afb12b8ae93a78e3638a82a80f73a82"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w1-s4-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02723441692069173,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.018540209159255028,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e0-run.log",
+          "log_sha256": "ada5f8f65a651a973b8d38c5e3bcc4d72baaa1baa6411e29a9b5bbaee8429e1b"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w1-s4-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02871954208239913,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.019224375020712614,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s4-e1-run.log",
+          "log_sha256": "2576876a97df09162d33f5d54178d9da8c5a9bff1ba69dda738a8811f50bbb48"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w1-s8-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04545220802538097,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.021778333000838757,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e0-run.log",
+          "log_sha256": "932e897c52f98b5cc61b1bccfb77769b20ad480fd39c49016195bfebe2bc155e"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w1-s8-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04395870794542134,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03044175007380545,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w1-s8-e1-run.log",
+          "log_sha256": "1ab62aa5384d9146313a17647dd30b1ae6671d86bfb713ee03acea6cd58abfb0"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w2-s2-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09731399989686906,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.021558166947215796,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e0-run.log",
+          "log_sha256": "d8a5c99c3796ee50a5e1df0b62c81947ad13941097511728f37649607dbe5ff9"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w2-s2-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029494124930351973,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02048599999397993,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s2-e1-run.log",
+          "log_sha256": "81598ec891036e2ca6582881b9cb7569af6560239357ec93d1f72e067ebaaf1c"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w2-s4-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.033629040932282805,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.022396041080355644,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e0-run.log",
+          "log_sha256": "ed8bc5d64b21920264630adc500fae45c8ba77b6d08bef3df7b7ca7e6ac43985"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w2-s4-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03067187499254942,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02263137511909008,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s4-e1-run.log",
+          "log_sha256": "ffc1c6256fac5aadfd3094b84946b4779c55df448b579d65f95b5c176e6eb3ce"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w2-s8-e0",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.032346917083486915,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.024659291841089725,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e0-run.log",
+          "log_sha256": "6d443137ba3adbb448420d391c0b4d31bf0413ae25b46b509effab120b61d423"
+        }
+      ]
+    },
+    {
+      "name": "new-positive-m4-w2-s8-e1",
+      "passed": true,
+      "negative_control": false,
+      "mutant": null,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0373539999127388,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02356941718608141,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-positive-m4-w2-s8-e1-run.log",
+          "log_sha256": "f9d026b11167a999c86c731bb2e6514761e2760e2c8330ac8755081205cf8d29"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w1-s2-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.033887957921251655,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.021049167029559612,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e0-run.log",
+          "log_sha256": "be1760d98b13d5c231598e6f11ce3528b827765800a71ded6f099fc5d60fbe4b"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w1-s2-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02691725012846291,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.017776959110051394,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s2-e1-run.log",
+          "log_sha256": "76e3e52d4742e0e19769eaacb92e6c8f55a4a588e5ec4a4af83f5a401fa0c330"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w1-s4-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030159750021994114,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01747608301229775,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e0-run.log",
+          "log_sha256": "b4e6a307e50064f724cb063e95c5d80c9640d1c9d0800f6c301f76c9801ac907"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w1-s4-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03028104198165238,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01887775002978742,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s4-e1-run.log",
+          "log_sha256": "25b66fea319432da8d0a7112a93cc0b8576e51a37622681fdf71e830e1505d7e"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w1-s8-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03063874994404614,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018745917128399014,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e0-run.log",
+          "log_sha256": "419da465667d5f23af06c0b4b3708018c4f54b57de5ba6269d176976fcbf56bb"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w1-s8-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030369624961167574,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.020244041923433542,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w1-s8-e1-run.log",
+          "log_sha256": "f8903bdc50fe5e72d444f2ca20d4cc8cf7142b49f51712f1bf98d96c79e3bb96"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w2-s2-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03103454108349979,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.019660874968394637,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e0-run.log",
+          "log_sha256": "27c2ba2eb0e6d04ca386d2b29cc2f85e3fe8996f3b8764ece57b7f2dbe29505d"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w2-s2-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03097379207611084,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018569166073575616,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s2-e1-run.log",
+          "log_sha256": "4d108cc0889848cf9d996d05a1c70173a14729542724355b6bef960b3a8d61f8"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w2-s4-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0310972910374403,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.024083124939352274,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e0-run.log",
+          "log_sha256": "a5f950416322859a1b7cc8a7011696606c084b930040263c895847a4f2024949"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w2-s4-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03718504193238914,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.02418854204006493,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s4-e1-run.log",
+          "log_sha256": "d3e190163c91b8dcc2d56404e7cc94c148e219ad37a61a1125dfd4ab60ee37a9"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w2-s8-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.035992665914818645,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.023207874968647957,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e0-run.log",
+          "log_sha256": "3a4007fe2c8cc4535de7b1b1f5edab9d6c1be250f4cd261775f7853944e1990d"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m2-w2-s8-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=2",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04035750008188188,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.025267458986490965,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m2-w2-s8-e1-run.log",
+          "log_sha256": "4e68d3047340e0ed7971664ee74acc7e4a6ac1d43d29e4f6d0afc26b9264fcc6"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w1-s2-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03340199985541403,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01900687487795949,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e0-run.log",
+          "log_sha256": "be1760d98b13d5c231598e6f11ce3528b827765800a71ded6f099fc5d60fbe4b"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w1-s2-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030159000074490905,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018374624894931912,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s2-e1-run.log",
+          "log_sha256": "76e3e52d4742e0e19769eaacb92e6c8f55a4a588e5ec4a4af83f5a401fa0c330"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w1-s4-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028044542064890265,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018314291024580598,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e0-run.log",
+          "log_sha256": "b4e6a307e50064f724cb063e95c5d80c9640d1c9d0800f6c301f76c9801ac907"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w1-s4-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029074042104184628,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018553584115579724,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s4-e1-run.log",
+          "log_sha256": "25b66fea319432da8d0a7112a93cc0b8576e51a37622681fdf71e830e1505d7e"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w1-s8-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029009584104642272,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018500957870855927,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e0-run.log",
+          "log_sha256": "419da465667d5f23af06c0b4b3708018c4f54b57de5ba6269d176976fcbf56bb"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w1-s8-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030750959180295467,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.01877420791424811,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w1-s8-e1-run.log",
+          "log_sha256": "f8903bdc50fe5e72d444f2ca20d4cc8cf7142b49f51712f1bf98d96c79e3bb96"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w2-s2-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02758941682986915,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.019240583991631866,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e0-run.log",
+          "log_sha256": "27c2ba2eb0e6d04ca386d2b29cc2f85e3fe8996f3b8764ece57b7f2dbe29505d"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w2-s2-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02710670791566372,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.021321458043530583,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s2-e1-run.log",
+          "log_sha256": "4d108cc0889848cf9d996d05a1c70173a14729542724355b6bef960b3a8d61f8"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w2-s4-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028900332981720567,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.021083957981318235,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e0-run.log",
+          "log_sha256": "a5f950416322859a1b7cc8a7011696606c084b930040263c895847a4f2024949"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w2-s4-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=4",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028097334085032344,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.021247874945402145,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s4-e1-run.log",
+          "log_sha256": "d3e190163c91b8dcc2d56404e7cc94c148e219ad37a61a1125dfd4ab60ee37a9"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w2-s8-e0",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=0",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e0",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030498084146529436,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e0"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.022803250001743436,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e0-run.log",
+          "log_sha256": "3a4007fe2c8cc4535de7b1b1f5edab9d6c1be250f4cd261775f7853944e1990d"
+        }
+      ]
+    },
+    {
+      "name": "new-negative-m4-w2-s8-e1",
+      "passed": true,
+      "negative_control": true,
+      "mutant": "old-s1-valid",
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_cache_error_new_s1_tb",
+            "-P",
+            "rv32_cache_error_new_s1_tb.WAYS=2",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SETS=8",
+            "-P",
+            "rv32_cache_error_new_s1_tb.SECOND_WB_ERROR=1",
+            "-P",
+            "rv32_cache_error_new_s1_tb.MSHRS=4",
+            "-o",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e1",
+            "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/old-s1-valid.v",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/source/tb/rv32_cache_error_new_s1_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030494875041767955,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e1"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.021784292068332434,
+          "log": "/private/tmp/verilogcpu-dcache-line128-20261022/error-replay/new-negative-m4-w2-s8-e1-run.log",
+          "log_sha256": "4e68d3047340e0ed7971664ee74acc7e4a6ac1d43d29e4f6d0afc26b9264fcc6"
+        }
+      ]
+    }
+  ]
+}

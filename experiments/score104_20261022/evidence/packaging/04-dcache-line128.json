@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/ipc112_20261022/package_evidence.py",
+    "--run",
+    "/private/tmp/verilogcpu-score104-20261022/04-dcache-line128",
+    "--out",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/evidence/04-dcache-line128"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 0.5000645420514047,
+  "script_sha256": "ef501dc7e2cbc7a649f0615e16a1b80d577b949eacde582625af6b0cc8626706",
+  "log_sha256": "fc5a5c2685f10f64ce55ec9f65e6118bae2fd439744bb5d21b30da6a35cd833f"
+}

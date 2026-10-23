@@ -1,0 +1,28 @@
+{
+  "completed": true,
+  "passed": true,
+  "files": {
+    "rtl/rv32_fetch_pipeline.v": {
+      "sha256": "e0397970180c27c7459fc844d51e24e7a92b26e175193c726f9552ce7fdb3f54",
+      "bytes": 30706
+    },
+    "tb/rv32_fetch_payload_x_tb.v": {
+      "sha256": "b21beb6675837c76542d16dc754399e3901cf493b085370edde0679daa367516",
+      "bytes": 8123
+    },
+    "tools/test_fetch_payload_x.py": {
+      "sha256": "09e9b97d95235d30b2389c65e8bbe9c7bdade379327582aa6376f04076e0958b",
+      "bytes": 6652
+    },
+    "tools/test_fetch_payload_capture.py": {
+      "sha256": "d018dfe929d1d99952f2fb64ab4589a991cfe4a9c6f6df69676e1d5c500c6401",
+      "bytes": 4542
+    }
+  },
+  "results": [
+    "evidence/final-x/results.json",
+    "evidence/final-capture/results.json"
+  ],
+  "scope": "isolated Fetch X-semantics fix; no main-tree mutation or full-chip PPA",
+  "patch_sha256": "b26907ec77456ade76011ce7af3eaaccf451c525c56cd565464a247b72ff1ffa"
+}

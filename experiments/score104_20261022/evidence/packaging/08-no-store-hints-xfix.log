@@ -1,0 +1,1 @@
+{"archive": "/Users/zhaoruicheng/Downloads/VerilogCPU/experiments/score104_20261022/evidence/08-no-store-hints-xfix", "metrics": {"ipc_geomean": 1.1233569492301796, "area_um2": 35857.26643296138, "fmax_mhz": 400.1563110590074}, "ipc_area_verified": true}

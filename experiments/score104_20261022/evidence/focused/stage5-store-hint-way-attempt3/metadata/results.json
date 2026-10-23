@@ -1,0 +1,2359 @@
+{
+  "completed": true,
+  "passed": true,
+  "source_sha256": {
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v": "2536a685346067e181328ad66505129e3293469768d497df2d3664278ba9d70c",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v": "7c30919e3395e79a49bca89897ce431e81bf056d1b88ff93ba497e3828011bf2",
+    "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv": "c0a2389d5c3211fbd2fbca22a2e2e86edc38eafa9260407d72a55841274098cc",
+    "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tools/test_store_hint_way.py": "e012687255bb5daef487812d4ba2ca4eefa188c9b88183fd190988fea1998912"
+  },
+  "tests": [
+    {
+      "name": "w1-h0-m1-nb0",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h0-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027487333863973618,
+          "log": "build/store-hint-way-attempt3/w1-h0-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h0-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02678512502461672,
+          "log": "build/store-hint-way-attempt3/w1-h0-m1-nb0-run.log",
+          "log_sha256": "248ade4f203478d665db806a45e4567d215a81fa736ebd7c2a09f35fad1d3961"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08464154088869691,
+          "log": "build/store-hint-way-attempt3/w1-h0-m1-nb0-lint.log",
+          "log_sha256": "52bb5d0495a2d1dff2043c40e7e7f458e4ca6eff5599150946440a29b1c19d72"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m1-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h0-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02578733302652836,
+          "log": "build/store-hint-way-attempt3/w1-h0-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h0-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02747045806609094,
+          "log": "build/store-hint-way-attempt3/w1-h0-m1-nb1-run.log",
+          "log_sha256": "7f8188695e717650596fe8c443b37e4e01a2690c92f37ed16c58f803e402b8d9"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.07586304214783013,
+          "log": "build/store-hint-way-attempt3/w1-h0-m1-nb1-lint.log",
+          "log_sha256": "0dc577b3921ec80aa6b8845636e866d5dd3b3e4793fbe2f36bce53d857e247ca"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m2-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h0-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027436790987849236,
+          "log": "build/store-hint-way-attempt3/w1-h0-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h0-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030931625049561262,
+          "log": "build/store-hint-way-attempt3/w1-h0-m2-nb1-run.log",
+          "log_sha256": "d085930455b80060d95cea56f2b69dcd6d9eca14807c51efe614366dc4c1f4f4"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08253862499259412,
+          "log": "build/store-hint-way-attempt3/w1-h0-m2-nb1-lint.log",
+          "log_sha256": "452838067fa37ce060d775d12ce5be9117247383b03ce6766425f951a96e444c"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m4-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h0-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02714383415877819,
+          "log": "build/store-hint-way-attempt3/w1-h0-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h0-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.032751375110819936,
+          "log": "build/store-hint-way-attempt3/w1-h0-m4-nb1-run.log",
+          "log_sha256": "0a01a076200f39bb6534d80967b6ed3a10a4de742ecfbe013ef1e2630d58c2fe"
+        }
+      ]
+    },
+    {
+      "name": "w1-h0-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08388975006528199,
+          "log": "build/store-hint-way-attempt3/w1-h0-m4-nb1-lint.log",
+          "log_sha256": "a7734160da96b9ad1a65c5fd3ff20e6c280e57f2d81c5cb38d403a32af649bbe"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m1-nb0",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h1-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.026478417217731476,
+          "log": "build/store-hint-way-attempt3/w1-h1-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h1-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027530540945008397,
+          "log": "build/store-hint-way-attempt3/w1-h1-m1-nb0-run.log",
+          "log_sha256": "67b9852279c33a75ba8ad8a87c01ddff918dbb741f192a9bade106c06696379a"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.07655087509192526,
+          "log": "build/store-hint-way-attempt3/w1-h1-m1-nb0-lint.log",
+          "log_sha256": "9aa95664c6525cc9a9a7affa029197916c2488f73f92f787cc12b737652b654b"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m1-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h1-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.026622749865055084,
+          "log": "build/store-hint-way-attempt3/w1-h1-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h1-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028216375038027763,
+          "log": "build/store-hint-way-attempt3/w1-h1-m1-nb1-run.log",
+          "log_sha256": "9c58c211323d41d965a90cf8f12cf2e381d54d4d480cfe8f4b7f979c0a45f39a"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.07900308282114565,
+          "log": "build/store-hint-way-attempt3/w1-h1-m1-nb1-lint.log",
+          "log_sha256": "4cce3dd58854fdaf6fa5cf2098aa62242e6f5f55f3ce9f36e8ab9761306ec273"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m2-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h1-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02719754120334983,
+          "log": "build/store-hint-way-attempt3/w1-h1-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h1-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03123512491583824,
+          "log": "build/store-hint-way-attempt3/w1-h1-m2-nb1-run.log",
+          "log_sha256": "3c36eff09a1aec098537415dcc63e5cd6826ff3f362fc17cf468cf188124f0fb"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08289737510494888,
+          "log": "build/store-hint-way-attempt3/w1-h1-m2-nb1-lint.log",
+          "log_sha256": "745cee0b07b1f75e7bd9d5cef952e047cab59cfb3cc3eaa235bb5224519b0ca7"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m4-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h1-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02644166606478393,
+          "log": "build/store-hint-way-attempt3/w1-h1-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h1-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03335341694764793,
+          "log": "build/store-hint-way-attempt3/w1-h1-m4-nb1-run.log",
+          "log_sha256": "7a5f78f8292d2b2dcf4a09094aaf998267c81df36f8f1bbbb616b9eced1cc72d"
+        }
+      ]
+    },
+    {
+      "name": "w1-h1-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08497591596096754,
+          "log": "build/store-hint-way-attempt3/w1-h1-m4-nb1-lint.log",
+          "log_sha256": "efa4205ccf337ff4426449a576f0faae9f948d212fe361d77a233233c3d7a1bb"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m1-nb0",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h8-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.025789957959204912,
+          "log": "build/store-hint-way-attempt3/w1-h8-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h8-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027718708850443363,
+          "log": "build/store-hint-way-attempt3/w1-h8-m1-nb0-run.log",
+          "log_sha256": "5292b36cd797f1fec81ced38a7b3d2fd855b1aad91efcf65ab1985551e3e26d4"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.07698558294214308,
+          "log": "build/store-hint-way-attempt3/w1-h8-m1-nb0-lint.log",
+          "log_sha256": "818d6bd76b6b19028563b9f9859c32143bae8d949b68c5c39be23d10718a2604"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m1-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h8-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02657908294349909,
+          "log": "build/store-hint-way-attempt3/w1-h8-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h8-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028905624989420176,
+          "log": "build/store-hint-way-attempt3/w1-h8-m1-nb1-run.log",
+          "log_sha256": "bc9dd542e3307d900324a7c4e18b65d39bb6faedd3ede758bf291cb8d9ca0ff9"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.07913391711190343,
+          "log": "build/store-hint-way-attempt3/w1-h8-m1-nb1-lint.log",
+          "log_sha256": "7d997f784aadd70eb90ee464de01c0eccd0e9ae714c5c394b0a25fe67cefb94c"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m2-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h8-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027330166893079877,
+          "log": "build/store-hint-way-attempt3/w1-h8-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h8-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03141108411364257,
+          "log": "build/store-hint-way-attempt3/w1-h8-m2-nb1-run.log",
+          "log_sha256": "0d0758c6491f6c91f9b11c1f482c488e582dbf584d49df5accfa9e1dad24d264"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08281470881775022,
+          "log": "build/store-hint-way-attempt3/w1-h8-m2-nb1-lint.log",
+          "log_sha256": "c712de2ceb9c7c3533f7e9fe7cadd28e87a5be3a732059aeab1de76f832d5aa7"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m4-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w1-h8-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=1",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.027256916975602508,
+          "log": "build/store-hint-way-attempt3/w1-h8-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w1-h8-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03407999989576638,
+          "log": "build/store-hint-way-attempt3/w1-h8-m4-nb1-run.log",
+          "log_sha256": "64f01a70821d927f92c60b74dcd4660f82f9fce4ae35d57a13608b4f7ebe68d7"
+        }
+      ]
+    },
+    {
+      "name": "w1-h8-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=1",
+            "-GCACHE_SIZE_BYTES=128",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0891057918779552,
+          "log": "build/store-hint-way-attempt3/w1-h8-m4-nb1-lint.log",
+          "log_sha256": "dc9d9e0da8086f64825e19e8f92ccbfa6ed9ff2d43f893dd26faa239dcf0a22f"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m1-nb0",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h0-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028631584020331502,
+          "log": "build/store-hint-way-attempt3/w2-h0-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h0-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.035076458007097244,
+          "log": "build/store-hint-way-attempt3/w2-h0-m1-nb0-run.log",
+          "log_sha256": "d2d7acff285dc36d8a3d102538760efdd04777081a309d560a2573051c80c54f"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08348575001582503,
+          "log": "build/store-hint-way-attempt3/w2-h0-m1-nb0-lint.log",
+          "log_sha256": "bbfd66a4dee6d09d39d8f18ffd90423815277cb2722de559e80ed9445cbef124"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m1-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h0-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02891579200513661,
+          "log": "build/store-hint-way-attempt3/w2-h0-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h0-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0359154581092298,
+          "log": "build/store-hint-way-attempt3/w2-h0-m1-nb1-run.log",
+          "log_sha256": "bf937fd42b8b6a66ea177536f10104c7e69970460b6b442f05a90fc10ed059e8"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08340054098516703,
+          "log": "build/store-hint-way-attempt3/w2-h0-m1-nb1-lint.log",
+          "log_sha256": "5f797b8fa41137a0e9ddbc2e29b4d7187d108e9443999bac35540c87886d6666"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m2-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h0-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029308166820555925,
+          "log": "build/store-hint-way-attempt3/w2-h0-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h0-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03915750002488494,
+          "log": "build/store-hint-way-attempt3/w2-h0-m2-nb1-run.log",
+          "log_sha256": "807e6667571e409442632d70171fd14680cdd6196e830afc3220b347b22a566f"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08789370907470584,
+          "log": "build/store-hint-way-attempt3/w2-h0-m2-nb1-lint.log",
+          "log_sha256": "5290e252d4188556ffb9ba583fe6d77bc1f54ccf00b621c1b6226e8dd1d0a2d7"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m4-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h0-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=0",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03005120879970491,
+          "log": "build/store-hint-way-attempt3/w2-h0-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h0-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0426664580591023,
+          "log": "build/store-hint-way-attempt3/w2-h0-m4-nb1-run.log",
+          "log_sha256": "3fdc7603f6d83612f017c97a76ae3a566ca7b303e779263c77f73859c30c2406"
+        }
+      ]
+    },
+    {
+      "name": "w2-h0-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=0",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09148250008001924,
+          "log": "build/store-hint-way-attempt3/w2-h0-m4-nb1-lint.log",
+          "log_sha256": "ea64aab32cf43d4a2bd24032d863f1f792e5ade26e737e95f3893f276fbf9e26"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m1-nb0",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h1-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028756916988641024,
+          "log": "build/store-hint-way-attempt3/w2-h1-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h1-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03551408415660262,
+          "log": "build/store-hint-way-attempt3/w2-h1-m1-nb0-run.log",
+          "log_sha256": "b45206c64fd7f64656fa95d5ef8bb4ceec0e413246bdd6252ca23190403ad434"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08462516707368195,
+          "log": "build/store-hint-way-attempt3/w2-h1-m1-nb0-lint.log",
+          "log_sha256": "eac05c3c8618fa4261b43cfe07ba47b348be99a72ea6df1cf17ce372dee90531"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m1-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h1-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.029014915926381946,
+          "log": "build/store-hint-way-attempt3/w2-h1-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h1-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03648849995806813,
+          "log": "build/store-hint-way-attempt3/w2-h1-m1-nb1-run.log",
+          "log_sha256": "c5116b844b43fb1526eb27f877b44866ee56bd3cc71fcbef4be3e132fc3f6d6b"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0847163749858737,
+          "log": "build/store-hint-way-attempt3/w2-h1-m1-nb1-lint.log",
+          "log_sha256": "48bfb97a34e98ec2d0a51e9c8647058d7706c4a876e95f8cc2b6ee4908fcb7b0"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m2-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h1-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02983629214577377,
+          "log": "build/store-hint-way-attempt3/w2-h1-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h1-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.039353375090286136,
+          "log": "build/store-hint-way-attempt3/w2-h1-m2-nb1-run.log",
+          "log_sha256": "9e56a6bf601fe5d013f555a5a5f6010cc12c4f5aa62e2c9cac086700dc5c4b44"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.0899162080604583,
+          "log": "build/store-hint-way-attempt3/w2-h1-m2-nb1-lint.log",
+          "log_sha256": "dbf149195047300afae445890edf4ebc7498babc39e8e44bd11574eb025578dc"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m4-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h1-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.030306959059089422,
+          "log": "build/store-hint-way-attempt3/w2-h1-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h1-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.043797999853268266,
+          "log": "build/store-hint-way-attempt3/w2-h1-m4-nb1-run.log",
+          "log_sha256": "9b71f0a0ac93179cc0c0c82d61e28d01ecd510fa14b03c7ebd5ec18ebde4c2e1"
+        }
+      ]
+    },
+    {
+      "name": "w2-h1-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=1",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09491412504576147,
+          "log": "build/store-hint-way-attempt3/w2-h1-m4-nb1-lint.log",
+          "log_sha256": "9a0148457e30df6c4db10dd58aa4c1e207ccceb272be218410e4e31aa58d06e6"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m1-nb0",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h8-m1-nb0",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028983416967093945,
+          "log": "build/store-hint-way-attempt3/w2-h8-m1-nb0-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h8-m1-nb0"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03525279206223786,
+          "log": "build/store-hint-way-attempt3/w2-h8-m1-nb0-run.log",
+          "log_sha256": "b64c6428c86fee5d66effe1639fbdeb4c0db361a24d0244897a2ce93b1c1577c"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m1-nb0-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=0",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08365437504835427,
+          "log": "build/store-hint-way-attempt3/w2-h8-m1-nb0-lint.log",
+          "log_sha256": "5da27ce19d677d52ade3d9e45151ea31af11c571a64b5cac3b4938551a890d3a"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m1-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h8-m1-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=1",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028826124966144562,
+          "log": "build/store-hint-way-attempt3/w2-h8-m1-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h8-m1-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03669141698628664,
+          "log": "build/store-hint-way-attempt3/w2-h8-m1-nb1-run.log",
+          "log_sha256": "2491d2a1ec63ca437b75c6fe8b340c4b399a4eb6039e95245d4ac36aafb92a61"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m1-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=1",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.08826854196377099,
+          "log": "build/store-hint-way-attempt3/w2-h8-m1-nb1-lint.log",
+          "log_sha256": "94ad71af78288dd0780970d79a4bff3938ecd92879762bc65b7c7625c3d8cf5e"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m2-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h8-m2-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03018529200926423,
+          "log": "build/store-hint-way-attempt3/w2-h8-m2-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h8-m2-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.041718791937455535,
+          "log": "build/store-hint-way-attempt3/w2-h8-m2-nb1-run.log",
+          "log_sha256": "683a44f53e75ae6e68c35a3b618eb68a7fda4dd9aa3bbc63baff8641decf7b30"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m2-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=2",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09346833312883973,
+          "log": "build/store-hint-way-attempt3/w2-h8-m2-nb1-lint.log",
+          "log_sha256": "feec540de5953089794bc92cba19bcf942bcbd5fdd37d8b148eed7bf2cd796d7"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m4-nb1",
+      "passed": true,
+      "negative_control": false,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/w2-h8-m4-nb1",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=4",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.03108162502758205,
+          "log": "build/store-hint-way-attempt3/w2-h8-m4-nb1-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/w2-h8-m4-nb1"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.04427241603843868,
+          "log": "build/store-hint-way-attempt3/w2-h8-m4-nb1-run.log",
+          "log_sha256": "ec7726eff6ef1b687a8b97d2c8090a2ea7bd3af78732cc3fd7ea8b38ab5e9d0f"
+        }
+      ]
+    },
+    {
+      "name": "w2-h8-m4-nb1-lint",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "verilator",
+            "--lint-only",
+            "--language",
+            "1800-2012",
+            "-Wall",
+            "-Wno-TIMESCALEMOD",
+            "-Wno-BLKSEQ",
+            "--top-module",
+            "rv32_l1_data_cache",
+            "-GNUM_SETS=8",
+            "-GNUM_WAYS=2",
+            "-GCACHE_SIZE_BYTES=256",
+            "-GSTORE_HINTS=8",
+            "-GMSHR_ENTRIES=4",
+            "-GNONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.09373666695319116,
+          "log": "build/store-hint-way-attempt3/w2-h8-m4-nb1-lint.log",
+          "log_sha256": "f5ddad94192184d0615ad396fd3647a85d58ca7ebe6d8c56c92751ea24da9199"
+        }
+      ]
+    },
+    {
+      "name": "rtl-2005",
+      "passed": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2005",
+            "-i",
+            "-Wall",
+            "-s",
+            "rv32_l1_data_cache",
+            "-o",
+            "build/store-hint-way-attempt3/rtl-2005.vvp",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/rtl/rv32_l1_data_cache.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.022080583032220602,
+          "log": "build/store-hint-way-attempt3/rtl-2005.log",
+          "log_sha256": "aded66962f79d81fc5ca3192c8d74193710909f64f5e8dfde8143c00a393265a"
+        }
+      ]
+    },
+    {
+      "name": "set-wide-revocation",
+      "passed": true,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/set-wide-revocation",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "build/store-hint-way-attempt3/set-wide-revocation.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028347834013402462,
+          "log": "build/store-hint-way-attempt3/set-wide-revocation-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/set-wide-revocation"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.017407792154699564,
+          "log": "build/store-hint-way-attempt3/set-wide-revocation-run.log",
+          "log_sha256": "b6da90e0cead71186af21863261aa96280fc955b817677583a9c9a16e6e9997c"
+        }
+      ]
+    },
+    {
+      "name": "missed-victim",
+      "passed": true,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/missed-victim",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "build/store-hint-way-attempt3/missed-victim.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028176458086818457,
+          "log": "build/store-hint-way-attempt3/missed-victim-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/missed-victim"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.017915708012878895,
+          "log": "build/store-hint-way-attempt3/missed-victim-run.log",
+          "log_sha256": "83cbf4f0d948ee76af892c13871cc5999d002cc819c6ec3b268dc3caace2bd85"
+        }
+      ]
+    },
+    {
+      "name": "wrong-hit-way",
+      "passed": true,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/wrong-hit-way",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=1",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "build/store-hint-way-attempt3/wrong-hit-way.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.02876320807263255,
+          "log": "build/store-hint-way-attempt3/wrong-hit-way-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/wrong-hit-way"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.019433042034506798,
+          "log": "build/store-hint-way-attempt3/wrong-hit-way-run.log",
+          "log_sha256": "7ff54525cd856df6169e191645fdc5e287d17e6c09ca75545ccdd71b36fc430f"
+        }
+      ]
+    },
+    {
+      "name": "wrong-refill-way",
+      "passed": true,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/wrong-refill-way",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "build/store-hint-way-attempt3/wrong-refill-way.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028062958037480712,
+          "log": "build/store-hint-way-attempt3/wrong-refill-way-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/wrong-refill-way"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.018829833948984742,
+          "log": "build/store-hint-way-attempt3/wrong-refill-way-run.log",
+          "log_sha256": "53f1d130f3657006bfe90c87813e01349b0fec6d3cb8b61fab53cd437ab725a8"
+        }
+      ]
+    },
+    {
+      "name": "missing-older-conflict",
+      "passed": true,
+      "negative_control": true,
+      "receipts": [
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "iverilog",
+            "-g2012",
+            "-s",
+            "rv32_store_hint_way_tb",
+            "-o",
+            "build/store-hint-way-attempt3/missing-older-conflict",
+            "-P",
+            "rv32_store_hint_way_tb.WAYS=2",
+            "-P",
+            "rv32_store_hint_way_tb.HINTS=8",
+            "-P",
+            "rv32_store_hint_way_tb.MSHRS=2",
+            "-P",
+            "rv32_store_hint_way_tb.NONBLOCKING=1",
+            "/private/tmp/verilogcpu-score104-stage5-work/RISC-V-CPU-2026/scripts/ram/sram_fakeram.sv",
+            "build/store-hint-way-attempt3/missing-older-conflict.v",
+            "/private/tmp/verilogcpu-score104-stage5-work/VerilogCPU/tb/rv32_store_hint_way_tb.v"
+          ],
+          "exit_code": 0,
+          "elapsed_seconds": 0.028493208112195134,
+          "log": "build/store-hint-way-attempt3/missing-older-conflict-build.log",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "command": [
+            "timeout",
+            "-k",
+            "2",
+            "30",
+            "vvp",
+            "-N",
+            "build/store-hint-way-attempt3/missing-older-conflict"
+          ],
+          "exit_code": 1,
+          "elapsed_seconds": 0.02226920914836228,
+          "log": "build/store-hint-way-attempt3/missing-older-conflict-run.log",
+          "log_sha256": "d101f1e6a828e9b44523703b9e9887dea3f24b95ca26f138dd64b92bf43d2f2a"
+        }
+      ]
+    }
+  ],
+  "sources_unchanged": true
+}

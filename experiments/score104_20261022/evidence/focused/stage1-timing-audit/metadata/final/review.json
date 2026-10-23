@@ -1,0 +1,165 @@
+{
+  "completed": true,
+  "scope": "Stage1 only; existing frozen source, official PPA artifacts, completed pre-ABC replay, no new RTL or ABC/PPA run",
+  "ppa": "/private/tmp/verilogcpu-score104-20261022/01-completion-cyclic/ppa/opt",
+  "baseline_ppa": "/private/tmp/verilogcpu-ipc112-20261022/resume-final-error-prf56/ppa/opt",
+  "metrics": {
+    "area_um2": 35988.44274096242,
+    "area_delta_um2": 243.70470000003115,
+    "area_margin_um2": 11.557259037581389,
+    "fmax_mhz": 409.1090691170595,
+    "fmax_gain_percent": 1.9176987614862195,
+    "minimum_period_ns": 2.4443359375,
+    "period_reduction_ps": 46.875,
+    "remaining_500mhz_period_reduction_ps": 444.3359375
+  },
+  "area_classes": {
+    "other_logic": {
+      "area_delta_um2": 236.4876,
+      "cell_count_delta": 3771
+    },
+    "buffer": {
+      "area_delta_um2": 58.34915999999998,
+      "cell_count_delta": 979
+    },
+    "XOR_XNOR": {
+      "area_delta_um2": -42.01956000000001,
+      "cell_count_delta": -321
+    },
+    "inverter": {
+      "area_delta_um2": -9.22913999999997,
+      "cell_count_delta": -210
+    },
+    "DFF": {
+      "area_delta_um2": 0.291599999999562,
+      "cell_count_delta": 1
+    },
+    "constant": {
+      "area_delta_um2": -0.17496,
+      "cell_count_delta": -4
+    },
+    "SRAM": {
+      "area_delta_um2": 0.0,
+      "cell_count_delta": 0
+    }
+  },
+  "mapped_paths": [
+    {
+      "startpoint": "_609384_/QN",
+      "endpoint": "_607990_/D",
+      "slack_ns": -0.4434,
+      "combinational_arcs": 66,
+      "buffer_arcs": 10,
+      "launch_rtl_aliases": [
+        "core.writeback_network.stalled_slot[6]"
+      ],
+      "capture_rtl_aliases": [
+        "core.int_rs.entry_lhs_value[3][13]"
+      ]
+    },
+    {
+      "startpoint": "_609384_/QN",
+      "endpoint": "_607926_/D",
+      "slack_ns": -0.443,
+      "combinational_arcs": 66,
+      "buffer_arcs": 10,
+      "launch_rtl_aliases": [
+        "core.writeback_network.stalled_slot[6]"
+      ],
+      "capture_rtl_aliases": [
+        "core.int_rs.entry_lhs_value[1][13]"
+      ]
+    },
+    {
+      "startpoint": "_609384_/QN",
+      "endpoint": "_608304_/D",
+      "slack_ns": -0.4413,
+      "combinational_arcs": 67,
+      "buffer_arcs": 10,
+      "launch_rtl_aliases": [
+        "core.writeback_network.stalled_slot[6]"
+      ],
+      "capture_rtl_aliases": [
+        "core.int_rs.entry_rhs_value[3][15]"
+      ]
+    },
+    {
+      "startpoint": "_609384_/QN",
+      "endpoint": "_600487_/D",
+      "slack_ns": -0.4411,
+      "combinational_arcs": 66,
+      "buffer_arcs": 10,
+      "launch_rtl_aliases": [
+        "core.writeback_network.stalled_slot[6]"
+      ],
+      "capture_rtl_aliases": [
+        "core.store_rs.base_value[7][9]"
+      ]
+    },
+    {
+      "startpoint": "_609384_/QN",
+      "endpoint": "_603840_/D",
+      "slack_ns": -0.4393,
+      "combinational_arcs": 66,
+      "buffer_arcs": 10,
+      "launch_rtl_aliases": [
+        "core.writeback_network.stalled_slot[6]"
+      ],
+      "capture_rtl_aliases": [
+        "core.load_rs.base_value[0][15]"
+      ]
+    }
+  ],
+  "structural_dependency": {
+    "path": "/private/tmp/verilogcpu-score104-stage1-audit/final/cone/longest-chain.json",
+    "primitive_depth": 335,
+    "description": "stalled_slot[6] -> reserved/eligible -> cyclic rank -> selected completion_tag -> ROB completion_accept -> mispredict/redirect -> dispatch selection -> rename readiness -> RS captured operand value",
+    "qualification": "Structural pre-ABC dependency, not a mapped-stage delay attribution or sensitization proof. Mapped STA path has 66 arcs."
+  },
+  "sequential_delta_explanation": {
+    "extra_preserved_bit": "core.writeback_network.round_robin_start_reg[0]",
+    "candidate_rr_flops": "/private/tmp/verilogcpu-score104-stage1-audit/final/round-robin-flops.json",
+    "baseline_rr_bits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "candidate_rr_bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rationale": "Old arb_start_index defaults to zero, so selecting rr[0] does not change its output; new cyclic-precedes directly observes rr[0]. No new pipeline cycle or RTL state declaration."
+  },
+  "provenance": {
+    "verified_source_library_hashes": 32,
+    "all_matched": true,
+    "yosys": "Yosys 0.63 (git sha1 70a11c6bf0e8dd669f56c7da3587f78b405138e2, clang++ 21.0.0 -fPIC -O3) [tfoi9/verilogcpu at codex/parameter-regression-matrix]",
+    "opensta": "3.1.0",
+    "preabc_replay_exit_code": 0,
+    "preabc_replay_cpu_user_seconds": 385.63,
+    "preabc_replay_cpu_system_seconds": 4.49,
+    "first_attempt_exit_code": 124,
+    "first_attempt_preserved": "/private/tmp/verilogcpu-score104-stage1-audit/attempt1-exit.json"
+  },
+  "artifacts": {
+    "/private/tmp/verilogcpu-score104-stage1-audit/retry/preabc.json": "eaf3c91ff2207bfdda0dc82247533f44d8a9c2f47478c69890397e7f748348f0",
+    "/private/tmp/verilogcpu-score104-stage1-audit/retry/preabc.log": "5b84002094d5fbf28965f7da78effe651662b2a0d2282068fc84b58613384f71",
+    "/private/tmp/verilogcpu-score104-stage1-audit/retry/preabc.ys": "f4b436b7f64f58a266a1946ec7070becf4510c48b9202cc86f1e321394d8c6c3",
+    "/private/tmp/verilogcpu-score104-stage1-audit/final/analysis.json": "676d43c6d14ba2c585278a2fa2cfb1564a54e128e3316705f0bd74f35a6204e9",
+    "/private/tmp/verilogcpu-score104-stage1-audit/final/cone/longest-chain.json": "df7f1b09bd24abe482718393629a285da48e69b41e8c6c58b04416a2ee304808",
+    "/private/tmp/verilogcpu-score104-stage1-audit/final/round-robin-flops.json": "00a7683fb6d35aca727d648dc1763096d5b08a4d86a4f40512e0b55f9793b511"
+  },
+  "mapped_worst_path_buffer_delay_ns_from_rounded_json": 0.4457000000000006,
+  "mapped_worst_path_buffer_delay_ns_from_text": 0.4481,
+  "mapped_worst_path_comb_delay_ns_from_text": 2.3055,
+  "mapped_worst_path_text_arrival_ns": 2.3835,
+  "review_markdown": "/private/tmp/verilogcpu-score104-stage1-audit/final/review.md"
+}

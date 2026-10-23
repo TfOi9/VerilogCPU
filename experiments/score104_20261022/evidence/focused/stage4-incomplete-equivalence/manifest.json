@@ -1,0 +1,295 @@
+{
+  "original_root": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence",
+  "status": "failed_or_incomplete",
+  "scope": "Earlier fixture-bounded equivalence attempt; excluded from final 77-configuration coverage",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage4-incomplete-equivalence/raw-evidence.tar.gz",
+    "sha256": "4a8890999b106f999fa5a6514af78d311202d7479c9d725150be97a5bb276be5",
+    "bytes": 3045
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/000-rv32_l1_data_cache_tb-build.log",
+      "path": "000-rv32_l1_data_cache_tb-build.log",
+      "bytes": 324,
+      "sha256": "83b291e001131407bc59abf6a65d6f3bd0b32050584c6a5837822948b861157f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/000-rv32_l1_data_cache_tb-run.log",
+      "path": "000-rv32_l1_data_cache_tb-run.log",
+      "bytes": 168,
+      "sha256": "37047d74005f77739933e945de9a36bf522273ec10e61254f317935ce87b5d78"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/001-rv32_cache_multi_mshr_tb-build.log",
+      "path": "001-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/001-rv32_cache_multi_mshr_tb-run.log",
+      "path": "001-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 234,
+      "sha256": "0e8ef72c720c0a0588a0971d3d813ff6b78468e1c24061093329d8971757af3a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/002-rv32_cache_multi_mshr_tb-build.log",
+      "path": "002-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/002-rv32_cache_multi_mshr_tb-run.log",
+      "path": "002-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 236,
+      "sha256": "d3f78366076cbc201834b34570f3c46500860ba421bfbd3371110e4330c014ae"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/003-rv32_cache_multi_mshr_tb-build.log",
+      "path": "003-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/003-rv32_cache_multi_mshr_tb-run.log",
+      "path": "003-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 234,
+      "sha256": "acb4503a76dd98acbb45bfb426901510d13c00749fb0ee5420cb99e1d2c6897f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/004-rv32_cache_multi_mshr_tb-build.log",
+      "path": "004-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/004-rv32_cache_multi_mshr_tb-run.log",
+      "path": "004-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 236,
+      "sha256": "f855845a9b5cb972a653ef424126bb71eaea202ee46d73d7dd87459fbe42b4d9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/005-rv32_cache_multi_mshr_tb-build.log",
+      "path": "005-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/005-rv32_cache_multi_mshr_tb-run.log",
+      "path": "005-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 234,
+      "sha256": "8636d1a4f3b54ae6c80480d8745ef98790ed4197a44a6aa91dfd3a17be535918"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/006-rv32_cache_multi_mshr_tb-build.log",
+      "path": "006-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/006-rv32_cache_multi_mshr_tb-run.log",
+      "path": "006-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 237,
+      "sha256": "baffa2aa2153784522d6e80775f2b8eba037af503c073cd69436449ba3f02cb1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/007-rv32_cache_multi_mshr_tb-build.log",
+      "path": "007-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/007-rv32_cache_multi_mshr_tb-run.log",
+      "path": "007-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 234,
+      "sha256": "ba3c249d96cea1d711597b18fe2a2d3f45e69e33a48b652f8a46e0f6656c6674"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/008-rv32_cache_multi_mshr_tb-build.log",
+      "path": "008-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/008-rv32_cache_multi_mshr_tb-run.log",
+      "path": "008-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 237,
+      "sha256": "56863e2c07e4917fc6638f06f3f7d123ea7b0d27562b8c6be78079f6455b2982"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/009-rv32_cache_multi_mshr_tb-build.log",
+      "path": "009-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/009-rv32_cache_multi_mshr_tb-run.log",
+      "path": "009-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 234,
+      "sha256": "11a84d7a5c501f41f9459784376e755d734f8bb10dc06a0db5c5e33c08f55729"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/010-rv32_cache_multi_mshr_tb-build.log",
+      "path": "010-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/010-rv32_cache_multi_mshr_tb-run.log",
+      "path": "010-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 237,
+      "sha256": "4624d165bf25c6f348d8577ad5e6fa69197660962cc68969c7555cdc912f638b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/011-rv32_cache_multi_mshr_tb-build.log",
+      "path": "011-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/011-rv32_cache_multi_mshr_tb-run.log",
+      "path": "011-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 234,
+      "sha256": "392953934fa5d1dcb82a8e6b9a783011a5dd228fd46dfb453f949b448f47ae43"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/012-rv32_cache_multi_mshr_tb-build.log",
+      "path": "012-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/012-rv32_cache_multi_mshr_tb-run.log",
+      "path": "012-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 237,
+      "sha256": "98daa86b9b21d829996e55da7c80548ccc95c7a48acbd48c2b938e3519cbff5c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/013-rv32_cache_multi_mshr_tb-build.log",
+      "path": "013-rv32_cache_multi_mshr_tb-build.log",
+      "bytes": 319,
+      "sha256": "b790c2fcb04dd1e58271e929d115c3b4bd9a5dd48ed868f3440ad57dc5fe8e83"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/013-rv32_cache_multi_mshr_tb-run.log",
+      "path": "013-rv32_cache_multi_mshr_tb-run.log",
+      "bytes": 253,
+      "sha256": "b9bcae68e70f07d887e3e00ef36723f471025480ad96fa78c86cdefd1540a95b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/results.json",
+      "path": "results.json",
+      "bytes": 28635,
+      "sha256": "795ccbac4f0fcf74f9f3956fef5432ae9a4fbfcccb55e81fa4b52a7fd1ad3168"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/000-rv32_l1_data_cache_tb",
+      "path": "000-rv32_l1_data_cache_tb",
+      "bytes": 415120,
+      "sha256": "aca4d927f4b654b9a88e543854d4285fa70a8e30d6baf5e7c7c17ec18fd33ad3",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/001-rv32_cache_multi_mshr_tb",
+      "path": "001-rv32_cache_multi_mshr_tb",
+      "bytes": 484144,
+      "sha256": "617f45ae25041c273e913473c28bc2f656dace0530cd43153326b5cf031a2028",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/002-rv32_cache_multi_mshr_tb",
+      "path": "002-rv32_cache_multi_mshr_tb",
+      "bytes": 484145,
+      "sha256": "de18491c915f296c82432237b588efd993523efc7353698682610d9e128c4e17",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/003-rv32_cache_multi_mshr_tb",
+      "path": "003-rv32_cache_multi_mshr_tb",
+      "bytes": 503621,
+      "sha256": "1e77bba880513e381200a09f75b3fd52f23f0c37fba7bff339df9958c99161d6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/004-rv32_cache_multi_mshr_tb",
+      "path": "004-rv32_cache_multi_mshr_tb",
+      "bytes": 503622,
+      "sha256": "039cb0dbd032e89ca69dc6b6ff6d90dafb9cc03610c180fb2de443bf4b50a7f4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/005-rv32_cache_multi_mshr_tb",
+      "path": "005-rv32_cache_multi_mshr_tb",
+      "bytes": 518611,
+      "sha256": "1c38a4f98de7f17d0ee269a709e1b44b345be029387a8a3736cfdd42a758cfb8",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/006-rv32_cache_multi_mshr_tb",
+      "path": "006-rv32_cache_multi_mshr_tb",
+      "bytes": 518612,
+      "sha256": "b11e779639f8455bb62b6328d7a0b14a3666eb27675e132b634f1330643ac9bf",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/007-rv32_cache_multi_mshr_tb",
+      "path": "007-rv32_cache_multi_mshr_tb",
+      "bytes": 570339,
+      "sha256": "d7bcfd00c3dbdec793da842f33d1ff34c95d2f0fb94d7c6c4efe55a4a2c20c4c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/008-rv32_cache_multi_mshr_tb",
+      "path": "008-rv32_cache_multi_mshr_tb",
+      "bytes": 570340,
+      "sha256": "ad3c0e10c1af43f0050640bfd015e0234194fb45469ba6c85affd7cdbb00347b",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/009-rv32_cache_multi_mshr_tb",
+      "path": "009-rv32_cache_multi_mshr_tb",
+      "bytes": 559491,
+      "sha256": "233fbf15815c54c4e7a1b284d36a3183b996ad0362d5131a1e2fff976c31a1c4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/010-rv32_cache_multi_mshr_tb",
+      "path": "010-rv32_cache_multi_mshr_tb",
+      "bytes": 559492,
+      "sha256": "32cc9ada3303cd7c710386e478a0269b09154b3a96c99b1b69bae61793ff28d2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/011-rv32_cache_multi_mshr_tb",
+      "path": "011-rv32_cache_multi_mshr_tb",
+      "bytes": 652163,
+      "sha256": "b2e8d751f4a74b396a4351bd7f3c47dcdeff9f3b7eae49509ca8fa359b993275",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/012-rv32_cache_multi_mshr_tb",
+      "path": "012-rv32_cache_multi_mshr_tb",
+      "bytes": 652164,
+      "sha256": "a70c5a4f7598139778ffd14f16fe55a2679b63920807cdeee7155a68eefe2891",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/013-rv32_cache_multi_mshr_tb",
+      "path": "013-rv32_cache_multi_mshr_tb",
+      "bytes": 557172,
+      "sha256": "c655af039ef8466a0c9aba41eaf6a9d2f3c375408a13f0a73f6ce31c9669b86c",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/equivalence/results.json",
+      "archive_path": "focused/stage4-incomplete-equivalence/metadata/results.json",
+      "sha256": "795ccbac4f0fcf74f9f3956fef5432ae9a4fbfcccb55e81fa4b52a7fd1ad3168"
+    }
+  ]
+}

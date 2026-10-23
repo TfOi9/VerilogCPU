@@ -1,0 +1,157 @@
+{
+  "comb-mismatch-timeout.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/comb-mismatch-timeout.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "comb-mismatch-timeout.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/comb-mismatch-timeout.exit.json",
+    "sha256": "f415991da2813a1670be001a6429500313a3ae693fb24fd70b5d6d2e5a1baaf6",
+    "bytes": 225
+  },
+  "comb-mismatch-timeout.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/comb-mismatch-timeout.log",
+    "sha256": "f1e6ecb10cf047bfb1f8edd61693d057a75d5e71868fb74131ee011eb98d31fa",
+    "bytes": 238
+  },
+  "comb-mismatch.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/comb-mismatch.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "comb-mismatch.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/comb-mismatch.exit.json",
+    "sha256": "923167d1537bfa6724678eab7d3d44733777a5bbc836a9e86486bb208aba3ca9",
+    "bytes": 216
+  },
+  "comb-mismatch.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/comb-mismatch.log",
+    "sha256": "3cc0e1fc924909b1ad7a2183d140e05d1ac8dc92372798158f5f02ff94952c6e",
+    "bytes": 196
+  },
+  "comb-watchdog.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/comb-watchdog.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "comb-watchdog.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/comb-watchdog.exit.json",
+    "sha256": "5f38caffc35ca08471f5d8a7555a370d422eaabfe5bd1fb56d496590cca44daa",
+    "bytes": 216
+  },
+  "comb-watchdog.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/comb-watchdog.log",
+    "sha256": "c56691c7477a0246dc79a5ae8d9158e0b07004121945c5afa6f4a7fd2446132d",
+    "bytes": 41
+  },
+  "protocol-exit0.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/protocol-exit0.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "protocol-exit0.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/protocol-exit0.exit.json",
+    "sha256": "09ad64424f4faccb19cca7208b8eb50534680d54fc001c60e0d53d26cbdee044",
+    "bytes": 217
+  },
+  "protocol-exit0.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/protocol-exit0.log",
+    "sha256": "35138482d42e8dc4014940ba175094cc4a38b1733a456c1ac6ae0d299561721e",
+    "bytes": 68
+  },
+  "protocol-exit1.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/protocol-exit1.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "protocol-exit1.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/protocol-exit1.exit.json",
+    "sha256": "bbfc24ba27c26e4ae0eb0f99045a27af35e50106fa538eb66ca1326c1eb33922",
+    "bytes": 216
+  },
+  "protocol-exit1.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/protocol-exit1.log",
+    "sha256": "35138482d42e8dc4014940ba175094cc4a38b1733a456c1ac6ae0d299561721e",
+    "bytes": 68
+  },
+  "protocol-timeout.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/protocol-timeout.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "protocol-timeout.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/protocol-timeout.exit.json",
+    "sha256": "cfd686e36afed265df984b96f1dd58d6dfb83c6a24ad0016ebbcf367c394b59c",
+    "bytes": 220
+  },
+  "protocol-timeout.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/protocol-timeout.log",
+    "sha256": "48f545c406453560568deafc90b221af9815834d709c1904915ad3e8fa767ce1",
+    "bytes": 76
+  },
+  "results.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/results.json",
+    "sha256": "cc8913bc0874f3ecc2847b5b110276b186fe79449e90db869e044ffeb26d192d",
+    "bytes": 1246
+  },
+  "seq-mismatch-timeout.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/seq-mismatch-timeout.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "seq-mismatch-timeout.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/seq-mismatch-timeout.exit.json",
+    "sha256": "033286f8f0e87af01f839bdc8f70a75dc55bdb5a856d9eb3ee34c52870deefd7",
+    "bytes": 224
+  },
+  "seq-mismatch-timeout.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/seq-mismatch-timeout.log",
+    "sha256": "01eed0098a81abe70424ad15bd7727d2273b4d6b554a178dd7833e21e4bc4467",
+    "bytes": 229
+  },
+  "seq-mismatch.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/seq-mismatch.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "seq-mismatch.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/seq-mismatch.exit.json",
+    "sha256": "9bfe3dc40d440d54dee7dc5f58dc62a04738fee7129befee4e6457cc73084e83",
+    "bytes": 215
+  },
+  "seq-mismatch.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/seq-mismatch.log",
+    "sha256": "15727ae862a473db0731653f3a7647995c4fa6dcfcb35881ddce1bb0191009b8",
+    "bytes": 199
+  },
+  "seq-watchdog.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/seq-watchdog.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "seq-watchdog.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/seq-watchdog.exit.json",
+    "sha256": "37289f02656af4194a1be5af565da2c9775c5d071653f3d5a7d104f2777d6bc9",
+    "bytes": 216
+  },
+  "seq-watchdog.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/seq-watchdog.log",
+    "sha256": "0ab7858d6a1fa01ab4f86a856c0cf4c558f0192c8c1f1e412c9aab60ddbfd3c4",
+    "bytes": 29
+  },
+  "shell-timeout.command.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/shell-timeout.command.json",
+    "sha256": "de07f208627f63c80a4a04f55eb2ca70807d0765428ea3055256cee44d2abf84",
+    "bytes": 54
+  },
+  "shell-timeout.exit.json": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/shell-timeout.exit.json",
+    "sha256": "abae67fe94d029e16f68b382d7aae1d5a177a87efb2e3b6a9f70fec6d66a43d5",
+    "bytes": 219
+  },
+  "shell-timeout.log": {
+    "original": "/private/tmp/verilogcpu-score104-selector-driver-selfcheck-20261023/shell-timeout.log",
+    "sha256": "3cc0e1fc924909b1ad7a2183d140e05d1ac8dc92372798158f5f02ff94952c6e",
+    "bytes": 196
+  }
+}

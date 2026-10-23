@@ -1,0 +1,149 @@
+{
+  "completed": true,
+  "passed": true,
+  "source_sha256": {
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_completion_writeback_network.v": "77f44700493bbcd6ded13393cc5b7cc9791604268ccbde724939af85cb8988fe",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_completion_cyclic_select_tb.v": "bd8d9fa83413dbb619311e91d1292371468a9b68b5f2f98fc26b266495b6d5e7",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/tb/rv32_completion_cyclic_sequence_tb.v": "814c13169e788069cb15512c0c01e685f6ce2e40a42f0b3c1631b4549e660aba",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/rtl/rv32_ranked_select.v": "5d431c0a9f2c2bba8bf5d921c785fd8c485f253ac43d51eafae2a3cdeee72f11",
+    "/Users/zhaoruicheng/Downloads/VerilogCPU/tools/test_completion_cyclic_select.py": "15467bce61dff4200c96ad0ae73302089f0d3206238de28e586e95ac5dca1f42"
+  },
+  "checks": [
+    {
+      "name": "sequence-1x4-build",
+      "exit_code": 0,
+      "elapsed_s": 0.02353054191917181,
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "sequence-1x4",
+      "exit_code": 0,
+      "elapsed_s": 0.014952083118259907,
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "10d3b68fb18d96a5c9374596c5942fa96410f4c43ad13f5a3c4eac2cab478802"
+    },
+    {
+      "name": "sequence-1x4-nonuniform-ready-build",
+      "exit_code": 0,
+      "elapsed_s": 0.02320283278822899,
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "sequence-1x4-nonuniform-ready",
+      "exit_code": 0,
+      "elapsed_s": 0.013115208828821778,
+      "passed": true,
+      "negative_control": true,
+      "log_sha256": "682503b391ea6144aac7411859f7781af3b1fa4508d594e4ac4d832997147630"
+    },
+    {
+      "name": "sequence-2x4-build",
+      "exit_code": 0,
+      "elapsed_s": 0.024370042141526937,
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "sequence-2x4",
+      "exit_code": 0,
+      "elapsed_s": 0.017983207944780588,
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "474bab59f2b01586a4814aa22c401a74a99d067e385bf9d5e693d972084c6aeb"
+    },
+    {
+      "name": "sequence-2x4-nonuniform-ready-build",
+      "exit_code": 0,
+      "elapsed_s": 0.02675658301450312,
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "sequence-2x4-nonuniform-ready",
+      "exit_code": 0,
+      "elapsed_s": 0.01412116689607501,
+      "passed": true,
+      "negative_control": true,
+      "log_sha256": "682503b391ea6144aac7411859f7781af3b1fa4508d594e4ac4d832997147630"
+    },
+    {
+      "name": "sequence-bad-next-build",
+      "exit_code": 0,
+      "elapsed_s": 0.02568729198537767,
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "sequence-bad-next",
+      "exit_code": 0,
+      "elapsed_s": 0.015452666906639934,
+      "passed": true,
+      "negative_control": true,
+      "log_sha256": "15727ae862a473db0731653f3a7647995c4fa6dcfcb35881ddce1bb0191009b8"
+    },
+    {
+      "name": "sequence-drop-lock-build",
+      "exit_code": 0,
+      "elapsed_s": 0.02481624996289611,
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "sequence-drop-lock",
+      "exit_code": 0,
+      "elapsed_s": 0.014517541974782944,
+      "passed": true,
+      "negative_control": true,
+      "log_sha256": "c79a5b167fdd98cb76bb62dab260333eaa6cf0ace66d14c260a7352dc696d745"
+    },
+    {
+      "name": "sequence-drop-recover-hold-build",
+      "exit_code": 0,
+      "elapsed_s": 0.0242812919896096,
+      "passed": true,
+      "negative_control": false,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "sequence-drop-recover-hold",
+      "exit_code": 0,
+      "elapsed_s": 0.01485541695728898,
+      "passed": true,
+      "negative_control": true,
+      "log_sha256": "5aa647b1881288f9b666ba2f676cf8d46484a70b47fddaadc23458e4457e00da"
+    }
+  ],
+  "temporal_only": true,
+  "scope": "Clocked narrow-source cases only; combinational checks were not rerun",
+  "temporal_cases": [
+    {
+      "entries": 1,
+      "clocks": 17,
+      "comparisons": 77,
+      "accepted": 3,
+      "stalled": 4,
+      "recover": 2,
+      "flush": 1
+    },
+    {
+      "entries": 2,
+      "clocks": 17,
+      "comparisons": 79,
+      "accepted": 5,
+      "stalled": 4,
+      "recover": 2,
+      "flush": 1
+    }
+  ],
+  "clocked_reference_sha256": "6ce1155a807610bb5008f6e3fe8f5fc42ee70cf04bdaa7f5a8dd5dccafe16a00",
+  "sources_unchanged": true
+}

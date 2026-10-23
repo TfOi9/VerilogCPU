@@ -1,0 +1,3854 @@
+{
+  "original_root": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank",
+  "status": "recorded_pass",
+  "scope": "Independent line128 component evidence; exact snapshot and scope retained in original result",
+  "archive_integrity_verified": true,
+  "full_goal_qualified": false,
+  "raw_archive": {
+    "path": "focused/stage4-mshr-bank/raw-evidence.tar.gz",
+    "sha256": "cba2b7f37f0e728ccacf5592da18847b81de188bc097ba6459ec00bd0ac97379",
+    "bytes": 31184
+  },
+  "files": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1-build.command.json",
+      "path": "bridge-1-build.command.json",
+      "bytes": 421,
+      "sha256": "7508cb9002f12f25ae6c2bf5b3f3b7149fd3381a8044e829047a5073f432657d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1-build.log",
+      "path": "bridge-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1-run.command.json",
+      "path": "bridge-1-run.command.json",
+      "bytes": 128,
+      "sha256": "f9554552386352d77491d41617f56f7954e1ac94c56403852a4a42645c5b4ad5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1-run.log",
+      "path": "bridge-1-run.log",
+      "bytes": 202,
+      "sha256": "cc87ce369851cef6cb1b7f68b09d0e55a8a817b50d791255418eef34b6856fd5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-101-build.command.json",
+      "path": "bridge-101-build.command.json",
+      "bytes": 425,
+      "sha256": "72ad330d648f81a9eb961a24d1784a5c45df2255869ce1a81d63b8934dfede68"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-101-build.log",
+      "path": "bridge-101-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-101-run.command.json",
+      "path": "bridge-101-run.command.json",
+      "bytes": 130,
+      "sha256": "92197a69d6dafd1624a73345baa10ead3e79f77e4cfc35fb11d2c717f0a311da"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-101-run.log",
+      "path": "bridge-101-run.log",
+      "bytes": 204,
+      "sha256": "78b77666f47a5c7a4238269c5c9d2e5476b8827740bbafa838cff17c1349eb4c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1234567-build.command.json",
+      "path": "bridge-1234567-build.command.json",
+      "bytes": 433,
+      "sha256": "e247a0cfea1b74c954576dc696afb6e21cf6acaf4be5e9a91b152be9d9b690b3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1234567-build.log",
+      "path": "bridge-1234567-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1234567-run.command.json",
+      "path": "bridge-1234567-run.command.json",
+      "bytes": 134,
+      "sha256": "2382f5cd80a678e99d669e2e426d1c7e1cffbb5d5d15690bef249321a25232b7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1234567-run.log",
+      "path": "bridge-1234567-run.log",
+      "bytes": 208,
+      "sha256": "631c74c7cbd8634b56f880e2f636af67f640f72c8c0c9102098e6dde4145d6cf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1729-build.command.json",
+      "path": "bridge-1729-build.command.json",
+      "bytes": 427,
+      "sha256": "1197b0d29273188daa763220d267923050d1c865960d11506af36595220fd598"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1729-build.log",
+      "path": "bridge-1729-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1729-run.command.json",
+      "path": "bridge-1729-run.command.json",
+      "bytes": 131,
+      "sha256": "3ed85450864cb5f094baf05ea1a70cf6ae1cc0479c944b3b6951aabd0c033365"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1729-run.log",
+      "path": "bridge-1729-run.log",
+      "bytes": 205,
+      "sha256": "4df5eeddcdeb64c91fa802ba04fa1dc925096c4a436b1affe805822082ebbeb3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-2-build.command.json",
+      "path": "bridge-2-build.command.json",
+      "bytes": 421,
+      "sha256": "9b80d6cfef7b255c2b24fb8d21f563399c39bd6688a4fbe512ebbd4f6e577881"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-2-build.log",
+      "path": "bridge-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-2-run.command.json",
+      "path": "bridge-2-run.command.json",
+      "bytes": 128,
+      "sha256": "9659e32e9fd398e084dd7cb83130a4c72ee5df2911db5a1b81af85746067e08d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-2-run.log",
+      "path": "bridge-2-run.log",
+      "bytes": 202,
+      "sha256": "daf82c8a6cd00f8a72e5b66ffb53a8ff4af6459da298c2c28a042a2d01b5ac45"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-42-build.command.json",
+      "path": "bridge-42-build.command.json",
+      "bytes": 423,
+      "sha256": "7255f640302ae417a325bdd9ce968edf8929333509938ffb5110653204144de8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-42-build.log",
+      "path": "bridge-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-42-run.command.json",
+      "path": "bridge-42-run.command.json",
+      "bytes": 129,
+      "sha256": "bae73e1ad386828d25f9c6dc6877da2a91f1c28083e8e71a3f4129857a0da984"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-42-run.log",
+      "path": "bridge-42-run.log",
+      "bytes": 203,
+      "sha256": "77c09fea2ea3f3fc1375a65ae758b2f21e829eceb3bff676898c39c00000fc98"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-65537-build.command.json",
+      "path": "bridge-65537-build.command.json",
+      "bytes": 429,
+      "sha256": "e9793c46e3d7567ca444e2e99a525f37f97b42c104205747f1edfe109e5e108b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-65537-build.log",
+      "path": "bridge-65537-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-65537-run.command.json",
+      "path": "bridge-65537-run.command.json",
+      "bytes": 132,
+      "sha256": "acc179a87c156d3528d06d413e578bb35fbc370315748aa73f4f0da18cc6864e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-65537-run.log",
+      "path": "bridge-65537-run.log",
+      "bytes": 206,
+      "sha256": "90ac6268d50dd7223d8deafed593f3223eb25c3fae21f63ead79073112381961"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-7-build.command.json",
+      "path": "bridge-7-build.command.json",
+      "bytes": 421,
+      "sha256": "65844eed2d0a95ebdd6a05add1ccb133276344b605e8ac0e2e46dab1e3e62c5e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-7-build.log",
+      "path": "bridge-7-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-7-run.command.json",
+      "path": "bridge-7-run.command.json",
+      "bytes": 128,
+      "sha256": "b040a19323eba83d268278f2b3ae057036bf988f919f70cc99af9f5d6eb02abb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-7-run.log",
+      "path": "bridge-7-run.log",
+      "bytes": 202,
+      "sha256": "12d186e1416bc917b4d9ff0f37845f4a3d6f3c87233c1ad609ff4fb615812ece"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-1-build.command.json",
+      "path": "cache-1-0-1-1-build.command.json",
+      "bytes": 615,
+      "sha256": "99cb167f502bb6c44b16b193c28f18d5c855a455562d56cf4571157bab5619b0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-1-build.log",
+      "path": "cache-1-0-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-1-run.command.json",
+      "path": "cache-1-0-1-1-run.command.json",
+      "bytes": 133,
+      "sha256": "524a407f6976297f15b26921b487c48b099b0fe5717c2c673713f8d51f37a0a3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-1-run.log",
+      "path": "cache-1-0-1-1-run.log",
+      "bytes": 222,
+      "sha256": "34727604680c8a19fd4d1239ee685b5036f4463d6447ccb70332e208a71833de"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-2-build.command.json",
+      "path": "cache-1-0-1-2-build.command.json",
+      "bytes": 615,
+      "sha256": "b5ae1bd3c2dfb207773a1b05abb2d17fde86e30badc223c84f98bfd7611c79ca"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-2-build.log",
+      "path": "cache-1-0-1-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-2-run.command.json",
+      "path": "cache-1-0-1-2-run.command.json",
+      "bytes": 133,
+      "sha256": "846b93fda347bc8626aefef534484c8ccf5bd075f116a4e29a7ffa350ecfe4c9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-2-run.log",
+      "path": "cache-1-0-1-2-run.log",
+      "bytes": 222,
+      "sha256": "d160f9040527aefe2fcb84c0c02f00393f22e6593910079de8bc165d93bd1613"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-42-build.command.json",
+      "path": "cache-1-0-1-42-build.command.json",
+      "bytes": 617,
+      "sha256": "6b277b9a1cc8237f4ac00d306654379c639df6542a9bc7b76b8b8d2fd4fdbc87"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-42-build.log",
+      "path": "cache-1-0-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-42-run.command.json",
+      "path": "cache-1-0-1-42-run.command.json",
+      "bytes": 134,
+      "sha256": "d96df84cf6824a6e9c32d328f9714698bf3608eec76e76b9972f5e00ef3c9c18"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-42-run.log",
+      "path": "cache-1-0-1-42-run.log",
+      "bytes": 223,
+      "sha256": "c6d32bdc91bae1f70adc79b430712f17183aa8d76c328ef3b704baf38ee9153a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-1-build.command.json",
+      "path": "cache-1-0-31-1-build.command.json",
+      "bytes": 617,
+      "sha256": "0eafd27096f05b0d0b0c80ac90ae7ce1ab208b1eba2abcb7ca554ee1fc66dfd2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-1-build.log",
+      "path": "cache-1-0-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-1-run.command.json",
+      "path": "cache-1-0-31-1-run.command.json",
+      "bytes": 134,
+      "sha256": "6608575355c745e0d68aa1ec9033224784f1e45ddaeea8d4a09d4ededc87c119"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-1-run.log",
+      "path": "cache-1-0-31-1-run.log",
+      "bytes": 225,
+      "sha256": "ca9a7ec3333f5ee26a2b06eb66a4042d9f558b081d7879de04070aa7fe7d5e41"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-2-build.command.json",
+      "path": "cache-1-0-31-2-build.command.json",
+      "bytes": 617,
+      "sha256": "decea6089a003251a8f30f68b02b63e5ca95164222a5233c862f945d5c90ac2a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-2-build.log",
+      "path": "cache-1-0-31-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-2-run.command.json",
+      "path": "cache-1-0-31-2-run.command.json",
+      "bytes": 134,
+      "sha256": "03969aab598eb57a6f2797518c802de415a6769dbc16b02660577e70c3a12ee1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-2-run.log",
+      "path": "cache-1-0-31-2-run.log",
+      "bytes": 225,
+      "sha256": "c12dffe0a839ddd640617d2946c023abd88765de4b2aeca156d31c08966553dc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-42-build.command.json",
+      "path": "cache-1-0-31-42-build.command.json",
+      "bytes": 619,
+      "sha256": "476970178b592c8ec55cf9377fe0aa918551a4a98ea11b940a6945cae8c5a851"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-42-build.log",
+      "path": "cache-1-0-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-42-run.command.json",
+      "path": "cache-1-0-31-42-run.command.json",
+      "bytes": 135,
+      "sha256": "60f19aa479db403586a544e634f1355118ef8cc40f4bc77cb7d76ac08b3c04f2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-42-run.log",
+      "path": "cache-1-0-31-42-run.log",
+      "bytes": 226,
+      "sha256": "21a5229c1a4286d8e5721971e5b6e3c5cd1733e2ffe4548d1728569f79ae1844"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-1-build.command.json",
+      "path": "cache-1-0-7-1-build.command.json",
+      "bytes": 615,
+      "sha256": "0150fb6174b4045c196b79a373c0a8209d3007263d12f13e8c9afc0728a33c4d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-1-build.log",
+      "path": "cache-1-0-7-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-1-run.command.json",
+      "path": "cache-1-0-7-1-run.command.json",
+      "bytes": 133,
+      "sha256": "32c2426ebf1afad453d078ff13c7f533b6a35051442b3c0c58880f47535bc259"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-1-run.log",
+      "path": "cache-1-0-7-1-run.log",
+      "bytes": 222,
+      "sha256": "f130607f21654fe5b2c6df978f69c34590a3401ab7c080bfbf14dbf79bdab73a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-2-build.command.json",
+      "path": "cache-1-0-7-2-build.command.json",
+      "bytes": 615,
+      "sha256": "d701109e68315604fea3ffc6d5bba7eaa45d9c0e53c670c789560f1d96344dcf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-2-build.log",
+      "path": "cache-1-0-7-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-2-run.command.json",
+      "path": "cache-1-0-7-2-run.command.json",
+      "bytes": 133,
+      "sha256": "41177f30afb2394eb60bd735fe293345183115ee527c05150c0feb3cb61e3c46"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-2-run.log",
+      "path": "cache-1-0-7-2-run.log",
+      "bytes": 222,
+      "sha256": "e9dbd2e41f370d4d68d04a7566c878d8c6de0d621bda91bddfc640067f3cc5db"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-42-build.command.json",
+      "path": "cache-1-0-7-42-build.command.json",
+      "bytes": 617,
+      "sha256": "4adcab089a0438c9a52a0f9e7f8463210877f23ce6ef45261f7f13a25f3ad733"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-42-build.log",
+      "path": "cache-1-0-7-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-42-run.command.json",
+      "path": "cache-1-0-7-42-run.command.json",
+      "bytes": 134,
+      "sha256": "0e46605c4b909372d23bc09c901d7de821e87e8cb0c316a52e1cd0088347cad9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-42-run.log",
+      "path": "cache-1-0-7-42-run.log",
+      "bytes": 223,
+      "sha256": "7a40d0e29e2e97625a83168b53ca3e9577168647c81d8a1222b08cd5a6c2dee1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-1-build.command.json",
+      "path": "cache-1-1-1-1-build.command.json",
+      "bytes": 615,
+      "sha256": "dc053aa821f198f8ddc681a8a0956a3307830c73f34df6d2e75bf7f7685d9de3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-1-build.log",
+      "path": "cache-1-1-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-1-run.command.json",
+      "path": "cache-1-1-1-1-run.command.json",
+      "bytes": 133,
+      "sha256": "76a6f9a70f0a99f876b80ccebc09bba2f070ef45fddab71cf02eff6eaafdf6c1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-1-run.log",
+      "path": "cache-1-1-1-1-run.log",
+      "bytes": 222,
+      "sha256": "34727604680c8a19fd4d1239ee685b5036f4463d6447ccb70332e208a71833de"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-2-build.command.json",
+      "path": "cache-1-1-1-2-build.command.json",
+      "bytes": 615,
+      "sha256": "76c9e004e6f9e08d5fc68d5244c11d1de5ae19e1809d8c49f9564d37817e6809"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-2-build.log",
+      "path": "cache-1-1-1-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-2-run.command.json",
+      "path": "cache-1-1-1-2-run.command.json",
+      "bytes": 133,
+      "sha256": "9b6a05d305b9429bc8559455a39f85234416bcadaeb8fa8574a10a3e0bee4c2d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-2-run.log",
+      "path": "cache-1-1-1-2-run.log",
+      "bytes": 222,
+      "sha256": "d160f9040527aefe2fcb84c0c02f00393f22e6593910079de8bc165d93bd1613"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-42-build.command.json",
+      "path": "cache-1-1-1-42-build.command.json",
+      "bytes": 617,
+      "sha256": "89845b023a7ac040e1e52451fa561278015ade913aa7a6aac0193c351e3e0525"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-42-build.log",
+      "path": "cache-1-1-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-42-run.command.json",
+      "path": "cache-1-1-1-42-run.command.json",
+      "bytes": 134,
+      "sha256": "6fda5bc17bf1b7572604593e247cf155f2df049a3f1bbcf68c21d00399e27797"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-42-run.log",
+      "path": "cache-1-1-1-42-run.log",
+      "bytes": 223,
+      "sha256": "c6d32bdc91bae1f70adc79b430712f17183aa8d76c328ef3b704baf38ee9153a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-1-build.command.json",
+      "path": "cache-1-1-31-1-build.command.json",
+      "bytes": 617,
+      "sha256": "f7e827d384d43446fd6cdb940ae9ad82c82b0d4efef8eb0d37020dbe20876954"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-1-build.log",
+      "path": "cache-1-1-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-1-run.command.json",
+      "path": "cache-1-1-31-1-run.command.json",
+      "bytes": 134,
+      "sha256": "e5d96312e7727bc404810ffe67c960628b28a1c3bc3d9461b79491b6c8989e16"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-1-run.log",
+      "path": "cache-1-1-31-1-run.log",
+      "bytes": 225,
+      "sha256": "ca9a7ec3333f5ee26a2b06eb66a4042d9f558b081d7879de04070aa7fe7d5e41"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-2-build.command.json",
+      "path": "cache-1-1-31-2-build.command.json",
+      "bytes": 617,
+      "sha256": "e9c239d35c12f705d4d372f41207a40cbf4692e0f08c42edda504e7b9e462820"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-2-build.log",
+      "path": "cache-1-1-31-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-2-run.command.json",
+      "path": "cache-1-1-31-2-run.command.json",
+      "bytes": 134,
+      "sha256": "866502382f4b384dfc01f3559bd32daffb9acbea489c5e8c719f1e47ffe8d733"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-2-run.log",
+      "path": "cache-1-1-31-2-run.log",
+      "bytes": 225,
+      "sha256": "c12dffe0a839ddd640617d2946c023abd88765de4b2aeca156d31c08966553dc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-42-build.command.json",
+      "path": "cache-1-1-31-42-build.command.json",
+      "bytes": 619,
+      "sha256": "1da29da802892ff0282e35d77bf56685454fc5d35435cbce9a82446b65c67e58"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-42-build.log",
+      "path": "cache-1-1-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-42-run.command.json",
+      "path": "cache-1-1-31-42-run.command.json",
+      "bytes": 135,
+      "sha256": "34e14bfb3e5bcd5192c7fc0842b668a3adf44dfa7708d8a40d311de97213191e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-42-run.log",
+      "path": "cache-1-1-31-42-run.log",
+      "bytes": 226,
+      "sha256": "21a5229c1a4286d8e5721971e5b6e3c5cd1733e2ffe4548d1728569f79ae1844"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-1-build.command.json",
+      "path": "cache-1-1-7-1-build.command.json",
+      "bytes": 615,
+      "sha256": "9ed30733d97723071359d41c40f35e58e3b6aa3d84b1d17811f0235c1e8f4a48"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-1-build.log",
+      "path": "cache-1-1-7-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-1-run.command.json",
+      "path": "cache-1-1-7-1-run.command.json",
+      "bytes": 133,
+      "sha256": "df93eb15989d23df6a71608364b9d460fcf6867db752d2499cb3d30f341b2a05"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-1-run.log",
+      "path": "cache-1-1-7-1-run.log",
+      "bytes": 222,
+      "sha256": "f130607f21654fe5b2c6df978f69c34590a3401ab7c080bfbf14dbf79bdab73a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-2-build.command.json",
+      "path": "cache-1-1-7-2-build.command.json",
+      "bytes": 615,
+      "sha256": "df219c6cbcf3a8f36e464f117cec8800b3d6b660bf7a7583996c1acb0983cc0d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-2-build.log",
+      "path": "cache-1-1-7-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-2-run.command.json",
+      "path": "cache-1-1-7-2-run.command.json",
+      "bytes": 133,
+      "sha256": "79f9ac3a710adce8c712336958570ff3a77f68f55bd98814c6bc0ff049f6e29d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-2-run.log",
+      "path": "cache-1-1-7-2-run.log",
+      "bytes": 222,
+      "sha256": "e9dbd2e41f370d4d68d04a7566c878d8c6de0d621bda91bddfc640067f3cc5db"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-42-build.command.json",
+      "path": "cache-1-1-7-42-build.command.json",
+      "bytes": 617,
+      "sha256": "8ee82495e603194cc1bd08203c9664445c9f8e5938be8b936b87ac14ba88c876"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-42-build.log",
+      "path": "cache-1-1-7-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-42-run.command.json",
+      "path": "cache-1-1-7-42-run.command.json",
+      "bytes": 134,
+      "sha256": "f095af7a2eeac8a4f9f5f70e714a000fd9acf8bb9235ff870f6c318c32a957c9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-42-run.log",
+      "path": "cache-1-1-7-42-run.log",
+      "bytes": 223,
+      "sha256": "7a40d0e29e2e97625a83168b53ca3e9577168647c81d8a1222b08cd5a6c2dee1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-1-build.command.json",
+      "path": "cache-2-0-1-1-build.command.json",
+      "bytes": 615,
+      "sha256": "d321be71bff6b48bfa325970eadb417bc2e07cae6472b4c59213a95bf193ea43"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-1-build.log",
+      "path": "cache-2-0-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-1-run.command.json",
+      "path": "cache-2-0-1-1-run.command.json",
+      "bytes": 133,
+      "sha256": "2064990c0002ccd403c97ed2c6608b00a4de5687fc3d98372815735e3f3eacac"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-1-run.log",
+      "path": "cache-2-0-1-1-run.log",
+      "bytes": 222,
+      "sha256": "06a6ef91ac54850f9622339abfeea230cdf1afca3f8082be770d9fbc21080457"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-2-build.command.json",
+      "path": "cache-2-0-1-2-build.command.json",
+      "bytes": 615,
+      "sha256": "873672b79ce3b3c5d46453352c4885df61ffb302b8c6cf73e3fca16ba9d3f09e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-2-build.log",
+      "path": "cache-2-0-1-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-2-run.command.json",
+      "path": "cache-2-0-1-2-run.command.json",
+      "bytes": 133,
+      "sha256": "761d23b8b452ffe6e9335b7fa0df2facd33a55304d2a17546d63657cec35fa9b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-2-run.log",
+      "path": "cache-2-0-1-2-run.log",
+      "bytes": 222,
+      "sha256": "145a962cdb3b72a5cd44a0b6c825c3ad72b006482305703a57aa42dd1e312389"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-42-build.command.json",
+      "path": "cache-2-0-1-42-build.command.json",
+      "bytes": 617,
+      "sha256": "e441d27eebe1e75bce91d6a299920b303fa4806d4bf22b5ba7e1e8c3f13dbffa"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-42-build.log",
+      "path": "cache-2-0-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-42-run.command.json",
+      "path": "cache-2-0-1-42-run.command.json",
+      "bytes": 134,
+      "sha256": "8a8faea739f469c4463ef984bf27a404da7ea72d0522c937c0f0512494bfb5e0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-42-run.log",
+      "path": "cache-2-0-1-42-run.log",
+      "bytes": 223,
+      "sha256": "21036dc5003fce47fe458b7c8c89df1d5bb4654c89bc3c1aa4d164f51ff91194"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-1-build.command.json",
+      "path": "cache-2-0-31-1-build.command.json",
+      "bytes": 617,
+      "sha256": "539524fde60b2be4eed4172d68c43710b6ffef62e0fc0d269e4370a25618cfaf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-1-build.log",
+      "path": "cache-2-0-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-1-run.command.json",
+      "path": "cache-2-0-31-1-run.command.json",
+      "bytes": 134,
+      "sha256": "35d5a1099b82829b361aa73c3c61552411f216eb388f6a13eb6d7da60dccb501"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-1-run.log",
+      "path": "cache-2-0-31-1-run.log",
+      "bytes": 225,
+      "sha256": "cfdeef27dec21b24ed08b0811a2e8a1dc58c007d77c56cda6222814c8e1abf01"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-2-build.command.json",
+      "path": "cache-2-0-31-2-build.command.json",
+      "bytes": 617,
+      "sha256": "b5b24870c32ed73a1b913d94fd0f1332a13faec7dc1607dd0746a2e684ebacfc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-2-build.log",
+      "path": "cache-2-0-31-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-2-run.command.json",
+      "path": "cache-2-0-31-2-run.command.json",
+      "bytes": 134,
+      "sha256": "1a75693fe6fc88bb3d031465d95c3285899cb4095617b9f84bc416322115cf17"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-2-run.log",
+      "path": "cache-2-0-31-2-run.log",
+      "bytes": 224,
+      "sha256": "aa5500ac19d9d96bb8b185df099dbf8a0fbcbed8be22d3a4bb38762daae0bba9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-42-build.command.json",
+      "path": "cache-2-0-31-42-build.command.json",
+      "bytes": 619,
+      "sha256": "8c040f3cd913a486571355dd2464193ac7db4335497fb07b28bad28d652ed38d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-42-build.log",
+      "path": "cache-2-0-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-42-run.command.json",
+      "path": "cache-2-0-31-42-run.command.json",
+      "bytes": 135,
+      "sha256": "02c9c61d356d5227941b409477a10b69b935f11063f34010a615835ab9083158"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-42-run.log",
+      "path": "cache-2-0-31-42-run.log",
+      "bytes": 225,
+      "sha256": "7b77abfaae3d59feb275d2e5d40fa5d35b25256ebc1ad80cefd7ea74eced603e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-1-build.command.json",
+      "path": "cache-2-0-7-1-build.command.json",
+      "bytes": 615,
+      "sha256": "d6e26b1e4eb3a8882d0106678f1df7e480f5f42bf2c470a1c40ea43fe98fd8f8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-1-build.log",
+      "path": "cache-2-0-7-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-1-run.command.json",
+      "path": "cache-2-0-7-1-run.command.json",
+      "bytes": 133,
+      "sha256": "728456752e9211b2dd0f19bd91f24a7e2ba26976a5406cd6cb0e8e9cebc26f64"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-1-run.log",
+      "path": "cache-2-0-7-1-run.log",
+      "bytes": 222,
+      "sha256": "8215a8cd2e66a6c4e7180eb5f2be953a63aa1c73ec1949388b9da5f9500d4363"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-2-build.command.json",
+      "path": "cache-2-0-7-2-build.command.json",
+      "bytes": 615,
+      "sha256": "406abee86530977210a3f0373059d90e2a6d1764981f5ec3ac831639f6a43bc3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-2-build.log",
+      "path": "cache-2-0-7-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-2-run.command.json",
+      "path": "cache-2-0-7-2-run.command.json",
+      "bytes": 133,
+      "sha256": "aa3b861fd9bd0abb469076af6c819e2b99ef654eb73ce7556540f669a87f018b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-2-run.log",
+      "path": "cache-2-0-7-2-run.log",
+      "bytes": 222,
+      "sha256": "7bc72036438fa99890c140bddfc4b395f52085b42ed035b8b3a0872d8013dd81"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-42-build.command.json",
+      "path": "cache-2-0-7-42-build.command.json",
+      "bytes": 617,
+      "sha256": "5f2a22471f00fad5e335c494bedf29165cbca11c58e4daaecea732a6c940a4bd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-42-build.log",
+      "path": "cache-2-0-7-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-42-run.command.json",
+      "path": "cache-2-0-7-42-run.command.json",
+      "bytes": 134,
+      "sha256": "4b907f7b7250ce4cb60bcd54a0598d43dc8b2f76d69c1116bb3d04f555b4f929"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-42-run.log",
+      "path": "cache-2-0-7-42-run.log",
+      "bytes": 223,
+      "sha256": "1b172a06af50d387597408345add1fe9067a65f0f345044d266fbecaaf219281"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-1-build.command.json",
+      "path": "cache-2-1-1-1-build.command.json",
+      "bytes": 615,
+      "sha256": "2a68d6daf91006e870c1dacb77feed739b8f28c695e357f785da01990ea7d964"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-1-build.log",
+      "path": "cache-2-1-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-1-run.command.json",
+      "path": "cache-2-1-1-1-run.command.json",
+      "bytes": 133,
+      "sha256": "feba2d389386a6f214b501f220f8f95c7056ed27f46f358ec7521b6da0d26dcc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-1-run.log",
+      "path": "cache-2-1-1-1-run.log",
+      "bytes": 222,
+      "sha256": "06a6ef91ac54850f9622339abfeea230cdf1afca3f8082be770d9fbc21080457"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-2-build.command.json",
+      "path": "cache-2-1-1-2-build.command.json",
+      "bytes": 615,
+      "sha256": "4a0ad88350dc0619e9914f3307fdd120890b2d46f965cfb6a281f9e4a0143eab"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-2-build.log",
+      "path": "cache-2-1-1-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-2-run.command.json",
+      "path": "cache-2-1-1-2-run.command.json",
+      "bytes": 133,
+      "sha256": "9e1ddf74097752637f663b66bad4d5f890d153bfb6018c3939e9ba250d80fe92"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-2-run.log",
+      "path": "cache-2-1-1-2-run.log",
+      "bytes": 222,
+      "sha256": "145a962cdb3b72a5cd44a0b6c825c3ad72b006482305703a57aa42dd1e312389"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-42-build.command.json",
+      "path": "cache-2-1-1-42-build.command.json",
+      "bytes": 617,
+      "sha256": "b64f851acbb442282dee08ad838b6d6c47d20541d1773b11c8f7a6ffa33a9ace"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-42-build.log",
+      "path": "cache-2-1-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-42-run.command.json",
+      "path": "cache-2-1-1-42-run.command.json",
+      "bytes": 134,
+      "sha256": "2626425fd5dda629ee67c0670cbe0a8701a2a85b722d13bc1b99146f18e79c5e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-42-run.log",
+      "path": "cache-2-1-1-42-run.log",
+      "bytes": 223,
+      "sha256": "21036dc5003fce47fe458b7c8c89df1d5bb4654c89bc3c1aa4d164f51ff91194"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-1-build.command.json",
+      "path": "cache-2-1-31-1-build.command.json",
+      "bytes": 617,
+      "sha256": "33b325a63d87c9e5ee34fdaa634117a44107a791f5ac51593b518345ccfc6e18"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-1-build.log",
+      "path": "cache-2-1-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-1-run.command.json",
+      "path": "cache-2-1-31-1-run.command.json",
+      "bytes": 134,
+      "sha256": "2175fd454fc3415c50942a7835d420088fa4f82b6697c8bc8728d3f2cb200715"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-1-run.log",
+      "path": "cache-2-1-31-1-run.log",
+      "bytes": 225,
+      "sha256": "cfdeef27dec21b24ed08b0811a2e8a1dc58c007d77c56cda6222814c8e1abf01"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-2-build.command.json",
+      "path": "cache-2-1-31-2-build.command.json",
+      "bytes": 617,
+      "sha256": "ea8e69efeae9ee51ce725b8fd429704a3c3b811c688852a0aece1d71c6bd7d0b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-2-build.log",
+      "path": "cache-2-1-31-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-2-run.command.json",
+      "path": "cache-2-1-31-2-run.command.json",
+      "bytes": 134,
+      "sha256": "3efe796e962ea89dce37a1394ce3c829fe3e11f2826f1c3f6174d13674b0e951"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-2-run.log",
+      "path": "cache-2-1-31-2-run.log",
+      "bytes": 224,
+      "sha256": "aa5500ac19d9d96bb8b185df099dbf8a0fbcbed8be22d3a4bb38762daae0bba9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-42-build.command.json",
+      "path": "cache-2-1-31-42-build.command.json",
+      "bytes": 619,
+      "sha256": "a1362b8ef9a9e1540c520bb3f7cafd6e6fbfbed03a07c732375e29f7284b2ed1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-42-build.log",
+      "path": "cache-2-1-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-42-run.command.json",
+      "path": "cache-2-1-31-42-run.command.json",
+      "bytes": 135,
+      "sha256": "0f1dcb962498b1b8cd21bb04dcf0ea94f46eb83777d96865951e40172df1b8f2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-42-run.log",
+      "path": "cache-2-1-31-42-run.log",
+      "bytes": 225,
+      "sha256": "7b77abfaae3d59feb275d2e5d40fa5d35b25256ebc1ad80cefd7ea74eced603e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-1-build.command.json",
+      "path": "cache-2-1-7-1-build.command.json",
+      "bytes": 615,
+      "sha256": "3a19345772bd3e41f131869291a12f86b0e053b878b6109bca59b5e0ce99d922"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-1-build.log",
+      "path": "cache-2-1-7-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-1-run.command.json",
+      "path": "cache-2-1-7-1-run.command.json",
+      "bytes": 133,
+      "sha256": "cb71b630bd6d8c070acf1de64460641cda653b10e5e492fa8d80af3019b7b28d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-1-run.log",
+      "path": "cache-2-1-7-1-run.log",
+      "bytes": 222,
+      "sha256": "8215a8cd2e66a6c4e7180eb5f2be953a63aa1c73ec1949388b9da5f9500d4363"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-2-build.command.json",
+      "path": "cache-2-1-7-2-build.command.json",
+      "bytes": 615,
+      "sha256": "9a1afe6b01e817dead755a199994751ae2bfbc51ed166e9bc5e882e289be9462"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-2-build.log",
+      "path": "cache-2-1-7-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-2-run.command.json",
+      "path": "cache-2-1-7-2-run.command.json",
+      "bytes": 133,
+      "sha256": "cdbe9fbbfdde9d6cdf37cd2b1a9cdb0d5f0f071914f9bbffe4ec665522e0b824"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-2-run.log",
+      "path": "cache-2-1-7-2-run.log",
+      "bytes": 222,
+      "sha256": "7bc72036438fa99890c140bddfc4b395f52085b42ed035b8b3a0872d8013dd81"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-42-build.command.json",
+      "path": "cache-2-1-7-42-build.command.json",
+      "bytes": 617,
+      "sha256": "5a5186b45085884c07881cd2e6c8f551f48fa8cbacefcefeb20827b83581a787"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-42-build.log",
+      "path": "cache-2-1-7-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-42-run.command.json",
+      "path": "cache-2-1-7-42-run.command.json",
+      "bytes": 134,
+      "sha256": "996f42609e5a520a288dc33b52c1b1dd39bdee3a038d4fbb92a99128112252ab"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-42-run.log",
+      "path": "cache-2-1-7-42-run.log",
+      "bytes": 223,
+      "sha256": "1b172a06af50d387597408345add1fe9067a65f0f345044d266fbecaaf219281"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-1-build.command.json",
+      "path": "cache-3-0-1-1-build.command.json",
+      "bytes": 615,
+      "sha256": "d3103666b4d86bff4081a2922f5c2dfa5102023f28018b5972733a849c20e5ed"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-1-build.log",
+      "path": "cache-3-0-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-1-run.command.json",
+      "path": "cache-3-0-1-1-run.command.json",
+      "bytes": 133,
+      "sha256": "1e1f03616850a9ead9379ad02d8bad717151691f5c2420838b9ad3a850cf4568"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-1-run.log",
+      "path": "cache-3-0-1-1-run.log",
+      "bytes": 222,
+      "sha256": "915a732733721713ebe6ed0ce51b56f54e225a8c1e4c83820a9342ef7e73f263"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-2-build.command.json",
+      "path": "cache-3-0-1-2-build.command.json",
+      "bytes": 615,
+      "sha256": "d4ffa30aac71ab45214dbc11b3f240be4506aa975ea03c76bfb67fd2f16a838c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-2-build.log",
+      "path": "cache-3-0-1-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-2-run.command.json",
+      "path": "cache-3-0-1-2-run.command.json",
+      "bytes": 133,
+      "sha256": "9da1c6489b1699221eaf41cac90b38a9f6f1e8c11184017f729f6f5b97d0f345"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-2-run.log",
+      "path": "cache-3-0-1-2-run.log",
+      "bytes": 222,
+      "sha256": "e4075a9776d564ae9b2291af0cbeec412a54caa79a4750f99f52ccf2599e01c2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-42-build.command.json",
+      "path": "cache-3-0-1-42-build.command.json",
+      "bytes": 617,
+      "sha256": "582c1220457af70607e5dec94deac8b510f49856b6886063854286f3d76982a8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-42-build.log",
+      "path": "cache-3-0-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-42-run.command.json",
+      "path": "cache-3-0-1-42-run.command.json",
+      "bytes": 134,
+      "sha256": "015f08c4f5a6c67ad1598a5d8c4328b2cdce6795a3442cba00d52449c24a3048"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-42-run.log",
+      "path": "cache-3-0-1-42-run.log",
+      "bytes": 223,
+      "sha256": "26bf98351c2ee5118f6877d693f7b471b6a1020fac3f052a6b26a8c3fe03094f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-1-build.command.json",
+      "path": "cache-3-0-31-1-build.command.json",
+      "bytes": 617,
+      "sha256": "014d0d16f274ef7b793f7edf4cd124e343331a2efb16b45f08f83642fea23fdd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-1-build.log",
+      "path": "cache-3-0-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-1-run.command.json",
+      "path": "cache-3-0-31-1-run.command.json",
+      "bytes": 134,
+      "sha256": "c4106e5d01aa31d0f85d739a3b6dd44833e6a39e083d3593a93e7cde991901db"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-1-run.log",
+      "path": "cache-3-0-31-1-run.log",
+      "bytes": 225,
+      "sha256": "bf448537c450dc72076e5a507ca20fa9f351595681bbf75100f963f90320dad5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-2-build.command.json",
+      "path": "cache-3-0-31-2-build.command.json",
+      "bytes": 617,
+      "sha256": "06407e560d4bd2a64fe1112ff3b89a1da71dbde1aa33f15369f45ebe00df30a9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-2-build.log",
+      "path": "cache-3-0-31-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-2-run.command.json",
+      "path": "cache-3-0-31-2-run.command.json",
+      "bytes": 134,
+      "sha256": "b56434ce5c5fe254e2391e80026c1e0a29fbb5777d853a2297cfd6e712d2f930"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-2-run.log",
+      "path": "cache-3-0-31-2-run.log",
+      "bytes": 224,
+      "sha256": "2856596ab994c6d19a6173ec0cfcca42b666ef3372760969f2bc7223e8026033"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-42-build.command.json",
+      "path": "cache-3-0-31-42-build.command.json",
+      "bytes": 619,
+      "sha256": "c7edfc7efad4a11074762934d06a8c68f91685f616af6b495ca0812bc90ed610"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-42-build.log",
+      "path": "cache-3-0-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-42-run.command.json",
+      "path": "cache-3-0-31-42-run.command.json",
+      "bytes": 135,
+      "sha256": "f9e65bed8732881c4f459006c873f5b66f6a596df6b8740dad71c0427b2a10fc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-42-run.log",
+      "path": "cache-3-0-31-42-run.log",
+      "bytes": 225,
+      "sha256": "c3dd54b6e32b25f45c0cb5852b1e569232b1b3bd19c7dfa830fdbff904e0782b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-1-build.command.json",
+      "path": "cache-3-0-7-1-build.command.json",
+      "bytes": 615,
+      "sha256": "5a92d5c134164b48d6701e6f1b0225ae1bed1c58af2c5d9b99eb0156ec774806"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-1-build.log",
+      "path": "cache-3-0-7-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-1-run.command.json",
+      "path": "cache-3-0-7-1-run.command.json",
+      "bytes": 133,
+      "sha256": "d468df73ebcd86f6fc91c2fa69e1e27b080b8950903aec1711e7fa2371e4c9a3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-1-run.log",
+      "path": "cache-3-0-7-1-run.log",
+      "bytes": 222,
+      "sha256": "beb9ce112af9b980a059399e759b6641dfcd205af1beb288135690fb040f6642"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-2-build.command.json",
+      "path": "cache-3-0-7-2-build.command.json",
+      "bytes": 615,
+      "sha256": "71012f61d593e23879b935efd62e48ec0ddb3ca1284b2a1406d016955ff20021"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-2-build.log",
+      "path": "cache-3-0-7-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-2-run.command.json",
+      "path": "cache-3-0-7-2-run.command.json",
+      "bytes": 133,
+      "sha256": "566ef832b3a760c3b2c46335279739b6cb4615ab8509a64bec0bf6756a7dcaf2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-2-run.log",
+      "path": "cache-3-0-7-2-run.log",
+      "bytes": 222,
+      "sha256": "7cf50e1760434fcd85b55941af284ef53cd27c11d4ef0f77d98bedb97c736e08"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-42-build.command.json",
+      "path": "cache-3-0-7-42-build.command.json",
+      "bytes": 617,
+      "sha256": "0a15278c350d3e606f2b92aa6016c11134e0f73165ec356d1522e7d0af4ae6f8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-42-build.log",
+      "path": "cache-3-0-7-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-42-run.command.json",
+      "path": "cache-3-0-7-42-run.command.json",
+      "bytes": 134,
+      "sha256": "2c27acab3aa43f83c6dd11c4362ea8852461a8f3b1dd7d1eb771b2e55e6fcfd6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-42-run.log",
+      "path": "cache-3-0-7-42-run.log",
+      "bytes": 223,
+      "sha256": "10765ec583bfb021281e60eb3aef93e4656f6d55f4a555864fadea36b285132a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-1-build.command.json",
+      "path": "cache-3-1-1-1-build.command.json",
+      "bytes": 615,
+      "sha256": "707fc11711db10e8865c251ba3cac7369ed2ddc16f25aaeecfbead2568ede20a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-1-build.log",
+      "path": "cache-3-1-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-1-run.command.json",
+      "path": "cache-3-1-1-1-run.command.json",
+      "bytes": 133,
+      "sha256": "916840857eefade8d30eda41a86fd12467ffdbc8bf2ba48f5232588e2db579d8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-1-run.log",
+      "path": "cache-3-1-1-1-run.log",
+      "bytes": 222,
+      "sha256": "915a732733721713ebe6ed0ce51b56f54e225a8c1e4c83820a9342ef7e73f263"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-2-build.command.json",
+      "path": "cache-3-1-1-2-build.command.json",
+      "bytes": 615,
+      "sha256": "35f256ec5bbebc73bb574d97d9e55cdd777dc57bc322c913d31e1c5f55bc3124"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-2-build.log",
+      "path": "cache-3-1-1-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-2-run.command.json",
+      "path": "cache-3-1-1-2-run.command.json",
+      "bytes": 133,
+      "sha256": "5b78a6cbfc671daf60181dda9e850aa6be3939e8e1bc0cdbe36ae7fdcfed77c7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-2-run.log",
+      "path": "cache-3-1-1-2-run.log",
+      "bytes": 222,
+      "sha256": "e4075a9776d564ae9b2291af0cbeec412a54caa79a4750f99f52ccf2599e01c2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-42-build.command.json",
+      "path": "cache-3-1-1-42-build.command.json",
+      "bytes": 617,
+      "sha256": "36068c35b7ab33085bf1c52f4179bb4352d56c47342bfd9590f12453d2bcc25d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-42-build.log",
+      "path": "cache-3-1-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-42-run.command.json",
+      "path": "cache-3-1-1-42-run.command.json",
+      "bytes": 134,
+      "sha256": "36764df02910a9d70b1c130bddc75111075c2415d1dff95d8932e3c536305e68"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-42-run.log",
+      "path": "cache-3-1-1-42-run.log",
+      "bytes": 223,
+      "sha256": "26bf98351c2ee5118f6877d693f7b471b6a1020fac3f052a6b26a8c3fe03094f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-1-build.command.json",
+      "path": "cache-3-1-31-1-build.command.json",
+      "bytes": 617,
+      "sha256": "385c5afd466ba61ce53c24847f9c335d45f86153c38d21c46fb563e77d9ec00b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-1-build.log",
+      "path": "cache-3-1-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-1-run.command.json",
+      "path": "cache-3-1-31-1-run.command.json",
+      "bytes": 134,
+      "sha256": "5d79465eee9eb3530fc7e0a73f1daff7ac4e1cd9d2d1b5206b42678765f8d399"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-1-run.log",
+      "path": "cache-3-1-31-1-run.log",
+      "bytes": 225,
+      "sha256": "bf448537c450dc72076e5a507ca20fa9f351595681bbf75100f963f90320dad5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-2-build.command.json",
+      "path": "cache-3-1-31-2-build.command.json",
+      "bytes": 617,
+      "sha256": "53959b66c604ca299a2ca6aff0864b971877ea07b9a29d77da8bbbf035e959ab"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-2-build.log",
+      "path": "cache-3-1-31-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-2-run.command.json",
+      "path": "cache-3-1-31-2-run.command.json",
+      "bytes": 134,
+      "sha256": "e291dfdff5ef6e97e417a9050d545a5b4eaa1e4ed8bf99612519bf4327abaff1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-2-run.log",
+      "path": "cache-3-1-31-2-run.log",
+      "bytes": 224,
+      "sha256": "2856596ab994c6d19a6173ec0cfcca42b666ef3372760969f2bc7223e8026033"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-42-build.command.json",
+      "path": "cache-3-1-31-42-build.command.json",
+      "bytes": 619,
+      "sha256": "fe097aaeee14d98784322329c7842fef49542355bf92fcc96ad4927a11325d99"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-42-build.log",
+      "path": "cache-3-1-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-42-run.command.json",
+      "path": "cache-3-1-31-42-run.command.json",
+      "bytes": 135,
+      "sha256": "fcb9beae99562dc541e28dc77ca8a4a890ce2eb158062fa4be3de1ae98f9efc4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-42-run.log",
+      "path": "cache-3-1-31-42-run.log",
+      "bytes": 225,
+      "sha256": "c3dd54b6e32b25f45c0cb5852b1e569232b1b3bd19c7dfa830fdbff904e0782b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-1-build.command.json",
+      "path": "cache-3-1-7-1-build.command.json",
+      "bytes": 615,
+      "sha256": "734221b8994fdd5ca71666fcd65aebd1fac65fd319c00cc4c69cb11f31ccec24"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-1-build.log",
+      "path": "cache-3-1-7-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-1-run.command.json",
+      "path": "cache-3-1-7-1-run.command.json",
+      "bytes": 133,
+      "sha256": "0a2099e7f65244b368a7d92ccd6d455df39d066ccf18cdd9b6ee7aa1946d29fd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-1-run.log",
+      "path": "cache-3-1-7-1-run.log",
+      "bytes": 222,
+      "sha256": "beb9ce112af9b980a059399e759b6641dfcd205af1beb288135690fb040f6642"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-2-build.command.json",
+      "path": "cache-3-1-7-2-build.command.json",
+      "bytes": 615,
+      "sha256": "7ea7a901c2cff2e0ebf05510108147b2abca4440c624737171ae25c7cdb6287f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-2-build.log",
+      "path": "cache-3-1-7-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-2-run.command.json",
+      "path": "cache-3-1-7-2-run.command.json",
+      "bytes": 133,
+      "sha256": "9d1a0750648dac47a668c0f10eb735c7b35cf1d7355b4b2768aee9eecf59b755"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-2-run.log",
+      "path": "cache-3-1-7-2-run.log",
+      "bytes": 222,
+      "sha256": "7cf50e1760434fcd85b55941af284ef53cd27c11d4ef0f77d98bedb97c736e08"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-42-build.command.json",
+      "path": "cache-3-1-7-42-build.command.json",
+      "bytes": 617,
+      "sha256": "a18a7ac0281ffb77844ec0c84a3992f87851a3248e6436fe5240027bcaf14886"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-42-build.log",
+      "path": "cache-3-1-7-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-42-run.command.json",
+      "path": "cache-3-1-7-42-run.command.json",
+      "bytes": 134,
+      "sha256": "5c52ca679b26580ef17088ae8f0e0c52d7ea1df0e0fc91c2bf07d6740fb4a974"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-42-run.log",
+      "path": "cache-3-1-7-42-run.log",
+      "bytes": 223,
+      "sha256": "10765ec583bfb021281e60eb3aef93e4656f6d55f4a555864fadea36b285132a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-1-build.command.json",
+      "path": "cache-4-0-1-1-build.command.json",
+      "bytes": 615,
+      "sha256": "c003527b983a5ba472de3ae9c8dc1158b0b2fb48339fd80bbc313a59a282d467"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-1-build.log",
+      "path": "cache-4-0-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-1-run.command.json",
+      "path": "cache-4-0-1-1-run.command.json",
+      "bytes": 133,
+      "sha256": "01207757c30821d52e86305cf445b12fad988851320b023bcc7c8ea37e7d0180"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-1-run.log",
+      "path": "cache-4-0-1-1-run.log",
+      "bytes": 222,
+      "sha256": "402d1c5fb86bc8dada556f6c94d229a2ac42ad1561939a676d2a7164c84aac7c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-2-build.command.json",
+      "path": "cache-4-0-1-2-build.command.json",
+      "bytes": 615,
+      "sha256": "e6a74023cae11e01d5eea5bfafbcfe8921e927d35f52dd8eab3bf20de1aacb49"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-2-build.log",
+      "path": "cache-4-0-1-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-2-run.command.json",
+      "path": "cache-4-0-1-2-run.command.json",
+      "bytes": 133,
+      "sha256": "fe19ab1d01ff441222c346b900bd057f4e6a47c7fae3ab1f0a78949b7a8c0303"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-2-run.log",
+      "path": "cache-4-0-1-2-run.log",
+      "bytes": 221,
+      "sha256": "cb82b98aa65696e2877759de5892a093fd74483c0b1aa7b07a3e65377d35e08f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-42-build.command.json",
+      "path": "cache-4-0-1-42-build.command.json",
+      "bytes": 617,
+      "sha256": "065f9b393f85442c3e705b5c9d23ce54b055dec9469c29a7f6b14802f2af04ab"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-42-build.log",
+      "path": "cache-4-0-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-42-run.command.json",
+      "path": "cache-4-0-1-42-run.command.json",
+      "bytes": 134,
+      "sha256": "56f9208e34211b99c67def0d4d3755588098dc680e0cbaac3e86a8979dd0e491"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-42-run.log",
+      "path": "cache-4-0-1-42-run.log",
+      "bytes": 222,
+      "sha256": "f131487252e937395d40f7e31bfcea68543893079290a87c82ed9f545e70312b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-1-build.command.json",
+      "path": "cache-4-0-31-1-build.command.json",
+      "bytes": 617,
+      "sha256": "f8000b1a766cf18565349602a78f7406366f10091bee70da887049b36d6b5d52"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-1-build.log",
+      "path": "cache-4-0-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-1-run.command.json",
+      "path": "cache-4-0-31-1-run.command.json",
+      "bytes": 134,
+      "sha256": "2dae1e5dd98e22b833e91cc68dd81a0e47aef043eed1b5b240b736f161a3a665"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-1-run.log",
+      "path": "cache-4-0-31-1-run.log",
+      "bytes": 225,
+      "sha256": "afcbf977dba32bb1719124a2a24b1df39bb98969e2a026162b29a64885101d77"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-2-build.command.json",
+      "path": "cache-4-0-31-2-build.command.json",
+      "bytes": 617,
+      "sha256": "6f10e70b85eb4277ceeca952ea6815491f6f85f58a0bb7ed936f144e8b12e75d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-2-build.log",
+      "path": "cache-4-0-31-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-2-run.command.json",
+      "path": "cache-4-0-31-2-run.command.json",
+      "bytes": 134,
+      "sha256": "60dd0d2ef3f05d97261bbd4204a4f0eb31e4b3a7580175e5eab05b1a01c5996d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-2-run.log",
+      "path": "cache-4-0-31-2-run.log",
+      "bytes": 224,
+      "sha256": "1c0d0b0bbf3808cee6f9b4ae3af9fceae4732234c4051b6b15392cbf0a9a7262"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-42-build.command.json",
+      "path": "cache-4-0-31-42-build.command.json",
+      "bytes": 619,
+      "sha256": "a3dd8ea5c163372205681416ec88d2c0c85e293ee8d92d37311bf4ce849706ca"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-42-build.log",
+      "path": "cache-4-0-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-42-run.command.json",
+      "path": "cache-4-0-31-42-run.command.json",
+      "bytes": 135,
+      "sha256": "0a5c9444dfad45a994c2238a9f4d5782cdf6c546139406d88feb393f79a84f3b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-42-run.log",
+      "path": "cache-4-0-31-42-run.log",
+      "bytes": 225,
+      "sha256": "00244f7732a7f423873f68f0cb4b4258cd62481ee44b42ce1366e14fdf0211e4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-1-build.command.json",
+      "path": "cache-4-0-7-1-build.command.json",
+      "bytes": 615,
+      "sha256": "d216e2d1388f152472cdcce6ab1585b92790b5d0b3d62d0ebc965e827aab8e19"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-1-build.log",
+      "path": "cache-4-0-7-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-1-run.command.json",
+      "path": "cache-4-0-7-1-run.command.json",
+      "bytes": 133,
+      "sha256": "f8d0e959d998e90e15d30562463386a7d3269bf724b6e9979cd4be908b235ec5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-1-run.log",
+      "path": "cache-4-0-7-1-run.log",
+      "bytes": 222,
+      "sha256": "c1b534893f791ccafebe376bfb60fcb242ba20569897529aa375f487ce32907c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-2-build.command.json",
+      "path": "cache-4-0-7-2-build.command.json",
+      "bytes": 615,
+      "sha256": "31dda4b1b3f20fd5013af85a4592d1e826d2bfb8298ba11b30f6a5da84fe7ed9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-2-build.log",
+      "path": "cache-4-0-7-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-2-run.command.json",
+      "path": "cache-4-0-7-2-run.command.json",
+      "bytes": 133,
+      "sha256": "b3a57a2bcdd8402493579982abe0b01caa1e081694ec0615d3e676345262af0f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-2-run.log",
+      "path": "cache-4-0-7-2-run.log",
+      "bytes": 222,
+      "sha256": "908a19af6b98e7a4af5c472fad600f9d2dc274f62bce5a4cdfe750f55903284f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-42-build.command.json",
+      "path": "cache-4-0-7-42-build.command.json",
+      "bytes": 617,
+      "sha256": "480a9556332aebdc8f8223ad5bf755e3f8e633fbc8c48a6ce934c7bf7dc820f7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-42-build.log",
+      "path": "cache-4-0-7-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-42-run.command.json",
+      "path": "cache-4-0-7-42-run.command.json",
+      "bytes": 134,
+      "sha256": "168d8ad931d22be36ed9a5c84542d1208019d2e37a28b6b99a996971c419cef6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-42-run.log",
+      "path": "cache-4-0-7-42-run.log",
+      "bytes": 223,
+      "sha256": "3fe9ac8948a89201227f6a1e1c9a726fdf5a1b5ab5e5c748756732468dd98088"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-1-build.command.json",
+      "path": "cache-4-1-1-1-build.command.json",
+      "bytes": 615,
+      "sha256": "c7a4264b8936c1e4ae2901ed0d63bd4cd605517c2e0fb90b4b63ac42163caf0e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-1-build.log",
+      "path": "cache-4-1-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-1-run.command.json",
+      "path": "cache-4-1-1-1-run.command.json",
+      "bytes": 133,
+      "sha256": "ff09ad54ef69e17c6bb63ddbb0d90d35bfe05fa62b4e5759e6bc5024f781b932"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-1-run.log",
+      "path": "cache-4-1-1-1-run.log",
+      "bytes": 222,
+      "sha256": "402d1c5fb86bc8dada556f6c94d229a2ac42ad1561939a676d2a7164c84aac7c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-2-build.command.json",
+      "path": "cache-4-1-1-2-build.command.json",
+      "bytes": 615,
+      "sha256": "6cd2d37afa6b3eb06e4f070e6ed374fb3b4b47229c4271c60f079ce95a61fc91"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-2-build.log",
+      "path": "cache-4-1-1-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-2-run.command.json",
+      "path": "cache-4-1-1-2-run.command.json",
+      "bytes": 133,
+      "sha256": "37ccfa64c0b738816ee2076c4b93081900280f13d995f66b2019c653771f8293"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-2-run.log",
+      "path": "cache-4-1-1-2-run.log",
+      "bytes": 221,
+      "sha256": "cb82b98aa65696e2877759de5892a093fd74483c0b1aa7b07a3e65377d35e08f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-42-build.command.json",
+      "path": "cache-4-1-1-42-build.command.json",
+      "bytes": 617,
+      "sha256": "413695cd2d103e572e3abb055c4bccd832079b5fabd356b17df01c2d54b76722"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-42-build.log",
+      "path": "cache-4-1-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-42-run.command.json",
+      "path": "cache-4-1-1-42-run.command.json",
+      "bytes": 134,
+      "sha256": "9ec34f4cb2a7b6b94e5f96205ad25e99c6e9dfb4f1995bb17701e435de642bbc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-42-run.log",
+      "path": "cache-4-1-1-42-run.log",
+      "bytes": 222,
+      "sha256": "f131487252e937395d40f7e31bfcea68543893079290a87c82ed9f545e70312b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-1-build.command.json",
+      "path": "cache-4-1-31-1-build.command.json",
+      "bytes": 617,
+      "sha256": "76ddbb047009ec02745aafbe06260aa439fa7ef0b9b33e925efafe10c6f4d926"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-1-build.log",
+      "path": "cache-4-1-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-1-run.command.json",
+      "path": "cache-4-1-31-1-run.command.json",
+      "bytes": 134,
+      "sha256": "976283a421172a9057fc380417866c486b0cd069b8a32411fe4a644d187e14f3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-1-run.log",
+      "path": "cache-4-1-31-1-run.log",
+      "bytes": 225,
+      "sha256": "afcbf977dba32bb1719124a2a24b1df39bb98969e2a026162b29a64885101d77"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-2-build.command.json",
+      "path": "cache-4-1-31-2-build.command.json",
+      "bytes": 617,
+      "sha256": "7bc672a8d879e85e254ce0f66805895034d0cd641918cf3000b54e0d2b7e182c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-2-build.log",
+      "path": "cache-4-1-31-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-2-run.command.json",
+      "path": "cache-4-1-31-2-run.command.json",
+      "bytes": 134,
+      "sha256": "71d1e2166e90bb66c07c1828368b7f7cf285d1a5929164333487034346b5cd33"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-2-run.log",
+      "path": "cache-4-1-31-2-run.log",
+      "bytes": 224,
+      "sha256": "1c0d0b0bbf3808cee6f9b4ae3af9fceae4732234c4051b6b15392cbf0a9a7262"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-42-build.command.json",
+      "path": "cache-4-1-31-42-build.command.json",
+      "bytes": 619,
+      "sha256": "585965d042d02a78196e88ab661898cb8512d9cb45696ebe5447933aa914eecf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-42-build.log",
+      "path": "cache-4-1-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-42-run.command.json",
+      "path": "cache-4-1-31-42-run.command.json",
+      "bytes": 135,
+      "sha256": "3ec6ecf45ec5858ee16979e4266d6d5ed233ff93194b4c47892219596bb88b92"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-42-run.log",
+      "path": "cache-4-1-31-42-run.log",
+      "bytes": 225,
+      "sha256": "00244f7732a7f423873f68f0cb4b4258cd62481ee44b42ce1366e14fdf0211e4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-1-build.command.json",
+      "path": "cache-4-1-7-1-build.command.json",
+      "bytes": 615,
+      "sha256": "8cc565dcac0ac364d6e0ca232204e03cb57ec09f29f4eaf3bddbf18aacc933ac"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-1-build.log",
+      "path": "cache-4-1-7-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-1-run.command.json",
+      "path": "cache-4-1-7-1-run.command.json",
+      "bytes": 133,
+      "sha256": "c509fbda01ac8e20eb1c59ec23eb89ff6add57330b74b73e3079900869862371"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-1-run.log",
+      "path": "cache-4-1-7-1-run.log",
+      "bytes": 222,
+      "sha256": "c1b534893f791ccafebe376bfb60fcb242ba20569897529aa375f487ce32907c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-2-build.command.json",
+      "path": "cache-4-1-7-2-build.command.json",
+      "bytes": 615,
+      "sha256": "a4d539e6b8299fc1ea5c8d01c188ee7d14ac40f36cae5a1d0a05213c2b090ef8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-2-build.log",
+      "path": "cache-4-1-7-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-2-run.command.json",
+      "path": "cache-4-1-7-2-run.command.json",
+      "bytes": 133,
+      "sha256": "e9dfad5f338b7ebe766ff2ed7b3c3faddb6ed97bbba9cfa0b0a8443a34f73d62"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-2-run.log",
+      "path": "cache-4-1-7-2-run.log",
+      "bytes": 222,
+      "sha256": "908a19af6b98e7a4af5c472fad600f9d2dc274f62bce5a4cdfe750f55903284f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-42-build.command.json",
+      "path": "cache-4-1-7-42-build.command.json",
+      "bytes": 617,
+      "sha256": "bb73702face5cb86f9d7569cd5ddec3303f7bda166134c8d472e3ca0860d615d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-42-build.log",
+      "path": "cache-4-1-7-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-42-run.command.json",
+      "path": "cache-4-1-7-42-run.command.json",
+      "bytes": 134,
+      "sha256": "81fdfd201a9e8687ed4c9ffeaadb93171dff2240ec79744d766839d050143c2e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-42-run.log",
+      "path": "cache-4-1-7-42-run.log",
+      "bytes": 223,
+      "sha256": "3fe9ac8948a89201227f6a1e1c9a726fdf5a1b5ab5e5c748756732468dd98088"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-1-build.command.json",
+      "path": "directory-1-1-build.command.json",
+      "bytes": 697,
+      "sha256": "27f8f4ac254f031b1f12a24bc0c79ca93b191886f6a754fc8782a79b063f93ed"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-1-build.log",
+      "path": "directory-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-1-run.command.json",
+      "path": "directory-1-1-run.command.json",
+      "bytes": 133,
+      "sha256": "faf5b36aff62b4f9c3b7f183be6ed42e231202ab9fdead935cb5e73335c979a0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-1-run.log",
+      "path": "directory-1-1-run.log",
+      "bytes": 222,
+      "sha256": "8c7fe48f8d3a0c31ed4ac1a3c3fc01be9589f19318958ac2d7627ba55e3ce03f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-128-build.command.json",
+      "path": "directory-1-128-build.command.json",
+      "bytes": 701,
+      "sha256": "71ccb795651b74e29166d61e9252066a32dee3f4995737bddeb986a19cd3f8d7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-128-build.log",
+      "path": "directory-1-128-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-128-run.command.json",
+      "path": "directory-1-128-run.command.json",
+      "bytes": 135,
+      "sha256": "caa5f4b31695362039370cd768af90c66f904e2bd472f5767e32e635ef784ded"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-128-run.log",
+      "path": "directory-1-128-run.log",
+      "bytes": 222,
+      "sha256": "8c7fe48f8d3a0c31ed4ac1a3c3fc01be9589f19318958ac2d7627ba55e3ce03f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-2-build.command.json",
+      "path": "directory-1-2-build.command.json",
+      "bytes": 697,
+      "sha256": "01e40125502da0669460a18e8c33237b0fd88bac229eda31efca0a42b2d18152"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-2-build.log",
+      "path": "directory-1-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-2-run.command.json",
+      "path": "directory-1-2-run.command.json",
+      "bytes": 133,
+      "sha256": "a81eb428291e8a529debe965854adb4d54432fca6e5268471523d4876a08759d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-2-run.log",
+      "path": "directory-1-2-run.log",
+      "bytes": 222,
+      "sha256": "8c7fe48f8d3a0c31ed4ac1a3c3fc01be9589f19318958ac2d7627ba55e3ce03f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-8-build.command.json",
+      "path": "directory-1-8-build.command.json",
+      "bytes": 697,
+      "sha256": "5b5af38caf22b5ee772256bc89db2b64cfa971b817f0c678b18d3b331d133892"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-8-build.log",
+      "path": "directory-1-8-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-8-run.command.json",
+      "path": "directory-1-8-run.command.json",
+      "bytes": 133,
+      "sha256": "816fc8caecc174b268bf5cde5a4eec5d53fd77861fc489a11796c90787d2c356"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-8-run.log",
+      "path": "directory-1-8-run.log",
+      "bytes": 222,
+      "sha256": "8c7fe48f8d3a0c31ed4ac1a3c3fc01be9589f19318958ac2d7627ba55e3ce03f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-1-build.command.json",
+      "path": "directory-2-1-build.command.json",
+      "bytes": 697,
+      "sha256": "4c739eac1c3ccd7e82f7040538742d3164fbc40540e6af4b4e99944a7a2fc9d6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-1-build.log",
+      "path": "directory-2-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-1-run.command.json",
+      "path": "directory-2-1-run.command.json",
+      "bytes": 133,
+      "sha256": "c440277f70211d1aa3b73c1ef298ad5b3f9a71862effd09e9d6120a88ad07c01"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-1-run.log",
+      "path": "directory-2-1-run.log",
+      "bytes": 222,
+      "sha256": "b55955db4317fcb0be02ffdc1679fd4638dd095a29541f9920fb5c3c0aa27470"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-128-build.command.json",
+      "path": "directory-2-128-build.command.json",
+      "bytes": 701,
+      "sha256": "4af31a316cf68ef2a1c43dc68f18988cd9fe2fe65d6bc3e1f4ca86414ebf4d88"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-128-build.log",
+      "path": "directory-2-128-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-128-run.command.json",
+      "path": "directory-2-128-run.command.json",
+      "bytes": 135,
+      "sha256": "98c49d863b879877117acc962ff147c8485e3a27c3ab4359280448be8182227d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-128-run.log",
+      "path": "directory-2-128-run.log",
+      "bytes": 222,
+      "sha256": "b55955db4317fcb0be02ffdc1679fd4638dd095a29541f9920fb5c3c0aa27470"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-2-build.command.json",
+      "path": "directory-2-2-build.command.json",
+      "bytes": 697,
+      "sha256": "a746ef858a790d78a8b4f4383bff0d18c74e41761adae281a8aec01620e358c5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-2-build.log",
+      "path": "directory-2-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-2-run.command.json",
+      "path": "directory-2-2-run.command.json",
+      "bytes": 133,
+      "sha256": "5b7969a8ce2d71ff402e9a8fd39f53af0c5e6214865a1c5f1cdbc093210c70d3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-2-run.log",
+      "path": "directory-2-2-run.log",
+      "bytes": 222,
+      "sha256": "b55955db4317fcb0be02ffdc1679fd4638dd095a29541f9920fb5c3c0aa27470"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-8-build.command.json",
+      "path": "directory-2-8-build.command.json",
+      "bytes": 697,
+      "sha256": "7abbc8255458e575ba2b815ebfd1e1b033f0110502a360265a3cbc37b62b67b1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-8-build.log",
+      "path": "directory-2-8-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-8-run.command.json",
+      "path": "directory-2-8-run.command.json",
+      "bytes": 133,
+      "sha256": "6d420eefdbe5f67908819e22fe771f0244415485ca4bf57189c98f5ba5308652"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-8-run.log",
+      "path": "directory-2-8-run.log",
+      "bytes": 222,
+      "sha256": "b55955db4317fcb0be02ffdc1679fd4638dd095a29541f9920fb5c3c0aa27470"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-1-build.command.json",
+      "path": "directory-3-1-build.command.json",
+      "bytes": 697,
+      "sha256": "6b672d32bd4033d8b001008493590f2a02563b1fb0aff51a7c4b94df0a334e9b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-1-build.log",
+      "path": "directory-3-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-1-run.command.json",
+      "path": "directory-3-1-run.command.json",
+      "bytes": 133,
+      "sha256": "949079750e7f9cd576d61b52e51d310273f1cb0e40221925fc0be1c4cca59f60"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-1-run.log",
+      "path": "directory-3-1-run.log",
+      "bytes": 222,
+      "sha256": "517041105c678c2f19270804fefdfe2b400df6ad47fcd438ead5b0581713a190"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-128-build.command.json",
+      "path": "directory-3-128-build.command.json",
+      "bytes": 701,
+      "sha256": "4b31ad84eaff410ce40ab926751b9909275430279eac3fdb86599ef75242d08a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-128-build.log",
+      "path": "directory-3-128-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-128-run.command.json",
+      "path": "directory-3-128-run.command.json",
+      "bytes": 135,
+      "sha256": "c904430757e7fd6a079fc928f67859c5c1f55cc858f25236aab9adf53e586dff"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-128-run.log",
+      "path": "directory-3-128-run.log",
+      "bytes": 222,
+      "sha256": "517041105c678c2f19270804fefdfe2b400df6ad47fcd438ead5b0581713a190"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-2-build.command.json",
+      "path": "directory-3-2-build.command.json",
+      "bytes": 697,
+      "sha256": "66cfa33cee3957570febe63b94fd4295928ea3ef30a838d358a9c69b2b8faf0a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-2-build.log",
+      "path": "directory-3-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-2-run.command.json",
+      "path": "directory-3-2-run.command.json",
+      "bytes": 133,
+      "sha256": "d8f39ff907706852f5049bc950afcc79e32aa083a70793ec09ba27f6f4eceb23"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-2-run.log",
+      "path": "directory-3-2-run.log",
+      "bytes": 222,
+      "sha256": "517041105c678c2f19270804fefdfe2b400df6ad47fcd438ead5b0581713a190"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-8-build.command.json",
+      "path": "directory-3-8-build.command.json",
+      "bytes": 697,
+      "sha256": "7b8c29864e4e74e745944ba32bcdb16b639d020b3f9063104bf4e48cf1e6b8f7"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-8-build.log",
+      "path": "directory-3-8-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-8-run.command.json",
+      "path": "directory-3-8-run.command.json",
+      "bytes": 133,
+      "sha256": "5cd0a76c9b46c9b1bfc1c75023b971d69bbedb96b5bd79b7ec4fc4b759b23b7c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-8-run.log",
+      "path": "directory-3-8-run.log",
+      "bytes": 222,
+      "sha256": "517041105c678c2f19270804fefdfe2b400df6ad47fcd438ead5b0581713a190"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-1-build.command.json",
+      "path": "directory-4-1-build.command.json",
+      "bytes": 697,
+      "sha256": "3aeaf7b8a5e2efeab5b8dbe9468020eb343c1a4c304cecce7c40f15db348ee07"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-1-build.log",
+      "path": "directory-4-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-1-run.command.json",
+      "path": "directory-4-1-run.command.json",
+      "bytes": 133,
+      "sha256": "afd2cb459cfc3190c61e2cf5b6376506fe24621bafcf9820492023e79a06be77"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-1-run.log",
+      "path": "directory-4-1-run.log",
+      "bytes": 222,
+      "sha256": "396e2ef2b7582c2723ebe391a637e1d8e57e95fb0823cdd8ab4caffe10dcfb6f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-128-build.command.json",
+      "path": "directory-4-128-build.command.json",
+      "bytes": 701,
+      "sha256": "71be76e0c4e93221e2723c5cfbb9e73179a7038d3f79234183a9d5235cc2d563"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-128-build.log",
+      "path": "directory-4-128-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-128-run.command.json",
+      "path": "directory-4-128-run.command.json",
+      "bytes": 135,
+      "sha256": "5f5b4a33264612ad40f563c6171993e37400ebf3744af449d039c24e5a6e968d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-128-run.log",
+      "path": "directory-4-128-run.log",
+      "bytes": 222,
+      "sha256": "396e2ef2b7582c2723ebe391a637e1d8e57e95fb0823cdd8ab4caffe10dcfb6f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-2-build.command.json",
+      "path": "directory-4-2-build.command.json",
+      "bytes": 697,
+      "sha256": "87933a3cab2d26dcc15030f78539abb2cf309a1ee26a0ca28560dad6fb89373e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-2-build.log",
+      "path": "directory-4-2-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-2-run.command.json",
+      "path": "directory-4-2-run.command.json",
+      "bytes": 133,
+      "sha256": "e2040b14881364970a42232e821ecbcd17f3683097509d6cb7b23b502c09c304"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-2-run.log",
+      "path": "directory-4-2-run.log",
+      "bytes": 222,
+      "sha256": "396e2ef2b7582c2723ebe391a637e1d8e57e95fb0823cdd8ab4caffe10dcfb6f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-8-build.command.json",
+      "path": "directory-4-8-build.command.json",
+      "bytes": 697,
+      "sha256": "5e669c9595bc2993211a51816ca822c65da9ce2790d1b22b944d411c31973584"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-8-build.log",
+      "path": "directory-4-8-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-8-run.command.json",
+      "path": "directory-4-8-run.command.json",
+      "bytes": 133,
+      "sha256": "4601b059e50d3ac16f6b076f4578dc68dde84d895d30f3d663eb381142e2cf7f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-8-run.log",
+      "path": "directory-4-8-run.log",
+      "bytes": 222,
+      "sha256": "396e2ef2b7582c2723ebe391a637e1d8e57e95fb0823cdd8ab4caffe10dcfb6f"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-1-build.command.json",
+      "path": "four-bank-1-0-1-1-build.command.json",
+      "bytes": 698,
+      "sha256": "61d8e24eb3ab7e6b0f4ea5f28eefb8baaa9d55ce8dd0a09c7194e98308c893f2"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-1-build.log",
+      "path": "four-bank-1-0-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-1-run.command.json",
+      "path": "four-bank-1-0-1-1-run.command.json",
+      "bytes": 137,
+      "sha256": "e847dd99d12078fe35038616bae4aee2361d13710f483fabc5463c9ec56cece6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-1-run.log",
+      "path": "four-bank-1-0-1-1-run.log",
+      "bytes": 222,
+      "sha256": "464fc89efeff700c1d7f7e998c5651eac8ea7705714e9bb8b2fd5880474bcc30"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-42-build.command.json",
+      "path": "four-bank-1-0-1-42-build.command.json",
+      "bytes": 700,
+      "sha256": "6a52741e0d340984101e6402800f483cd1e8040bfa3281aadef424c5381d5f84"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-42-build.log",
+      "path": "four-bank-1-0-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-42-run.command.json",
+      "path": "four-bank-1-0-1-42-run.command.json",
+      "bytes": 138,
+      "sha256": "4fb223eed6d60c02f5f11b94bc06edc43a52bd03f3b53ae809158e6cfd233027"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-42-run.log",
+      "path": "four-bank-1-0-1-42-run.log",
+      "bytes": 223,
+      "sha256": "3ee64e1d7a69190c21073f4560144ab6e66c145aa3345af30200052230d69ee1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-1-build.command.json",
+      "path": "four-bank-1-0-31-1-build.command.json",
+      "bytes": 700,
+      "sha256": "f849fa1d02180b31c55df541f12c472aa60b98feadee2e62a78e9cf6bfe3ff3c"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-1-build.log",
+      "path": "four-bank-1-0-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-1-run.command.json",
+      "path": "four-bank-1-0-31-1-run.command.json",
+      "bytes": 138,
+      "sha256": "1b9607f9d7b901563d7bb44518f018ec10ac6051cb2a5ffb675c1c2ae4de6403"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-1-run.log",
+      "path": "four-bank-1-0-31-1-run.log",
+      "bytes": 225,
+      "sha256": "c183a7277a9e70bf2e4d3a08db6a710fdb5f3d59fcd4f323bd96c22322467a7a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-42-build.command.json",
+      "path": "four-bank-1-0-31-42-build.command.json",
+      "bytes": 702,
+      "sha256": "f56f1db17c60e1fb663fad28e43129c6b1ea544dd73c1a0fcc5638203cb82f6a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-42-build.log",
+      "path": "four-bank-1-0-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-42-run.command.json",
+      "path": "four-bank-1-0-31-42-run.command.json",
+      "bytes": 139,
+      "sha256": "c38cefb2c597f06e19e6d9b9de7d2b592b8e93e16fdc0a49ff96d887d8994db5"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-42-run.log",
+      "path": "four-bank-1-0-31-42-run.log",
+      "bytes": 225,
+      "sha256": "8e147c752dc3656ff2d2e46ac2548509778f52447d7118c80c418cdbe358c28e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-1-build.command.json",
+      "path": "four-bank-1-1-1-1-build.command.json",
+      "bytes": 698,
+      "sha256": "1baf0778a884dfa6ed0acb1833041ee18923647bebbbfbfc99feae185d18162a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-1-build.log",
+      "path": "four-bank-1-1-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-1-run.command.json",
+      "path": "four-bank-1-1-1-1-run.command.json",
+      "bytes": 137,
+      "sha256": "a813a26403445990e72144e5adcee8cfe26fcfec6e4b3a47211dde1d74fefed8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-1-run.log",
+      "path": "four-bank-1-1-1-1-run.log",
+      "bytes": 222,
+      "sha256": "464fc89efeff700c1d7f7e998c5651eac8ea7705714e9bb8b2fd5880474bcc30"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-42-build.command.json",
+      "path": "four-bank-1-1-1-42-build.command.json",
+      "bytes": 700,
+      "sha256": "73bb55e79f1c5e620621cfbdcc38c95e49400afa9b42cc267739cb255e9a48c3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-42-build.log",
+      "path": "four-bank-1-1-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-42-run.command.json",
+      "path": "four-bank-1-1-1-42-run.command.json",
+      "bytes": 138,
+      "sha256": "12281cff0cba677f1cd5d3662ffce3ca2e95d9c81bc444e00fe1812b925dc30a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-42-run.log",
+      "path": "four-bank-1-1-1-42-run.log",
+      "bytes": 223,
+      "sha256": "3ee64e1d7a69190c21073f4560144ab6e66c145aa3345af30200052230d69ee1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-1-build.command.json",
+      "path": "four-bank-1-1-31-1-build.command.json",
+      "bytes": 700,
+      "sha256": "13bb6b45ec5ea5a545f9ba7b469bf1907d303dc5b123f3f439c27383bbe62761"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-1-build.log",
+      "path": "four-bank-1-1-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-1-run.command.json",
+      "path": "four-bank-1-1-31-1-run.command.json",
+      "bytes": 138,
+      "sha256": "7d1013565e87e74554762139965da7ba6a2d0cd2c5bf668aac0bf1ff41fed5a1"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-1-run.log",
+      "path": "four-bank-1-1-31-1-run.log",
+      "bytes": 225,
+      "sha256": "c183a7277a9e70bf2e4d3a08db6a710fdb5f3d59fcd4f323bd96c22322467a7a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-42-build.command.json",
+      "path": "four-bank-1-1-31-42-build.command.json",
+      "bytes": 702,
+      "sha256": "ddb433519c76afa94d63b4abd03523719ad5ff6f054d0419298330617275a3dd"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-42-build.log",
+      "path": "four-bank-1-1-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-42-run.command.json",
+      "path": "four-bank-1-1-31-42-run.command.json",
+      "bytes": 139,
+      "sha256": "282c9c60c908d933e7d2f30ded134050b72dd76fabf819a440b109ee2cf1b419"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-42-run.log",
+      "path": "four-bank-1-1-31-42-run.log",
+      "bytes": 225,
+      "sha256": "8e147c752dc3656ff2d2e46ac2548509778f52447d7118c80c418cdbe358c28e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-1-build.command.json",
+      "path": "four-bank-2-0-1-1-build.command.json",
+      "bytes": 698,
+      "sha256": "ae387d33603f1232d8f3a35d0bbd4779da066cd7a9db0f09ce6c4c20c2450710"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-1-build.log",
+      "path": "four-bank-2-0-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-1-run.command.json",
+      "path": "four-bank-2-0-1-1-run.command.json",
+      "bytes": 137,
+      "sha256": "985d3fd7fde813f1313efc88e44f2032191abfa41d0a820a117ffa5939a57199"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-1-run.log",
+      "path": "four-bank-2-0-1-1-run.log",
+      "bytes": 222,
+      "sha256": "245a8987e451446f4c51e80e6cbe6521c758db9d32c9a9d8535924d2c7bcc69b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-42-build.command.json",
+      "path": "four-bank-2-0-1-42-build.command.json",
+      "bytes": 700,
+      "sha256": "01791658324043f8ca26403f76146c1d405a59e012bf47c05a7a4d12a7d5594b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-42-build.log",
+      "path": "four-bank-2-0-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-42-run.command.json",
+      "path": "four-bank-2-0-1-42-run.command.json",
+      "bytes": 138,
+      "sha256": "acc588f99e16720f22af11b8aae7d6de0d04ef9c2163f550cfc7f946c5d68052"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-42-run.log",
+      "path": "four-bank-2-0-1-42-run.log",
+      "bytes": 223,
+      "sha256": "3ccfc37dd379141b8cf87d0daeef787b70a99bd21a6ee1ba99a079b09548c911"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-1-build.command.json",
+      "path": "four-bank-2-0-31-1-build.command.json",
+      "bytes": 700,
+      "sha256": "14e043dd51d1c742b0559b5cf7792c4a95aacd2626e3464637a8435bf0e6d3e8"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-1-build.log",
+      "path": "four-bank-2-0-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-1-run.command.json",
+      "path": "four-bank-2-0-31-1-run.command.json",
+      "bytes": 138,
+      "sha256": "814cc32ce39180af4fee6213df39b5a1d4fc079e8a82d4d60b5b5948b198fbad"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-1-run.log",
+      "path": "four-bank-2-0-31-1-run.log",
+      "bytes": 225,
+      "sha256": "11d3fb723d4df6edf30b2416416c8fa7d3d21cac0f2438c067bc5b39e847f0a6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-42-build.command.json",
+      "path": "four-bank-2-0-31-42-build.command.json",
+      "bytes": 702,
+      "sha256": "4770f969bafb3f3fae20b32f88b69c42c9fc0ec1dac5e674213094b7ef14b37d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-42-build.log",
+      "path": "four-bank-2-0-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-42-run.command.json",
+      "path": "four-bank-2-0-31-42-run.command.json",
+      "bytes": 139,
+      "sha256": "4164d671f27e5e966decce39083f179500cc5b5e13aa624932a0c2ca0da94c52"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-42-run.log",
+      "path": "four-bank-2-0-31-42-run.log",
+      "bytes": 225,
+      "sha256": "f90433f8fd5997b305276703e18e4c1bb536ef95e1324dd60e127a54d8b80dbb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-1-build.command.json",
+      "path": "four-bank-2-1-1-1-build.command.json",
+      "bytes": 698,
+      "sha256": "cdad1c161f3b029fb2c731ff48eb760bbde3bed5d31e3470e37d241ce139b01b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-1-build.log",
+      "path": "four-bank-2-1-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-1-run.command.json",
+      "path": "four-bank-2-1-1-1-run.command.json",
+      "bytes": 137,
+      "sha256": "17c44f0dc14afe35567c91cac2d25047e9b9ff893d9642739df8181cc22e9338"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-1-run.log",
+      "path": "four-bank-2-1-1-1-run.log",
+      "bytes": 222,
+      "sha256": "245a8987e451446f4c51e80e6cbe6521c758db9d32c9a9d8535924d2c7bcc69b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-42-build.command.json",
+      "path": "four-bank-2-1-1-42-build.command.json",
+      "bytes": 700,
+      "sha256": "4ac8028b593dcdc3c8984f22a7c14301468375e986ccb648ad7593e6ed751d8d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-42-build.log",
+      "path": "four-bank-2-1-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-42-run.command.json",
+      "path": "four-bank-2-1-1-42-run.command.json",
+      "bytes": 138,
+      "sha256": "7af787abe40cdbdf94af5877388cf7654f1ae5cdb8c6136305f4c45cc77cd812"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-42-run.log",
+      "path": "four-bank-2-1-1-42-run.log",
+      "bytes": 223,
+      "sha256": "3ccfc37dd379141b8cf87d0daeef787b70a99bd21a6ee1ba99a079b09548c911"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-1-build.command.json",
+      "path": "four-bank-2-1-31-1-build.command.json",
+      "bytes": 700,
+      "sha256": "bb6a9f332d8f4ff98f7f7f0ca278425f71742be4f2a48bf68e6abe161469e474"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-1-build.log",
+      "path": "four-bank-2-1-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-1-run.command.json",
+      "path": "four-bank-2-1-31-1-run.command.json",
+      "bytes": 138,
+      "sha256": "3fc3e2d909931ac7d2ceb742671376826325f587ab69dbc729b6feff00807681"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-1-run.log",
+      "path": "four-bank-2-1-31-1-run.log",
+      "bytes": 225,
+      "sha256": "11d3fb723d4df6edf30b2416416c8fa7d3d21cac0f2438c067bc5b39e847f0a6"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-42-build.command.json",
+      "path": "four-bank-2-1-31-42-build.command.json",
+      "bytes": 702,
+      "sha256": "5a6f731abe22c8f43491efea072f12fdc671512d8cccdf84606f285e6cacca99"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-42-build.log",
+      "path": "four-bank-2-1-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-42-run.command.json",
+      "path": "four-bank-2-1-31-42-run.command.json",
+      "bytes": 139,
+      "sha256": "54b8f473c9c6875f1c44778a239d214a37d5230463123ff629b9db90247cc538"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-42-run.log",
+      "path": "four-bank-2-1-31-42-run.log",
+      "bytes": 225,
+      "sha256": "f90433f8fd5997b305276703e18e4c1bb536ef95e1324dd60e127a54d8b80dbb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-1-build.command.json",
+      "path": "four-bank-4-0-1-1-build.command.json",
+      "bytes": 698,
+      "sha256": "d44a5c4e6b0bd11847432745657e125db4104adec4485275a37317e6e7c1b4bb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-1-build.log",
+      "path": "four-bank-4-0-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-1-run.command.json",
+      "path": "four-bank-4-0-1-1-run.command.json",
+      "bytes": 137,
+      "sha256": "f20a11e92e6550239f7064b05460f44b3590c2d89d8bb2566eec5959f31e0683"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-1-run.log",
+      "path": "four-bank-4-0-1-1-run.log",
+      "bytes": 222,
+      "sha256": "59285e25233cf1d5fc1eed15e000ae6443e042a4f911106294adaefb0cdf8997"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-42-build.command.json",
+      "path": "four-bank-4-0-1-42-build.command.json",
+      "bytes": 700,
+      "sha256": "f67aacae4c8b850d43c3ef23f9c8cc4a9d6223b1b4eb1e3ddefd110de3a8d486"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-42-build.log",
+      "path": "four-bank-4-0-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-42-run.command.json",
+      "path": "four-bank-4-0-1-42-run.command.json",
+      "bytes": 138,
+      "sha256": "94c390551edd0717963911ececc40cb0a0d653791282c8db2956fc62c9b15c2b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-42-run.log",
+      "path": "four-bank-4-0-1-42-run.log",
+      "bytes": 221,
+      "sha256": "22d8711f6184fb03edf0e7ce6acc68b94c6a3eaa3221ecb4b3d4a72d8dec5d07"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-1-build.command.json",
+      "path": "four-bank-4-0-31-1-build.command.json",
+      "bytes": 700,
+      "sha256": "53a2b3f8935e5c04fd059579c994dd457695f75798af35ab873d5aaab326e667"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-1-build.log",
+      "path": "four-bank-4-0-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-1-run.command.json",
+      "path": "four-bank-4-0-31-1-run.command.json",
+      "bytes": 138,
+      "sha256": "0a29e85d160dae48ebbe40e5c4949aa789a8ff741f3dec1573b057ff56b660e9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-1-run.log",
+      "path": "four-bank-4-0-31-1-run.log",
+      "bytes": 224,
+      "sha256": "6ee4a7411f84360133e517741af6999823985fa17e735ec096dbf9b75b0684eb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-42-build.command.json",
+      "path": "four-bank-4-0-31-42-build.command.json",
+      "bytes": 702,
+      "sha256": "2265704ffbd85c8a72f967c6609930284bbefa08c950008d4e011d411da8f3c0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-42-build.log",
+      "path": "four-bank-4-0-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-42-run.command.json",
+      "path": "four-bank-4-0-31-42-run.command.json",
+      "bytes": 139,
+      "sha256": "9e8a36d58f3cd35d997425e0a458e2927c26a63264ab3d544e1ccdc3399178bc"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-42-run.log",
+      "path": "four-bank-4-0-31-42-run.log",
+      "bytes": 225,
+      "sha256": "fadf12bea2fc37e28d21308214172e72b9d643a8215a6526315828761c706b79"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-1-build.command.json",
+      "path": "four-bank-4-1-1-1-build.command.json",
+      "bytes": 698,
+      "sha256": "d053d2a73b355094d4189f4ac8ac5098ef26cbb7dfb353d90913eacf438fc448"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-1-build.log",
+      "path": "four-bank-4-1-1-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-1-run.command.json",
+      "path": "four-bank-4-1-1-1-run.command.json",
+      "bytes": 137,
+      "sha256": "1c199a214a37e1b6ad2c1e1ae0d0459aae66a2235d02c6747c8b8ff9107dc69d"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-1-run.log",
+      "path": "four-bank-4-1-1-1-run.log",
+      "bytes": 222,
+      "sha256": "59285e25233cf1d5fc1eed15e000ae6443e042a4f911106294adaefb0cdf8997"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-42-build.command.json",
+      "path": "four-bank-4-1-1-42-build.command.json",
+      "bytes": 700,
+      "sha256": "796329590ea4aabe1863e04ca75de668a621ada500b52afe08cf7fdcf65b2162"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-42-build.log",
+      "path": "four-bank-4-1-1-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-42-run.command.json",
+      "path": "four-bank-4-1-1-42-run.command.json",
+      "bytes": 138,
+      "sha256": "8adddd3f2d4e5eebb4af47fea751f71a78bc62729330794ed8806e9f3540d734"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-42-run.log",
+      "path": "four-bank-4-1-1-42-run.log",
+      "bytes": 221,
+      "sha256": "22d8711f6184fb03edf0e7ce6acc68b94c6a3eaa3221ecb4b3d4a72d8dec5d07"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-1-build.command.json",
+      "path": "four-bank-4-1-31-1-build.command.json",
+      "bytes": 700,
+      "sha256": "7ae6d21c438c9b5bb0b4e57e6b751b8535def0538808bf4d83500aff1cd431a9"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-1-build.log",
+      "path": "four-bank-4-1-31-1-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-1-run.command.json",
+      "path": "four-bank-4-1-31-1-run.command.json",
+      "bytes": 138,
+      "sha256": "7601c6fe8c418247130b6c8e5182d1e46c56880ea9cbda64b2109d0637b25f23"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-1-run.log",
+      "path": "four-bank-4-1-31-1-run.log",
+      "bytes": 224,
+      "sha256": "6ee4a7411f84360133e517741af6999823985fa17e735ec096dbf9b75b0684eb"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-42-build.command.json",
+      "path": "four-bank-4-1-31-42-build.command.json",
+      "bytes": 702,
+      "sha256": "ecf91f76c254c4fde26702de5d245899e6c2ed3da07e90b39c7e69ffda85abdf"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-42-build.log",
+      "path": "four-bank-4-1-31-42-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-42-run.command.json",
+      "path": "four-bank-4-1-31-42-run.command.json",
+      "bytes": 139,
+      "sha256": "ad0278aad3f63ad04be8d0390c8994586df2566f6c88f02f16493a821fe0012e"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-42-run.log",
+      "path": "four-bank-4-1-31-42-run.log",
+      "bytes": 225,
+      "sha256": "fadf12bea2fc37e28d21308214172e72b9d643a8215a6526315828761c706b79"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/lost_bank_cache.v",
+      "path": "lost_bank_cache.v",
+      "bytes": 61221,
+      "sha256": "2e33c7fe8f1df8b6bfd1c5df9fa905e54625710088e872c829cbeaa491e291e4"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-bridge-id-build.command.json",
+      "path": "reject-lost-bridge-id-build.command.json",
+      "bytes": 375,
+      "sha256": "b1fa91bb7fae19510b1e96eff650b18f4486a03aadd0d509b3f617b889df47f0"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-bridge-id-build.log",
+      "path": "reject-lost-bridge-id-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-bridge-id-run.command.json",
+      "path": "reject-lost-bridge-id-run.command.json",
+      "bytes": 141,
+      "sha256": "16132d81a1685291717bfb73880e817742bb92fa2b5ab9db5ce20c57578d9b16"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-bridge-id-run.log",
+      "path": "reject-lost-bridge-id-run.log",
+      "bytes": 190,
+      "sha256": "a3433650859034fd6c11df5a730c0c4a6048c28f1aa31df54e220dd7e9f0122b"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-read-bank-build.command.json",
+      "path": "reject-lost-read-bank-build.command.json",
+      "bytes": 452,
+      "sha256": "36b81ddb839482f5f83bc85ba8248838633284f09be06f7221e9b64ad006a4ab"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-read-bank-build.log",
+      "path": "reject-lost-read-bank-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-read-bank-run.command.json",
+      "path": "reject-lost-read-bank-run.command.json",
+      "bytes": 141,
+      "sha256": "26a1172933018fc6ef6f81789411cc2c81a7406b5bccf6f8e34452d6857541e3"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-read-bank-run.log",
+      "path": "reject-lost-read-bank-run.log",
+      "bytes": 165,
+      "sha256": "8e2d49793d726975fd48b8c672d27dd55b5ddf945191682c6b59b5b236f7bd35"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-unowned-memory-id-build.command.json",
+      "path": "reject-unowned-memory-id-build.command.json",
+      "bytes": 500,
+      "sha256": "b71e9c1d2de4c63bc3ab645abe4d726956a8908f650950a93a9a6f99a317f625"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-unowned-memory-id-build.log",
+      "path": "reject-unowned-memory-id-build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-unowned-memory-id-run.command.json",
+      "path": "reject-unowned-memory-id-run.command.json",
+      "bytes": 144,
+      "sha256": "27cfc7ff4ca82657300de5b75c65ded4141d68959d2ed0a3c376e4207b44ce05"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-unowned-memory-id-run.log",
+      "path": "reject-unowned-memory-id-run.log",
+      "bytes": 177,
+      "sha256": "0f50e050652e5634ef714e4365bf10d195a41bf2fa2e757ba0496d729d61e33a"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/results.json",
+      "path": "results.json",
+      "bytes": 90969,
+      "sha256": "6ca7db658de107f7c9432bb39cbc6651dcc99e9f8ccfedfddfbe7260e3734567"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/untagged_bridge.v",
+      "path": "untagged_bridge.v",
+      "bytes": 31187,
+      "sha256": "580d6aa24dff76f9f4de7b0f8c0c30ff083db55e5c627d4f05debe0cf5195007"
+    }
+  ],
+  "external_references": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1",
+      "path": "bridge-1",
+      "bytes": 173023,
+      "sha256": "4272294e6b90ab6cf87fe08269157c16b7ed513342c46fb6dce10e69a5cd4f76",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-101",
+      "path": "bridge-101",
+      "bytes": 173025,
+      "sha256": "0f7d3999c5717999d55ec5984bd589ff670f8d1ea86874307c67aa02e10263d4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1234567",
+      "path": "bridge-1234567",
+      "bytes": 173029,
+      "sha256": "a9ec37285f3c161dd542041d29cd581949931c03f35ecc5d42db1152c427ec5e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-1729",
+      "path": "bridge-1729",
+      "bytes": 173026,
+      "sha256": "62f66faf1b6eaa3ee747ae46c01ed3ca16bc00bb4506d38ec069049dc8502a71",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-2",
+      "path": "bridge-2",
+      "bytes": 173023,
+      "sha256": "9d58eba45fecd35423f9f043d21527f14688ffa0d7083e6dbe07175274d5d873",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-42",
+      "path": "bridge-42",
+      "bytes": 173024,
+      "sha256": "253a001f5b214fbe57246af1537618be62f77c422fd51eb004cd4aee0c605155",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-65537",
+      "path": "bridge-65537",
+      "bytes": 173027,
+      "sha256": "090a3d1c65c74520497c3c62ad21c99cee15e3bb35e637b4669b7707ebf1573e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/bridge-7",
+      "path": "bridge-7",
+      "bytes": 173023,
+      "sha256": "af15d8206bfbf0152cb392632e697f6573ea0fde1d0b99e7135c1d1dd24f23e8",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-1",
+      "path": "cache-1-0-1-1",
+      "bytes": 279365,
+      "sha256": "b4265da6915e50b832890949104250ffa36a9b509838cc2dfd7eda6456a6deca",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-2",
+      "path": "cache-1-0-1-2",
+      "bytes": 279364,
+      "sha256": "f39d5f99d76a8ad5e80d4eaf5d94d3da92230568e3f4af9049e14e5a89f079f7",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-1-42",
+      "path": "cache-1-0-1-42",
+      "bytes": 279365,
+      "sha256": "fc47c053ced4bb944d9ca891aa48d66331e4e302dc1a872d9c586c127ed6af82",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-1",
+      "path": "cache-1-0-31-1",
+      "bytes": 279366,
+      "sha256": "59c784afe360adad6b974609e6e467fb228d19409ce14803e1be0b35b1f8a291",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-2",
+      "path": "cache-1-0-31-2",
+      "bytes": 279366,
+      "sha256": "6efe585db8d0e0da48bff13270e6f8d2d73dc658e02cf8fa8d591286b818f7a9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-31-42",
+      "path": "cache-1-0-31-42",
+      "bytes": 279367,
+      "sha256": "de756142f5734392ffa7689c61978c7db39e8a3b628390ede4c49da80e1c7eaa",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-1",
+      "path": "cache-1-0-7-1",
+      "bytes": 279365,
+      "sha256": "0624b2bc8ebb6198c47d76a5143d2d66e5ea83aaa252c6e264c44b56491f7b65",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-2",
+      "path": "cache-1-0-7-2",
+      "bytes": 279364,
+      "sha256": "2a31af307a2b287495d86fda0f40f5915c65d73948942a38840ffdec7133e416",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-0-7-42",
+      "path": "cache-1-0-7-42",
+      "bytes": 279365,
+      "sha256": "8842e214dacd6b6189af9641738d79c045d075e5738b7bd03d64a6a9e72bca39",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-1",
+      "path": "cache-1-1-1-1",
+      "bytes": 282265,
+      "sha256": "7013d02e9703f5922f74d4c7a70d8efd116d8b9511153d8d4ac301aba9e1f833",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-2",
+      "path": "cache-1-1-1-2",
+      "bytes": 282264,
+      "sha256": "07085d93c06410f2be30d6f8bc74ed1ce5b672de123e4cf0ff0ec9c6e4055ea3",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-1-42",
+      "path": "cache-1-1-1-42",
+      "bytes": 282265,
+      "sha256": "c660339025590dd1d003b23200a4983dfcf23fc837d51ebf9e2688bb986bdeb7",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-1",
+      "path": "cache-1-1-31-1",
+      "bytes": 282266,
+      "sha256": "a2c93f86ff09ce79e6bf5a32241dacf3deaa4c0b7ee57ebc4fe3a772467bc967",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-2",
+      "path": "cache-1-1-31-2",
+      "bytes": 282266,
+      "sha256": "c2f1015a2da5a44003d4abe334200a33237ba2a8d3a7ffeccd3ac6f8b79d8bed",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-31-42",
+      "path": "cache-1-1-31-42",
+      "bytes": 282267,
+      "sha256": "b59001e7a58485ecd42a2ff347a9ffedec9558f6bee2e7b34550e2352dc78921",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-1",
+      "path": "cache-1-1-7-1",
+      "bytes": 282265,
+      "sha256": "f70c2508daa1747e9e864d0c705a31d610d4a883a618053974a233ed297a58ae",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-2",
+      "path": "cache-1-1-7-2",
+      "bytes": 282264,
+      "sha256": "44faf3a36fc186e431df76c6e647181e65c2ae4fc166bd11871fcfa7637591f0",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-1-1-7-42",
+      "path": "cache-1-1-7-42",
+      "bytes": 282265,
+      "sha256": "df4ae2612af1a68938a06f501d3ef49aa61a5b759c4e0e888e1dc6d0c2ce7d8b",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-1",
+      "path": "cache-2-0-1-1",
+      "bytes": 304795,
+      "sha256": "1cd9ca48a5f28d02dae41cc3da4acd1f8ae324e3376a264f752c860740290d2a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-2",
+      "path": "cache-2-0-1-2",
+      "bytes": 304794,
+      "sha256": "9ad8ea0241b86dc4be8d0f554953d3f60ae30a02d9fe622c541d4c635f6dd94e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-1-42",
+      "path": "cache-2-0-1-42",
+      "bytes": 304795,
+      "sha256": "5c3951746c20167ef62960bacd8cdce7d45369c18f63fdaa5e390f4cb62d8921",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-1",
+      "path": "cache-2-0-31-1",
+      "bytes": 304796,
+      "sha256": "74ab4b4a04c07dda274cec8d0dca77ae391b6277638d3c22de151a7340eb6940",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-2",
+      "path": "cache-2-0-31-2",
+      "bytes": 304796,
+      "sha256": "0a1bd5dbdceeee6fc297847c36c4d8d4c5277e6c3da78ec5b73381cbcaddff48",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-31-42",
+      "path": "cache-2-0-31-42",
+      "bytes": 304797,
+      "sha256": "506d4faefc43477a93bcaf8f7eb87f6ff44c097dac53cedcc9c081a6b9f845d1",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-1",
+      "path": "cache-2-0-7-1",
+      "bytes": 304795,
+      "sha256": "6cd8ec26b390d9cefa2b5d14cf25ba1b78f94b896173534657726641fe80ba07",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-2",
+      "path": "cache-2-0-7-2",
+      "bytes": 304794,
+      "sha256": "2e7033aae5251041df543cf6ed5e19a0c6d32c0f627d002bb77e50a4a2d4701a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-0-7-42",
+      "path": "cache-2-0-7-42",
+      "bytes": 304795,
+      "sha256": "d8990decc6e40de8bfec3eaadd9df12ff5c40c7602a4c90c3eb564b72c1eceae",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-1",
+      "path": "cache-2-1-1-1",
+      "bytes": 307702,
+      "sha256": "e253aa81e9b8fa28e67b4111b89618a1fe5af5ff43e28017c70115d35b7478aa",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-2",
+      "path": "cache-2-1-1-2",
+      "bytes": 307701,
+      "sha256": "155c50506a433970d63f65f540cc5d1512172e4d494c360391922581ac1d8448",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-1-42",
+      "path": "cache-2-1-1-42",
+      "bytes": 307702,
+      "sha256": "aad2793c7b2e34c79110e3b09b72c0d41077e759c7883006bd194ba03f3dd85c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-1",
+      "path": "cache-2-1-31-1",
+      "bytes": 307703,
+      "sha256": "1828876af5379c66df5a854bf2fa6f2cb86cdfbb94dcd341894eaa20ef5dfeba",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-2",
+      "path": "cache-2-1-31-2",
+      "bytes": 307703,
+      "sha256": "c69ad7f239c1b97711a002e6bd241772c82fb36499f537bc227ca180a6d66960",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-31-42",
+      "path": "cache-2-1-31-42",
+      "bytes": 307704,
+      "sha256": "0fc7e61d8c7b6f55f2fa0fcc62823709692b1270495e876b4a761c538fe488a8",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-1",
+      "path": "cache-2-1-7-1",
+      "bytes": 307702,
+      "sha256": "b37662affa0152bd0b532b519b61e1f10b3687dc020de76ceac3578403bec2b8",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-2",
+      "path": "cache-2-1-7-2",
+      "bytes": 307701,
+      "sha256": "ae8a03ff67289b4104d82c80e85a5eea509fcb883fe63cedc5dba316f39de129",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-2-1-7-42",
+      "path": "cache-2-1-7-42",
+      "bytes": 307702,
+      "sha256": "d6e4df1bf34e80027bb4c7b9e38865f0bc9b89892b58ca1dbaeabc0dcf5070b4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-1",
+      "path": "cache-3-0-1-1",
+      "bytes": 330219,
+      "sha256": "0db74e2f2835da173bc8b5868c39c6fc8ff70bc5ecbfdac2c1691e7815766d6a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-2",
+      "path": "cache-3-0-1-2",
+      "bytes": 330218,
+      "sha256": "b83cec55466845ce9f38805a7c019eb87dec7b23fe0bad11f647d2929dcf42f2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-1-42",
+      "path": "cache-3-0-1-42",
+      "bytes": 330219,
+      "sha256": "d15a7bb3c724f46ffdc670d625229a90ff8553ed39a4dd10ae5608f455a0ac8c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-1",
+      "path": "cache-3-0-31-1",
+      "bytes": 330220,
+      "sha256": "5a848d696c87430f5edf8985aab7df9d8f9ecf7214af57c8d571b139ed396d8f",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-2",
+      "path": "cache-3-0-31-2",
+      "bytes": 330220,
+      "sha256": "48d1f7fd2007694db0632bfe2ceb2ff5c176390fe70b9c187699388a30842d1a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-31-42",
+      "path": "cache-3-0-31-42",
+      "bytes": 330221,
+      "sha256": "86598996b6279bda8bb7d15a3d35744c3af8d908096fb8746c554bd2ebb0da2e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-1",
+      "path": "cache-3-0-7-1",
+      "bytes": 330219,
+      "sha256": "af5333322921804ff687e811d76a08e8ff7403f50cafeda745146147c512c087",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-2",
+      "path": "cache-3-0-7-2",
+      "bytes": 330218,
+      "sha256": "e32bda40241213fd2d02b80e9373cf30a15196bbdc8d66651e5f3a9d4c9f7695",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-0-7-42",
+      "path": "cache-3-0-7-42",
+      "bytes": 330219,
+      "sha256": "b19313bfb32a1722cdce985a728ce2da4f4f4c6b618d0eaa35ddd6d1b3726caf",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-1",
+      "path": "cache-3-1-1-1",
+      "bytes": 333128,
+      "sha256": "1c5e6039b4c02c6b3f3cb26761b162bb8c5ccda8eeee10abb3915ec28ff24f7a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-2",
+      "path": "cache-3-1-1-2",
+      "bytes": 333127,
+      "sha256": "8a53baa4df55b07c3e153b10fd91672365259dc3f553f022c3763a545609484b",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-1-42",
+      "path": "cache-3-1-1-42",
+      "bytes": 333128,
+      "sha256": "3a538fc9bee55425e52144829d9fb640a6632940ca93a10c73f95add5f89734b",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-1",
+      "path": "cache-3-1-31-1",
+      "bytes": 333129,
+      "sha256": "0f39f00a7bf02935b892be7ec99d15df7b1f22f5ecfcf934c7111c246f023d7e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-2",
+      "path": "cache-3-1-31-2",
+      "bytes": 333129,
+      "sha256": "9d39a69db1ba520582e56e48a28e74860b246e9c9377faa79a4ea51640642cf9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-31-42",
+      "path": "cache-3-1-31-42",
+      "bytes": 333130,
+      "sha256": "82c4b398cebd1f20034dd428a3c9f46644f401d29cf84256ed13ed3e2c0271b6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-1",
+      "path": "cache-3-1-7-1",
+      "bytes": 333128,
+      "sha256": "835ac5359066edaa06b05755548588eed65f6a8e90c05819951cacfb15f16624",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-2",
+      "path": "cache-3-1-7-2",
+      "bytes": 333127,
+      "sha256": "76dd9696cb622a01b14ff47e51b3e0de0ace3aa7df6e64c1c080311f315d1708",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-3-1-7-42",
+      "path": "cache-3-1-7-42",
+      "bytes": 333128,
+      "sha256": "97452a13723a86d5a3b8c67e9e23110a3b7049701378269e303a19d4fe22b7a1",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-1",
+      "path": "cache-4-0-1-1",
+      "bytes": 355650,
+      "sha256": "3ba20473e388fa0931c1d422bd46430cdb7564ede49800377f9b41941ed4f5d7",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-2",
+      "path": "cache-4-0-1-2",
+      "bytes": 355649,
+      "sha256": "906a29622ce98c67bc104762c5aa9ab0a1f5354f58d464fcea2d7ed74b54f491",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-1-42",
+      "path": "cache-4-0-1-42",
+      "bytes": 355650,
+      "sha256": "9fef8ed1db22fa7f0d4ba743e7cc569b7aa5f4b24989a718ff8783e52f69184a",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-1",
+      "path": "cache-4-0-31-1",
+      "bytes": 355651,
+      "sha256": "c7cf6d5466e4f2a0d356f02464a1025a48452cd1aaf05f3227e10da626496d53",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-2",
+      "path": "cache-4-0-31-2",
+      "bytes": 355651,
+      "sha256": "9bfc76a12c9a40d0a6d589e333ca94d5d9e9f8d3430bb7093d3bf212480b4425",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-31-42",
+      "path": "cache-4-0-31-42",
+      "bytes": 355652,
+      "sha256": "2fcf658ba39451b32d292201c88d19544b95b4dc06e94f05edad2889552b3775",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-1",
+      "path": "cache-4-0-7-1",
+      "bytes": 355650,
+      "sha256": "d85c329509c9757b87724558ccab695af73156a86ac83706952687e1be7df59f",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-2",
+      "path": "cache-4-0-7-2",
+      "bytes": 355649,
+      "sha256": "f922dacd4f6efd8e1af11dad53dce3f8472e2f8fb4ab9ac5c6d2bc18946e4727",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-0-7-42",
+      "path": "cache-4-0-7-42",
+      "bytes": 355650,
+      "sha256": "f49a04b916b257f4de24952fc2a52748f40565729b4e3ecbec38f50de4c2ad84",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-1",
+      "path": "cache-4-1-1-1",
+      "bytes": 358562,
+      "sha256": "711d19a649295563bf5652503ccb8242ef37b7207f57fa4a9342802a07f3bbd1",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-2",
+      "path": "cache-4-1-1-2",
+      "bytes": 358561,
+      "sha256": "d65ba66a2a0b91e3f21d8e2beeba3f12a1b346edde35ef2538c45747a174c0f0",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-1-42",
+      "path": "cache-4-1-1-42",
+      "bytes": 358562,
+      "sha256": "15c298b9d6eeba2e8f0963cab5b13c7166e1348a0c3020ec3e0e11ffb9af9930",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-1",
+      "path": "cache-4-1-31-1",
+      "bytes": 358563,
+      "sha256": "5268bd29e525e2d96bdf0347ae15ffeb330be7d46cea1784fe5d65be158647c1",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-2",
+      "path": "cache-4-1-31-2",
+      "bytes": 358563,
+      "sha256": "8024f18e1e7209deb28909bfc6e8e20d57e1aff11ed0c571c57f80e815501dab",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-31-42",
+      "path": "cache-4-1-31-42",
+      "bytes": 358564,
+      "sha256": "f6ccc7361875e552ccc954b9d8677ebfee8c018dd85ae193be0209963421dad6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-1",
+      "path": "cache-4-1-7-1",
+      "bytes": 358562,
+      "sha256": "eb5025c41534bbe4cc748f8582f9a4a7111b22d6a8566577febaba2c132b12b2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-2",
+      "path": "cache-4-1-7-2",
+      "bytes": 358561,
+      "sha256": "f774e0635c551384510a0d0ef489a24b370145a6b5d084b149ddb619894a4347",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/cache-4-1-7-42",
+      "path": "cache-4-1-7-42",
+      "bytes": 358562,
+      "sha256": "7a185ae47b89aed5ea70797cae47b1d58549c6d9f43d120f5646235964edb1bb",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-1",
+      "path": "directory-1-1",
+      "bytes": 282070,
+      "sha256": "a3af5335d881f88c94086521f78802991fd7228b2248da5b63ad673cfea0f6c7",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-128",
+      "path": "directory-1-128",
+      "bytes": 282838,
+      "sha256": "6fce330ff8352131a4ea4041c26264b5d745d86a024d8b50233b189609c08d5f",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-2",
+      "path": "directory-1-2",
+      "bytes": 282549,
+      "sha256": "2f07ebc35d08af090648f7b31eeac500bd39c8e266c7635661fda192e55331d0",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-1-8",
+      "path": "directory-1-8",
+      "bytes": 282838,
+      "sha256": "f66cf96ae7bb21bb18aaaffe2278e0c5f23b0e00a3f0d34043bb22092eff1e69",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-1",
+      "path": "directory-2-1",
+      "bytes": 307716,
+      "sha256": "e080bd880683658119b9a0c13847b7978ba7cb1a93e510ec657c436d6645f11d",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-128",
+      "path": "directory-2-128",
+      "bytes": 308851,
+      "sha256": "7d86563820a62f616b82305bd5047b7a1cc7a8b671cd83edd9c91fa2abf588aa",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-2",
+      "path": "directory-2-2",
+      "bytes": 308273,
+      "sha256": "23a62aa7be6f17eb7344e54f498f28fb7376d0ae19d907d4746794be65e38710",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-2-8",
+      "path": "directory-2-8",
+      "bytes": 308851,
+      "sha256": "0b47306045c23d044a152989c25977b735783756d9ddcee607d39e0a9fa5f269",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-1",
+      "path": "directory-3-1",
+      "bytes": 333266,
+      "sha256": "2e5b0122faf2f9f264844b4e8ba7fc077388698986aa585875261345a750b97c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-128",
+      "path": "directory-3-128",
+      "bytes": 334883,
+      "sha256": "e267ff6886056828498fb2bd917886adb161413649e79fd7813adf58b2a789da",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-2",
+      "path": "directory-3-2",
+      "bytes": 333992,
+      "sha256": "ff03ba1d9889df6d909c6c163275cbd1c1004c3c065e6e2ae4706053a993b3d6",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-3-8",
+      "path": "directory-3-8",
+      "bytes": 334883,
+      "sha256": "0d197537927eebe4dc4a4ef3a4f787a9d3e48f3f99e702eb3f7bca8d4acf11f5",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-1",
+      "path": "directory-4-1",
+      "bytes": 358866,
+      "sha256": "8dc123174f37165f5146fcac54ea408605cbb12b281c5a3fb327e015d23020b7",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-128",
+      "path": "directory-4-128",
+      "bytes": 360915,
+      "sha256": "86367d49b617c12ec3be36fba6e2e0fdce9aa51362cab5bcf275938886b08ef9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-2",
+      "path": "directory-4-2",
+      "bytes": 359711,
+      "sha256": "1d605ceb8f2e32a57e7387ca75d40554b301107efb30f1d829eee4a915d615aa",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/directory-4-8",
+      "path": "directory-4-8",
+      "bytes": 360915,
+      "sha256": "90983ee7096a64679034f9ed9a4834cc2d7d7f7adb131c93150bba18870e76f1",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-1",
+      "path": "four-bank-1-0-1-1",
+      "bytes": 298767,
+      "sha256": "f5852eb8086156882271acecbca10f37e4a4aafb58182cba3f68b24e3aa73ff9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-1-42",
+      "path": "four-bank-1-0-1-42",
+      "bytes": 298767,
+      "sha256": "cab49b4474e18f509d6b6d46b7e53a7516b6896ef476a7fa6951c30278205b34",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-1",
+      "path": "four-bank-1-0-31-1",
+      "bytes": 298768,
+      "sha256": "02872350aef3c2e505dbcf680f1fe510e1efd4f03fefce5849e05bc2663b09e2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-0-31-42",
+      "path": "four-bank-1-0-31-42",
+      "bytes": 298769,
+      "sha256": "cc715c061c570105c8420108a94e67318489e59a97742c0aed8f1a94370559e7",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-1",
+      "path": "four-bank-1-1-1-1",
+      "bytes": 301672,
+      "sha256": "a429ee1765ed03d77f5af6a210fb5d1514aebed9665807337610b50329de9e3c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-1-42",
+      "path": "four-bank-1-1-1-42",
+      "bytes": 301672,
+      "sha256": "a77090d25303b3814d5b61f7a19ae044f25a762333eb41249f3c12a98333a88d",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-1",
+      "path": "four-bank-1-1-31-1",
+      "bytes": 301673,
+      "sha256": "f48c4bd5efea24e7a7bfb787dd73e60652011d9bbd76e133876acd973a58a465",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-1-1-31-42",
+      "path": "four-bank-1-1-31-42",
+      "bytes": 301674,
+      "sha256": "a4229baf074a43919b40aac1a8ed476fc88d855eae1278e01401a912b035ccd0",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-1",
+      "path": "four-bank-2-0-1-1",
+      "bytes": 344229,
+      "sha256": "be32743fe324fa839a8c2df1151abb1776c23f06346623536614ae115441d8ae",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-1-42",
+      "path": "four-bank-2-0-1-42",
+      "bytes": 344229,
+      "sha256": "2b8f867a39f6b6d051f33069fae59cd143fe3686ce34a62fa99105e64bd621af",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-1",
+      "path": "four-bank-2-0-31-1",
+      "bytes": 344230,
+      "sha256": "d5f410d223c282992b7610e54d668a7ff24e8b8c9350f2d0e29c4c9a8132d0b9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-0-31-42",
+      "path": "four-bank-2-0-31-42",
+      "bytes": 344231,
+      "sha256": "af7e80ecb2c00d5758c22273de545f01518c2ca38e52ed31d98defce8a32941c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-1",
+      "path": "four-bank-2-1-1-1",
+      "bytes": 347140,
+      "sha256": "32d876fe7b5e10e3eef5845809f4baa2c6f7f754bd73675c3e36e6d5f830ca01",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-1-42",
+      "path": "four-bank-2-1-1-42",
+      "bytes": 347140,
+      "sha256": "c32bb1435948fd1cb95f49317b4f8e8c2c001d93324983827634b0c2df4c23d5",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-1",
+      "path": "four-bank-2-1-31-1",
+      "bytes": 347141,
+      "sha256": "f7adf3eb84ba174982f6d07deb5042e86cd3cdd71b1e1c727b85ae83d0e403ba",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-2-1-31-42",
+      "path": "four-bank-2-1-31-42",
+      "bytes": 347142,
+      "sha256": "7e751ffbaea35cc14d49b9a8cb8d956cdfc320e9a1cb8f9b2ba3a06d2f5aa3bc",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-1",
+      "path": "four-bank-4-0-1-1",
+      "bytes": 435168,
+      "sha256": "e3f3c812e73102762f8a249c0419930ad7f12d02344615030e3d64806b8a6a43",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-1-42",
+      "path": "four-bank-4-0-1-42",
+      "bytes": 435168,
+      "sha256": "3da6ec2d9d7e93430de63b2b3cb814588857169f7d056f9e173d2854742d32be",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-1",
+      "path": "four-bank-4-0-31-1",
+      "bytes": 435169,
+      "sha256": "8e43995b21abc5d42f74ea74441373c9b3eb5f2a8e14e26ad35670a767b1ca2e",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-0-31-42",
+      "path": "four-bank-4-0-31-42",
+      "bytes": 435170,
+      "sha256": "877cec37d5bf1617c60a8e0b9d357e36f21254da958235b936452d79393129ae",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-1",
+      "path": "four-bank-4-1-1-1",
+      "bytes": 438078,
+      "sha256": "3b498d7de93831cb7a8677c968c7107af79a94374d053bf4749907b91a3572b4",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-1-42",
+      "path": "four-bank-4-1-1-42",
+      "bytes": 438078,
+      "sha256": "83b81bfa651f96e6f68539aa339c7a46f327a83a1692e8f4344cf8e329aa0129",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-1",
+      "path": "four-bank-4-1-31-1",
+      "bytes": 438079,
+      "sha256": "8f9e1c0f0bd7c8801e9a9143d7d1b3dccb23a3547020989d125d733eecf5f1d9",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/four-bank-4-1-31-42",
+      "path": "four-bank-4-1-31-42",
+      "bytes": 438080,
+      "sha256": "a4eb79fec023926f894cd829075d938e451115a35996b0a202b72ddd155d8aa2",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-bridge-id",
+      "path": "reject-lost-bridge-id",
+      "bytes": 172617,
+      "sha256": "53babc92510aa92694e608810096676d440350cab6ea79cb32501a7e60b5b45c",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-lost-read-bank",
+      "path": "reject-lost-read-bank",
+      "bytes": 304736,
+      "sha256": "a9cc236ccf65cbbbf35bad0d85e3b4cf08d41ffef1440fb01b2718802e038c82",
+      "reason": "compiled/non-evidence artifact reference only"
+    },
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/reject-unowned-memory-id",
+      "path": "reject-unowned-memory-id",
+      "bytes": 304770,
+      "sha256": "c4895f71c97958b04f567865611fe99b76ba7867584cb1b6613efb31c2b921e9",
+      "reason": "compiled/non-evidence artifact reference only"
+    }
+  ],
+  "metadata": [
+    {
+      "original": "/private/tmp/verilogcpu-dcache-line128-20261022/mshr-bank/results.json",
+      "archive_path": "focused/stage4-mshr-bank/metadata/results.json",
+      "sha256": "6ca7db658de107f7c9432bb39cbc6651dcc99e9f8ccfedfddfbe7260e3734567"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  "timeout",
+  "-k",
+  "5",
+  "1200",
+  "/private/tmp/verilogcpu-score104-20261022/04-dcache-line128/official/sim",
+  "/Users/zhaoruicheng/Downloads/RISC-V-CPU-2026-Testcases/perf_rsort/program.data",
+  "0",
+  "30000000",
+  "10"
+]

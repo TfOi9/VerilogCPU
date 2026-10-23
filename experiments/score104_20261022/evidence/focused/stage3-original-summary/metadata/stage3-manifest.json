@@ -1,0 +1,49 @@
+{
+  "base_revision": "0d429af",
+  "source_root": "/private/tmp/verilogcpu-score104-stage3-work",
+  "files": [
+    {
+      "path": "rtl/rv32_fetch_pipeline.v",
+      "status": "modified",
+      "sha256": "dee93603f9e0ffa060bcebc1829d8658b17788decadac03a54a067d2c8be6cb5",
+      "base_sha256": "148c2e1da577389c2d240aa7906123ee0e1159d218b1e1e937e1a8d2669ddabd"
+    },
+    {
+      "path": "tb/rv32_fetch_payload_capture_tb.v",
+      "status": "added",
+      "sha256": "7ef6253afeff8ad91b6b7c8304aff7ef15b63ac46d32ac9735c90c18993f90de",
+      "base_sha256": null
+    },
+    {
+      "path": "tools/test_fetch_payload_capture.py",
+      "status": "added",
+      "sha256": "9f702c8edd0e9a658e111c137e99c4689c0bd000ee2ec30a53969da294350560",
+      "base_sha256": null
+    },
+    {
+      "path": "Makefile",
+      "status": "modified",
+      "sha256": "6b5589cd315a5915dbec68f4d0a9a71f7e61ae5758aa84e73038b792ef028da0",
+      "base_sha256": "c1d172d57a12eb9c306560a2ad989f0e6ab328624a550156e29516c003854a9a"
+    },
+    {
+      "path": "docs/fetch.md",
+      "status": "modified",
+      "sha256": "d0bfb4c0c6b6a06e9111fd5939b1068a040b724166b8006e5356f114d6260090",
+      "base_sha256": "dcca01dbe331933a4d266fdabab41c54c80deed1e58f15221a5c34cdb829ef07"
+    }
+  ],
+  "patch": "/private/tmp/verilogcpu-score104-stage3-work/stage3-fetch-payload.patch",
+  "patch_sha256": "502c7c40316ff0f770175527921b342ca759bfe69ea85570fedb30d9d937cad4",
+  "rtl_frozen": true,
+  "scope": "Stage 3 only; no PPA, commit, or primary workspace changes",
+  "validation": {
+    "payload": "/private/tmp/verilogcpu-score104-stage3-work/validation/payload-v4/results.json",
+    "fetch_unit_lint": "/private/tmp/verilogcpu-score104-stage3-work/validation/fetch-unit-lint.json",
+    "official_six_perf": "/private/tmp/verilogcpu-score104-stage3-work/validation/screen-v2/results.json",
+    "passed": true,
+    "cycles_unchanged": true,
+    "ipc_geomean": 1.1233569492301796,
+    "ppa_performed": false
+  }
+}

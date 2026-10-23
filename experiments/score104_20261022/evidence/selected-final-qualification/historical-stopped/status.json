@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "status": "stopped_for_driver_fix",
+  "qualified": false,
+  "reason": "The negative-control driver previously accepted a watchdog FAIL prefix. Root stopped the old gates after its correction; exit -15 and source drift are preserved, not counted as passing."
+}
