@@ -161,6 +161,7 @@ module rv32_reorder_buffer_tb;
         .completion_tag_i(completion_tag_i),
         .completion_value_i(completion_value_i),
         .completion_control_valid_i(completion_control_valid_i),
+        .completion_control_tag_i(completion_tag_i),
         .completion_control_taken_i(completion_control_taken_i),
         .completion_next_pc_i(completion_next_pc_i),
         .completion_exception_valid_i(completion_exception_valid_i),

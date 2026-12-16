@@ -3,7 +3,8 @@
 module rv32_physical_register_file #(
     parameter PHYS_REGS = 64,
     parameter PHYS_REG_ADDR_WIDTH = 6,
-    parameter BE_WIDTH = 1
+    parameter BE_WIDTH = 1,
+    parameter REGISTERED_WRITE = 0
 ) (
     input  wire                                             clk_i,
     input  wire                                             reset_i,
@@ -22,11 +23,15 @@ module rv32_physical_register_file #(
 
     reg [31:0] registers [0:PHYS_REGS-1];
     /* verilator lint_off UNUSEDSIGNAL */ reg [PHYS_REGS-1:0] initialized; /* verilator lint_on UNUSEDSIGNAL */
-    reg [(READ_PORTS*32)-1:0] read_data_reg;
-    reg [PHYS_REG_ADDR_WIDTH-1:0] current_read_address;
-
-    integer read_index;
-    integer bypass_index;
+    reg [BE_WIDTH-1:0] wb_q_valid;
+    reg [(BE_WIDTH*PHYS_REG_ADDR_WIDTH)-1:0] wb_q_addr;
+    reg [(BE_WIDTH*32)-1:0] wb_q_data;
+    wire [BE_WIDTH-1:0] array_write_valid =
+        (REGISTERED_WRITE != 0) ? wb_q_valid : write_valid_i;
+    wire [(BE_WIDTH*PHYS_REG_ADDR_WIDTH)-1:0] array_write_addr =
+        (REGISTERED_WRITE != 0) ? wb_q_addr : write_addr_i;
+    wire [(BE_WIDTH*32)-1:0] array_write_data =
+        (REGISTERED_WRITE != 0) ? wb_q_data : write_data_i;
 
     function integer address_width_for_count;
         input integer count;
@@ -82,34 +87,61 @@ module rv32_physical_register_file #(
         end
     endgenerate
 
-    assign read_data_o = read_data_reg;
-
-    always @* begin
-        read_data_reg = {(READ_PORTS*32){1'b0}};
-        current_read_address = {PHYS_REG_ADDR_WIDTH{1'b0}};
-        read_index = 0;
-        bypass_index = 0;
-        for (read_index = 0; read_index < READ_PORTS;
-                read_index = read_index + 1) begin
-            current_read_address = read_addr_i[
-                read_index*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH];
-            if (!reset_i &&
-                    (current_read_address !=
-                        {PHYS_REG_ADDR_WIDTH{1'b0}}) &&
-                    ({1'b0, current_read_address} < PHYS_REGS_LIMIT)) begin
-                read_data_reg[read_index*32 +: 32] = decoded_read[read_index];
-                for (bypass_index = 0; bypass_index < BE_WIDTH;
-                        bypass_index = bypass_index + 1) begin
-                    if (write_valid_i[bypass_index] &&
-                            (write_addr_i[
-                                bypass_index*PHYS_REG_ADDR_WIDTH +:
-                                PHYS_REG_ADDR_WIDTH] ==
-                            current_read_address)) begin
-                        read_data_reg[read_index*32 +: 32] =
-                            write_data_i[bypass_index*32 +: 32];
-                    end
+    genvar bp_lane, bp_other;
+    generate
+        for (read_port = 0; read_port < READ_PORTS; read_port = read_port + 1) begin: read_bypass
+            wire [PHYS_REG_ADDR_WIDTH-1:0] raddr =
+                read_addr_i[read_port*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH];
+            wire valid_addr = !reset_i &&
+                (raddr != {PHYS_REG_ADDR_WIDTH{1'b0}}) &&
+                ({1'b0, raddr} < PHYS_REGS_LIMIT);
+            wire [BE_WIDTH-1:0] cur_match;
+            wire [BE_WIDTH-1:0] cur_sel;
+            wire [31:0] cur_tree [1:2*BE_WIDTH-1];
+            wire [BE_WIDTH-1:0] prev_match;
+            wire [BE_WIDTH-1:0] prev_sel;
+            wire [31:0] prev_tree [1:2*BE_WIDTH-1];
+            for (bp_lane = 0; bp_lane < BE_WIDTH; bp_lane = bp_lane + 1) begin: lane
+                wire [BE_WIDTH-1:0] cur_higher;
+                wire [BE_WIDTH-1:0] prev_higher;
+                assign cur_match[bp_lane] = write_valid_i[bp_lane] &&
+                    (write_addr_i[bp_lane*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] == raddr);
+                assign prev_match[bp_lane] = (REGISTERED_WRITE != 0) && wb_q_valid[bp_lane] &&
+                    (wb_q_addr[bp_lane*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] == raddr);
+                for (bp_other = 0; bp_other < BE_WIDTH; bp_other = bp_other + 1) begin: prio
+                    assign cur_higher[bp_other] = (bp_other > bp_lane) ? cur_match[bp_other] : 1'b0;
+                    assign prev_higher[bp_other] = (bp_other > bp_lane) ? prev_match[bp_other] : 1'b0;
                 end
+                assign cur_sel[bp_lane] = cur_match[bp_lane] && !(|cur_higher);
+                assign prev_sel[bp_lane] = prev_match[bp_lane] && !(|prev_higher);
+                assign cur_tree[BE_WIDTH+bp_lane] =
+                    {32{cur_sel[bp_lane]}} & write_data_i[bp_lane*32 +: 32];
+                assign prev_tree[BE_WIDTH+bp_lane] =
+                    {32{prev_sel[bp_lane]}} & wb_q_data[bp_lane*32 +: 32];
             end
+            for (bp_lane = 1; bp_lane < BE_WIDTH; bp_lane = bp_lane + 1) begin: merge
+                assign cur_tree[bp_lane] = cur_tree[2*bp_lane] | cur_tree[2*bp_lane+1];
+                assign prev_tree[bp_lane] = prev_tree[2*bp_lane] | prev_tree[2*bp_lane+1];
+            end
+            wire cur_hit = |cur_match;
+            wire prev_hit = !cur_hit && (|prev_match);
+            wire arr_hit = !cur_hit && !prev_hit;
+            assign read_data_o[read_port*32 +: 32] = valid_addr ?
+                (({32{cur_hit}} & cur_tree[1]) |
+                 ({32{prev_hit}} & prev_tree[1]) |
+                 ({32{arr_hit}} & decoded_read[read_port])) : 32'd0;
+        end
+    endgenerate
+
+    always @(posedge clk_i) begin
+        if (reset_i || (REGISTERED_WRITE == 0)) begin
+            wb_q_valid <= {BE_WIDTH{1'b0}};
+            wb_q_addr <= {(BE_WIDTH*PHYS_REG_ADDR_WIDTH){1'b0}};
+            wb_q_data <= {(BE_WIDTH*32){1'b0}};
+        end else begin
+            wb_q_valid <= write_valid_i;
+            wb_q_addr <= write_addr_i;
+            wb_q_data <= write_data_i;
         end
     end
 
@@ -128,14 +160,14 @@ module rv32_physical_register_file #(
                 for (write_lane = 0; write_lane < BE_WIDTH; write_lane = write_lane + 1) begin: lane
                     localparam [PHYS_REG_ADDR_WIDTH-1:0] ADDRESS = write_word;
                     wire [BE_WIDTH-1:0] higher_match;
-                    assign match[write_lane] = write_valid_i[write_lane] &&
-                        write_addr_i[write_lane*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] == ADDRESS;
+                    assign match[write_lane] = array_write_valid[write_lane] &&
+                        array_write_addr[write_lane*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] == ADDRESS;
                     for (write_other = 0; write_other < BE_WIDTH; write_other = write_other + 1) begin: priority_mask
                         assign higher_match[write_other] = write_other > write_lane ? match[write_other] : 1'b0;
                     end
                     assign selected[write_lane] = match[write_lane] && !(|higher_match);
                     assign data_tree[BE_WIDTH+write_lane] =
-                        {32{selected[write_lane]}} & write_data_i[write_lane*32 +: 32];
+                        {32{selected[write_lane]}} & array_write_data[write_lane*32 +: 32];
                 end
                 for (write_lane = 1; write_lane < BE_WIDTH; write_lane = write_lane + 1) begin: merge_data
                     assign data_tree[write_lane] = data_tree[2*write_lane] | data_tree[2*write_lane+1];

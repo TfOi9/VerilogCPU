@@ -65,7 +65,8 @@ CORE_RTL := \
 	rtl/rv32_mdu_reservation_stations.v \
 	rtl/rv32_memory_reservation_station.v \
 	rtl/rv32_load_store_queue.v \
-	rtl/rv32_completion_writeback_network.v rtl/rv32_issue_arbiter.v rtl/rv32_cpu_core.v
+	rtl/rv32_completion_writeback_network.v rtl/rv32_direct_completion_network.v \
+	rtl/rv32_issue_arbiter.v rtl/rv32_cpu_core.v
 
 doctor:
 	@./tools/doctor.sh

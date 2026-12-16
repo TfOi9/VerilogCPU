@@ -17,10 +17,10 @@ module rv32_cpu_core #(
     parameter MUL_RS_INDEX_WIDTH = 2,
     parameter DIV_RS_ENTRIES = 4,
     parameter DIV_RS_INDEX_WIDTH = 2,
-    parameter LOAD_RS_ENTRIES = 8,
-    parameter LOAD_RS_INDEX_WIDTH = 3,
-    parameter STORE_RS_ENTRIES = 8,
-    parameter STORE_RS_INDEX_WIDTH = 3,
+    parameter LOAD_RS_ENTRIES = 4,
+    parameter LOAD_RS_INDEX_WIDTH = 2,
+    parameter STORE_RS_ENTRIES = 4,
+    parameter STORE_RS_INDEX_WIDTH = 2,
     parameter LSQ_ENTRIES = 8,
     parameter LOAD_VALUE_ENTRIES = 0,
     parameter FETCH_LINE_BUFFER_ENTRIES = 4,
@@ -87,9 +87,10 @@ module rv32_cpu_core #(
     /* verilator lint_off UNUSEDSIGNAL */
     localparam COMPLETION_SOURCES = BE_WIDTH + 3;
 
-    wire [(COMPLETION_SOURCES*ROB_TAG_WIDTH)-1:0] source_lookup_tag;
-    wire [COMPLETION_SOURCES-1:0] source_lookup_write_valid;
-    wire [(COMPLETION_SOURCES*PHYS_REG_ADDR_WIDTH)-1:0] source_lookup_phys;
+    localparam ISSUE_LOOKUP_PORTS = BE_WIDTH + 2;
+    wire [(ISSUE_LOOKUP_PORTS*ROB_TAG_WIDTH)-1:0] issue_lookup_tag;
+    wire [ISSUE_LOOKUP_PORTS-1:0] issue_lookup_write_valid;
+    wire [(ISSUE_LOOKUP_PORTS*PHYS_REG_ADDR_WIDTH)-1:0] issue_lookup_phys;
 
     localparam ISSUE_CANDIDATES = BE_WIDTH + 4;
     wire [ISSUE_CANDIDATES-1:0] issue_candidate_valid;
@@ -241,6 +242,7 @@ module rv32_cpu_core #(
     wire lsq_completion_valid;
     wire lsq_completion_ready;
     wire [ROB_TAG_WIDTH-1:0] lsq_completion_rob_tag;
+    wire [PHYS_REG_ADDR_WIDTH-1:0] lsq_completion_dest_phys;
     wire [31:0] lsq_completion_value;
     wire lsq_completion_exception_valid;
     wire [3:0] lsq_completion_exception_cause;
@@ -249,13 +251,40 @@ module rv32_cpu_core #(
     wire [COMPLETION_SOURCES-1:0] source_valid;
     wire [COMPLETION_SOURCES-1:0] source_ready;
     wire [(COMPLETION_SOURCES*ROB_TAG_WIDTH)-1:0] source_rob_tag;
+    wire [(COMPLETION_SOURCES*PHYS_REG_ADDR_WIDTH)-1:0] source_dest_phys;
     wire [(COMPLETION_SOURCES*32)-1:0] source_value;
-    wire [COMPLETION_SOURCES-1:0] source_control_valid;
-    wire [COMPLETION_SOURCES-1:0] source_control_taken;
-    wire [(COMPLETION_SOURCES*32)-1:0] source_next_pc;
+    wire [BE_WIDTH-1:0] source_control_valid;
+    wire [BE_WIDTH-1:0] source_control_taken;
+    wire [(BE_WIDTH*32)-1:0] source_next_pc;
     wire [COMPLETION_SOURCES-1:0] source_exception_valid;
     wire [(COMPLETION_SOURCES*4)-1:0] source_exception_cause;
     wire [(COMPLETION_SOURCES*32)-1:0] source_exception_tval;
+
+    reg [BE_WIDTH-1:0] alu_live_reg;
+    reg [BE_WIDTH-1:0] alu_wb_reg;
+    reg [PHYS_REG_ADDR_WIDTH-1:0] alu_dest_phys_reg [0:BE_WIDTH-1];
+    wire [(BE_WIDTH*PHYS_REG_ADDR_WIDTH)-1:0] alu_dest_phys_flat;
+    reg [BE_WIDTH-1:0] alu_rollback_hit;
+
+    wire [COMPLETION_SOURCES-1:0] direct_bcast_valid;
+    wire [(COMPLETION_SOURCES*PHYS_REG_ADDR_WIDTH)-1:0] direct_bcast_phys;
+    wire [(COMPLETION_SOURCES*32)-1:0] direct_bcast_value;
+
+    reg [1:0] mul_meta_head;
+    reg [1:0] mul_meta_tail;
+    reg [ROB_TAG_WIDTH-1:0] mul_meta_tag [0:3];
+    reg [PHYS_REG_ADDR_WIDTH-1:0] mul_meta_phys [0:3];
+    reg [3:0] mul_meta_live;
+    wire mul_meta_push;
+    wire mul_meta_pop;
+
+    reg div_meta_head;
+    reg div_meta_tail;
+    reg [ROB_TAG_WIDTH-1:0] div_meta_tag [0:1];
+    reg [PHYS_REG_ADDR_WIDTH-1:0] div_meta_phys [0:1];
+    reg [1:0] div_meta_live;
+    wire div_meta_push;
+    wire div_meta_pop;
 
     wire [BE_WIDTH-1:0] completion_valid;
     wire [(BE_WIDTH*ROB_TAG_WIDTH)-1:0] completion_tag;
@@ -291,26 +320,173 @@ module rv32_cpu_core #(
     assign commit_ready = lsq_commit_ready & ~commit_exception_valid &
         {BE_WIDTH{!fatal_reg}};
 
-    assign source_valid = {lsq_completion_valid, div_response_valid,
-        mul_response_valid, alu_response_valid};
+    assign issue_lookup_tag = {div_issue_tag, mul_issue_tag, int_issue_rob_tag};
+    assign mul_meta_push = mul_issue_valid && mul_issue_ready && issue_grant[BE_WIDTH];
+    assign mul_meta_pop = mul_response_valid && mul_response_ready;
+    assign div_meta_push = div_issue_valid && div_issue_ready && issue_grant[BE_WIDTH+1];
+    assign div_meta_pop = div_response_valid && div_response_ready;
+
+    genvar alu_phys_lane;
+    generate
+        for (alu_phys_lane = 0; alu_phys_lane < BE_WIDTH;
+                alu_phys_lane = alu_phys_lane + 1) begin : pack_alu_phys
+            assign alu_dest_phys_flat[
+                alu_phys_lane*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] =
+                alu_dest_phys_reg[alu_phys_lane];
+        end
+    endgenerate
+
+    assign direct_bcast_valid = {
+        div_response_valid && div_meta_live[div_meta_head] &&
+            (div_meta_phys[div_meta_head] != {PHYS_REG_ADDR_WIDTH{1'b0}}),
+        mul_response_valid && mul_meta_live[mul_meta_head] &&
+            (mul_meta_phys[mul_meta_head] != {PHYS_REG_ADDR_WIDTH{1'b0}}),
+        lsq_completion_valid && !lsq_completion_exception_valid &&
+            (lsq_completion_dest_phys != {PHYS_REG_ADDR_WIDTH{1'b0}}),
+        alu_response_valid & alu_wb_reg & ~alu_response_exception_valid
+    };
+    assign direct_bcast_phys = {
+        div_meta_phys[div_meta_head],
+        mul_meta_phys[mul_meta_head],
+        lsq_completion_dest_phys,
+        alu_dest_phys_flat
+    };
+    assign direct_bcast_value = {
+        div_response_value,
+        mul_response_value,
+        lsq_completion_value,
+        alu_response_value
+    };
+
+    assign source_valid = {
+        lsq_completion_valid,
+        div_response_valid && div_meta_live[div_meta_head],
+        mul_response_valid && mul_meta_live[mul_meta_head],
+        alu_response_valid & alu_live_reg
+    };
     assign source_rob_tag = {lsq_completion_rob_tag, div_response_rob_tag,
         mul_response_rob_tag, alu_response_rob_tag};
+    assign source_dest_phys = {
+        lsq_completion_dest_phys,
+        div_meta_phys[div_meta_head],
+        mul_meta_phys[mul_meta_head],
+        alu_dest_phys_flat
+    };
     assign source_value = {lsq_completion_value, div_response_value,
         mul_response_value, alu_response_value};
-    assign source_control_valid = {3'b000,
-        alu_response_control_valid & ~alu_response_exception_valid};
-    assign source_control_taken = {3'b000, alu_response_control_taken};
-    assign source_next_pc = {96'd0, alu_response_next_pc};
+    assign source_control_valid =
+        alu_response_control_valid & ~alu_response_exception_valid;
+    assign source_control_taken = alu_response_control_taken;
+    assign source_next_pc = alu_response_next_pc;
     assign source_exception_valid = {lsq_completion_exception_valid,
         2'b00, alu_response_exception_valid};
     assign source_exception_cause = {lsq_completion_exception_cause,
         8'd0, {BE_WIDTH{`RV32_EXCEPTION_INSTRUCTION_ADDRESS_MISALIGNED}}};
     assign source_exception_tval = {lsq_completion_exception_tval,
         64'd0, alu_response_next_pc};
-    assign alu_response_ready = source_ready[BE_WIDTH-1:0];
-    assign mul_response_ready = source_ready[BE_WIDTH];
-    assign div_response_ready = source_ready[BE_WIDTH+1];
+    assign alu_response_ready = source_ready[BE_WIDTH-1:0] |
+        ({BE_WIDTH{!reset_i}} & alu_response_valid & ~alu_live_reg);
+    assign mul_response_ready = source_ready[BE_WIDTH] ||
+        (!reset_i && mul_response_valid && !mul_meta_live[mul_meta_head]);
+    assign div_response_ready = source_ready[BE_WIDTH+1] ||
+        (!reset_i && div_response_valid && !div_meta_live[div_meta_head]);
     assign lsq_completion_ready = source_ready[BE_WIDTH+2];
+
+    integer meta_lane;
+    integer meta_rb;
+    integer meta_slot;
+    always @* begin
+        for (meta_lane = 0; meta_lane < BE_WIDTH; meta_lane = meta_lane + 1) begin
+            alu_rollback_hit[meta_lane] = 1'b0;
+            for (meta_rb = 0; meta_rb < RECOVERY_WIDTH; meta_rb = meta_rb + 1) begin
+                if (rollback_valid[meta_rb] &&
+                        (rollback_tag[meta_rb*ROB_TAG_WIDTH +: ROB_TAG_WIDTH] ==
+                         alu_response_rob_tag[meta_lane*ROB_TAG_WIDTH +: ROB_TAG_WIDTH]))
+                    alu_rollback_hit[meta_lane] = 1'b1;
+            end
+        end
+    end
+
+    always @(posedge clk_i) begin
+        if (reset_i) begin
+            alu_live_reg <= {BE_WIDTH{1'b0}};
+            alu_wb_reg <= {BE_WIDTH{1'b0}};
+            for (meta_lane = 0; meta_lane < BE_WIDTH; meta_lane = meta_lane + 1)
+                alu_dest_phys_reg[meta_lane] <= {PHYS_REG_ADDR_WIDTH{1'b0}};
+            mul_meta_head <= 2'd0;
+            mul_meta_tail <= 2'd0;
+            mul_meta_live <= 4'd0;
+            for (meta_slot = 0; meta_slot < 4; meta_slot = meta_slot + 1) begin
+                mul_meta_tag[meta_slot] <= {ROB_TAG_WIDTH{1'b0}};
+                mul_meta_phys[meta_slot] <= {PHYS_REG_ADDR_WIDTH{1'b0}};
+            end
+            div_meta_head <= 1'b0;
+            div_meta_tail <= 1'b0;
+            div_meta_live <= 2'd0;
+            for (meta_slot = 0; meta_slot < 2; meta_slot = meta_slot + 1) begin
+                div_meta_tag[meta_slot] <= {ROB_TAG_WIDTH{1'b0}};
+                div_meta_phys[meta_slot] <= {PHYS_REG_ADDR_WIDTH{1'b0}};
+            end
+        end else begin
+            for (meta_lane = 0; meta_lane < BE_WIDTH; meta_lane = meta_lane + 1) begin
+                if (alu_request_ready[meta_lane]) begin
+                    alu_live_reg[meta_lane] <=
+                        int_issue_valid[meta_lane] && issue_grant[meta_lane];
+                    alu_wb_reg[meta_lane] <=
+                        int_issue_valid[meta_lane] && issue_grant[meta_lane] &&
+                        issue_lookup_write_valid[meta_lane] &&
+                        (issue_lookup_phys[
+                            meta_lane*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] !=
+                            {PHYS_REG_ADDR_WIDTH{1'b0}});
+                    alu_dest_phys_reg[meta_lane] <=
+                        issue_lookup_write_valid[meta_lane] ?
+                        issue_lookup_phys[meta_lane*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] :
+                        {PHYS_REG_ADDR_WIDTH{1'b0}};
+                end else if (alu_rollback_hit[meta_lane]) begin
+                    alu_live_reg[meta_lane] <= 1'b0;
+                    alu_wb_reg[meta_lane] <= 1'b0;
+                end
+            end
+
+            for (meta_slot = 0; meta_slot < 4; meta_slot = meta_slot + 1) begin
+                for (meta_rb = 0; meta_rb < RECOVERY_WIDTH; meta_rb = meta_rb + 1) begin
+                    if (rollback_valid[meta_rb] &&
+                            (rollback_tag[meta_rb*ROB_TAG_WIDTH +: ROB_TAG_WIDTH] ==
+                             mul_meta_tag[meta_slot]))
+                        mul_meta_live[meta_slot] <= 1'b0;
+                end
+            end
+            if (mul_meta_push) begin
+                mul_meta_tag[mul_meta_tail] <= mul_issue_tag;
+                mul_meta_phys[mul_meta_tail] <= issue_lookup_write_valid[BE_WIDTH] ?
+                    issue_lookup_phys[BE_WIDTH*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] :
+                    {PHYS_REG_ADDR_WIDTH{1'b0}};
+                mul_meta_live[mul_meta_tail] <= 1'b1;
+                mul_meta_tail <= mul_meta_tail + 2'd1;
+            end
+            if (mul_meta_pop)
+                mul_meta_head <= mul_meta_head + 2'd1;
+
+            for (meta_slot = 0; meta_slot < 2; meta_slot = meta_slot + 1) begin
+                for (meta_rb = 0; meta_rb < RECOVERY_WIDTH; meta_rb = meta_rb + 1) begin
+                    if (rollback_valid[meta_rb] &&
+                            (rollback_tag[meta_rb*ROB_TAG_WIDTH +: ROB_TAG_WIDTH] ==
+                             div_meta_tag[meta_slot]))
+                        div_meta_live[meta_slot] <= 1'b0;
+                end
+            end
+            if (div_meta_push) begin
+                div_meta_tag[div_meta_tail] <= div_issue_tag;
+                div_meta_phys[div_meta_tail] <= issue_lookup_write_valid[BE_WIDTH+1] ?
+                    issue_lookup_phys[(BE_WIDTH+1)*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] :
+                    {PHYS_REG_ADDR_WIDTH{1'b0}};
+                div_meta_live[div_meta_tail] <= 1'b1;
+                div_meta_tail <= ~div_meta_tail;
+            end
+            if (div_meta_pop)
+                div_meta_head <= ~div_meta_head;
+        end
+    end
 
     initial begin
         if ((FE_WIDTH != 1 && FE_WIDTH != 2 && FE_WIDTH != 4) ||
@@ -323,6 +499,80 @@ module rv32_cpu_core #(
 
 `ifndef SYNTHESIS
     /* verilator lint_off BLKSEQ */
+    reg [ROB_ENTRIES-1:0] sim_rob_valid;
+    reg [ROB_TAG_WIDTH-1:0] sim_rob_tag [0:ROB_ENTRIES-1];
+    reg [PHYS_REG_ADDR_WIDTH-1:0] sim_rob_phys [0:ROB_ENTRIES-1];
+    integer sim_idx;
+    integer sim_src;
+    reg [ROB_INDEX_WIDTH-1:0] sim_slot;
+    reg [ROB_TAG_WIDTH-1:0] sim_tag;
+    reg [PHYS_REG_ADDR_WIDTH-1:0] sim_phys;
+
+    always @(posedge clk_i) begin
+        if (reset_i) begin
+            sim_rob_valid <= {ROB_ENTRIES{1'b0}};
+            for (sim_idx = 0; sim_idx < ROB_ENTRIES; sim_idx = sim_idx + 1) begin
+                sim_rob_tag[sim_idx] <= {ROB_TAG_WIDTH{1'b0}};
+                sim_rob_phys[sim_idx] <= {PHYS_REG_ADDR_WIDTH{1'b0}};
+            end
+        end else begin
+            if (mul_response_valid && (mul_meta_tag[mul_meta_head] !== mul_response_rob_tag)) begin
+                $display("ERROR rv32_cpu_core mul_meta_tag mismatch head=%0d got=%0h exp=%0h",
+                    mul_meta_head, mul_meta_tag[mul_meta_head], mul_response_rob_tag);
+                $stop;
+            end
+            if (div_response_valid && (div_meta_tag[div_meta_head] !== div_response_rob_tag)) begin
+                $display("ERROR rv32_cpu_core div_meta_tag mismatch head=%0d got=%0h exp=%0h",
+                    div_meta_head, div_meta_tag[div_meta_head], div_response_rob_tag);
+                $stop;
+            end
+            if (!pipeline_hold) begin
+                for (sim_src = 0; sim_src < COMPLETION_SOURCES; sim_src = sim_src + 1) begin
+                    if (source_valid[sim_src] && source_ready[sim_src]) begin
+                        sim_tag = source_rob_tag[sim_src*ROB_TAG_WIDTH +: ROB_TAG_WIDTH];
+                        sim_slot = sim_tag[ROB_INDEX_WIDTH-1:0];
+                        sim_phys = source_dest_phys[sim_src*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH];
+                        if (!sim_rob_valid[sim_slot] || sim_rob_tag[sim_slot] !== sim_tag) begin
+                            $display("ERROR rv32_cpu_core stale completion src=%0d tag=%0h",
+                                sim_src, sim_tag);
+                            $stop;
+                        end
+                        if (sim_phys !== sim_rob_phys[sim_slot]) begin
+                            $display("ERROR rv32_cpu_core dest_phys mismatch src=%0d tag=%0h got=%0d exp=%0d",
+                                sim_src, sim_tag, sim_phys, sim_rob_phys[sim_slot]);
+                            $stop;
+                        end
+                    end
+                end
+            end
+            for (sim_idx = 0; sim_idx < RECOVERY_WIDTH; sim_idx = sim_idx + 1) begin
+                if (rollback_valid[sim_idx]) begin
+                    sim_slot = rollback_tag[sim_idx*ROB_TAG_WIDTH +: ROB_INDEX_WIDTH];
+                    sim_rob_valid[sim_slot] <= 1'b0;
+                end
+            end
+            for (sim_idx = 0; sim_idx < BE_WIDTH; sim_idx = sim_idx + 1) begin
+                if (commit_fire[sim_idx]) begin
+                    sim_slot = commit_tag[sim_idx*ROB_TAG_WIDTH +: ROB_INDEX_WIDTH];
+                    sim_rob_valid[sim_slot] <= 1'b0;
+                end
+            end
+            if (dispatch_fire && rob_alloc_ready) begin
+                for (sim_idx = 0; sim_idx < BE_WIDTH; sim_idx = sim_idx + 1) begin
+                    if (rob_alloc_valid[sim_idx]) begin
+                        sim_tag = rob_alloc_tag[sim_idx*ROB_TAG_WIDTH +: ROB_TAG_WIDTH];
+                        sim_slot = sim_tag[ROB_INDEX_WIDTH-1:0];
+                        sim_rob_valid[sim_slot] <= 1'b1;
+                        sim_rob_tag[sim_slot] <= sim_tag;
+                        sim_rob_phys[sim_slot] <= rob_alloc_writes_rd[sim_idx] ?
+                            rob_alloc_new_phys[sim_idx*PHYS_REG_ADDR_WIDTH +: PHYS_REG_ADDR_WIDTH] :
+                            {PHYS_REG_ADDR_WIDTH{1'b0}};
+                    end
+                end
+            end
+        end
+    end
+
     integer issue_check_lane;
     integer issue_check_count;
     always @(posedge clk_i) begin
@@ -361,6 +611,26 @@ module rv32_cpu_core #(
 `endif
 `endif
 
+    reg [BE_WIDTH-1:0] predictor_update_valid_q;
+    reg [(BE_WIDTH*`RV32_OP_WIDTH)-1:0] predictor_update_op_q;
+    reg [(BE_WIDTH*32)-1:0] predictor_update_pc_q;
+    reg [(BE_WIDTH*32)-1:0] predictor_update_predicted_next_pc_q;
+    reg [(BE_WIDTH*32)-1:0] predictor_update_actual_next_pc_q;
+    reg [BE_WIDTH-1:0] predictor_update_actual_taken_q;
+
+    always @(posedge clk_i) begin
+        if (reset_i) begin
+            predictor_update_valid_q <= {BE_WIDTH{1'b0}};
+        end else begin
+            predictor_update_valid_q <= predictor_update_valid;
+            predictor_update_op_q <= predictor_update_op;
+            predictor_update_pc_q <= predictor_update_pc;
+            predictor_update_predicted_next_pc_q <= predictor_update_predicted_next_pc;
+            predictor_update_actual_next_pc_q <= predictor_update_actual_next_pc;
+            predictor_update_actual_taken_q <= predictor_update_actual_taken;
+        end
+    end
+
     always @(posedge clk_i) begin
         if (reset_i)
             fatal_reg <= 1'b0;
@@ -373,7 +643,8 @@ module rv32_cpu_core #(
         .FETCH_LINE_BUFFER_ENTRIES(FETCH_LINE_BUFFER_ENTRIES),
         .FETCH_LINE_BUFFER_SRAM(FETCH_LINE_BUFFER_SRAM),
         .FETCH_QUEUE_ENTRIES(FETCH_QUEUE_ENTRIES),
-        .FETCH_QUEUE_INDEX_WIDTH(FETCH_QUEUE_INDEX_WIDTH)
+        .FETCH_QUEUE_INDEX_WIDTH(FETCH_QUEUE_INDEX_WIDTH),
+        .REDIRECT_GATES_FETCH_VALID(0)
     ) fetch_pipeline (
         .clk_i(clk_i), .reset_i(reset_i),
         .redirect_valid_i(recover_redirect_valid),
@@ -387,14 +658,14 @@ module rv32_cpu_core #(
         .icache_response_pc_i(icache_response_pc_i),
         .icache_response_line_i(icache_response_line_i),
         .icache_response_error_i(icache_response_error_i),
-        .predictor_update_valid_i(predictor_update_valid),
-        .predictor_update_op_i(predictor_update_op),
-        .predictor_update_pc_i(predictor_update_pc),
+        .predictor_update_valid_i(predictor_update_valid_q),
+        .predictor_update_op_i(predictor_update_op_q),
+        .predictor_update_pc_i(predictor_update_pc_q),
         .predictor_update_predicted_next_pc_i(
-            predictor_update_predicted_next_pc),
+            predictor_update_predicted_next_pc_q),
         .predictor_update_actual_next_pc_i(
-            predictor_update_actual_next_pc),
-        .predictor_update_actual_taken_i(predictor_update_actual_taken),
+            predictor_update_actual_next_pc_q),
+        .predictor_update_actual_taken_i(predictor_update_actual_taken_q),
         .conditional_correct_o(), .conditional_total_o(),
         .jal_correct_o(), .jal_total_o(), .jalr_correct_o(),
         .jalr_total_o(), .control_correct_o(), .control_total_o(),
@@ -420,10 +691,12 @@ module rv32_cpu_core #(
         .STORE_RS_ENTRIES(STORE_RS_ENTRIES),
         .STORE_RS_INDEX_WIDTH(STORE_RS_INDEX_WIDTH),
         .LSQ_ENTRIES(LSQ_ENTRIES), .LSQ_INDEX_WIDTH(LSQ_INDEX_WIDTH),
-        .LSQ_TAG_WIDTH(LSQ_TAG_WIDTH)
+        .LSQ_TAG_WIDTH(LSQ_TAG_WIDTH), .PRECHECKED_READY(1)
     ) dispatch_pipeline (
         .clk_i(clk_i), .reset_i(reset_i), .flush_i(1'b0),
-        .recover_i(pipeline_hold), .fetch_valid_i(fetch_valid),
+        .recover_i(pipeline_hold),
+        .dispatch_suppress_i(recover_redirect_valid),
+        .fetch_valid_i(fetch_valid),
         .fetch_ready_o(fetch_ready), .fetch_pc_i(fetch_pc),
         .fetch_instruction_i(fetch_instruction),
         .fetch_predicted_next_pc_i(fetch_predicted_next_pc),
@@ -497,7 +770,9 @@ module rv32_cpu_core #(
         .ROB_ENTRIES(ROB_ENTRIES), .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH),
         .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .BE_WIDTH(BE_WIDTH), .RECOVERY_WIDTH(RECOVERY_WIDTH),
         .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH),
-        .LSQ_TAG_WIDTH(LSQ_TAG_WIDTH), .LOOKUP_PORTS(COMPLETION_SOURCES)
+        .LSQ_TAG_WIDTH(LSQ_TAG_WIDTH), .LOOKUP_PORTS(ISSUE_LOOKUP_PORTS),
+        .CHECK_COMPLETION_DUPLICATE(0),
+        .USE_DEDICATED_CONTROL_TAG(1)
     ) rob (
         .clk_i(clk_i), .reset_i(reset_i),
         .alloc_valid_i(rob_alloc_valid), .alloc_fire_i(dispatch_fire),
@@ -516,13 +791,14 @@ module rv32_cpu_core #(
         .alloc_exception_tval_i(rob_alloc_exception_tval),
         .alloc_ready_o(rob_alloc_ready), .alloc_tag_o(rob_alloc_tag),
         .occupancy_o(rob_occupancy), .head_index_o(rob_head_index),
-        .source_lookup_tag_i(source_lookup_tag),
-        .source_lookup_write_valid_o(source_lookup_write_valid),
-        .source_lookup_phys_o(source_lookup_phys),
+        .source_lookup_tag_i(issue_lookup_tag),
+        .source_lookup_write_valid_o(issue_lookup_write_valid),
+        .source_lookup_phys_o(issue_lookup_phys),
         .completion_valid_i(completion_valid),
         .completion_tag_i(completion_tag),
         .completion_value_i(completion_value),
         .completion_control_valid_i(completion_control_valid),
+        .completion_control_tag_i(alu_response_rob_tag),
         .completion_control_taken_i(completion_control_taken),
         .completion_next_pc_i(completion_next_pc),
         .completion_exception_valid_i(completion_exception_valid),
@@ -568,7 +844,10 @@ module rv32_cpu_core #(
         .PHYS_REGS(PHYS_REGS),
         .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH),
         .ROB_ENTRIES(ROB_ENTRIES), .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH),
-        .ROB_TAG_WIDTH(ROB_TAG_WIDTH)
+        .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .DISPATCH_CAPTURE_BYPASS(0),
+        .AGE_ORDERED(0), .BANKED_ISSUE(1),
+        .BROADCAST_WIDTH(COMPLETION_SOURCES),
+        .SAME_CYCLE_BROADCAST_WIDTH(BE_WIDTH + 1)
     ) int_rs (
         .clk_i(clk_i), .reset_i(reset_i), .flush_i(1'b0),
         .recover_i(pipeline_hold), .dispatch_valid_i(int_dispatch_valid),
@@ -583,9 +862,9 @@ module rv32_cpu_core #(
         .dispatch_rhs_value_i(dispatch_rhs_value),
         .dispatch_rhs_phys_i(dispatch_rhs_phys),
         .dispatch_ready_o(int_dispatch_ready),
-        .occupancy_o(int_occupancy), .broadcast_valid_i(writeback_valid),
-        .broadcast_phys_i(writeback_phys),
-        .broadcast_value_i(writeback_value),
+        .occupancy_o(int_occupancy), .broadcast_valid_i(direct_bcast_valid),
+        .broadcast_phys_i(direct_bcast_phys),
+        .broadcast_value_i(direct_bcast_value),
         .rob_head_index_i(rob_head_index),
         .rollback_valid_i(rollback_valid),
         .rollback_tag_i(rollback_tag), .issue_valid_o(int_issue_valid),
@@ -608,7 +887,8 @@ module rv32_cpu_core #(
 
     rv32_issue_arbiter #(
         .BE_WIDTH(BE_WIDTH), .ROB_ENTRIES(ROB_ENTRIES),
-        .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH), .ROB_TAG_WIDTH(ROB_TAG_WIDTH)
+        .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH), .ROB_TAG_WIDTH(ROB_TAG_WIDTH),
+        .AGE_ORDERED(0)
     ) issue_arbiter (
         .hold_i(reset_i || pipeline_hold), .rob_head_index_i(rob_head_index),
         .candidate_valid_i(issue_candidate_valid),
@@ -623,7 +903,10 @@ module rv32_cpu_core #(
             assign alu_response_exception_valid[alu_lane] =
                 alu_response_control_valid[alu_lane] &&
                 (alu_response_next_pc[alu_lane*32 +: 2] != 2'b00);
-            rv32i_alu #(.ROB_TAG_WIDTH(ROB_TAG_WIDTH)) alu (
+            rv32i_alu #(
+                .ROB_TAG_WIDTH(ROB_TAG_WIDTH),
+                .GATE_RESPONSE_DATA(0)
+            ) alu (
                 .clk_i(clk_i), .reset_i(reset_i), .flush_i(1'b0),
                 .request_valid_i(int_issue_valid[alu_lane] && issue_grant[alu_lane]),
                 .request_ready_o(alu_request_ready[alu_lane]),
@@ -658,7 +941,8 @@ module rv32_cpu_core #(
         .PHYS_REGS(PHYS_REGS),
         .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH),
         .ROB_ENTRIES(ROB_ENTRIES), .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH),
-        .ROB_TAG_WIDTH(ROB_TAG_WIDTH)
+        .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .DISPATCH_CAPTURE_BYPASS(0),
+        .SAME_CYCLE_WAKEUP(0)
     ) mul_rs (
         .clk_i(clk_i), .reset_i(reset_i), .flush_i(1'b0),
         .recover_i(pipeline_hold), .dispatch_valid_i(mul_dispatch_valid),
@@ -690,7 +974,8 @@ module rv32_cpu_core #(
         .PHYS_REGS(PHYS_REGS),
         .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH),
         .ROB_ENTRIES(ROB_ENTRIES), .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH),
-        .ROB_TAG_WIDTH(ROB_TAG_WIDTH)
+        .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .DISPATCH_CAPTURE_BYPASS(0),
+        .SAME_CYCLE_WAKEUP(0)
     ) div_rs (
         .clk_i(clk_i), .reset_i(reset_i), .flush_i(1'b0),
         .recover_i(pipeline_hold), .dispatch_valid_i(div_dispatch_valid),
@@ -722,7 +1007,10 @@ module rv32_cpu_core #(
         .PHYS_REGS(PHYS_REGS),
         .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH),
         .ROB_ENTRIES(ROB_ENTRIES), .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH),
-        .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .LSQ_TAG_WIDTH(LSQ_TAG_WIDTH)
+        .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .LSQ_TAG_WIDTH(LSQ_TAG_WIDTH),
+        .DISPATCH_CAPTURE_BYPASS(0), .AGE_ORDERED(0), .PARALLEL_ADDR_ADD(1),
+        .BROADCAST_WIDTH(COMPLETION_SOURCES),
+        .SAME_CYCLE_BROADCAST_WIDTH(BE_WIDTH + 1)
     ) load_rs (
         .clk_i(clk_i), .reset_i(reset_i), .flush_i(1'b0),
         .recover_i(pipeline_hold), .dispatch_valid_i(load_dispatch_valid),
@@ -737,9 +1025,9 @@ module rv32_cpu_core #(
         .dispatch_data_value_i(dispatch_rhs_value),
         .dispatch_data_phys_i(dispatch_rhs_phys),
         .dispatch_ready_o(load_dispatch_ready),
-        .occupancy_o(load_occupancy), .broadcast_valid_i(writeback_valid),
-        .broadcast_phys_i(writeback_phys),
-        .broadcast_value_i(writeback_value),
+        .occupancy_o(load_occupancy), .broadcast_valid_i(direct_bcast_valid),
+        .broadcast_phys_i(direct_bcast_phys),
+        .broadcast_value_i(direct_bcast_value),
         .rob_head_index_i(rob_head_index),
         .rollback_valid_i(rollback_valid), .rollback_tag_i(rollback_tag),
         .address_valid_o(load_address_valid),
@@ -756,7 +1044,8 @@ module rv32_cpu_core #(
         .PHYS_REGS(PHYS_REGS),
         .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH),
         .ROB_ENTRIES(ROB_ENTRIES), .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH),
-        .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .LSQ_TAG_WIDTH(LSQ_TAG_WIDTH)
+        .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .LSQ_TAG_WIDTH(LSQ_TAG_WIDTH),
+        .DISPATCH_CAPTURE_BYPASS(0), .AGE_ORDERED(0), .PARALLEL_ADDR_ADD(0)
     ) store_rs (
         .clk_i(clk_i), .reset_i(reset_i), .flush_i(1'b0),
         .recover_i(pipeline_hold), .dispatch_valid_i(store_dispatch_valid),
@@ -790,12 +1079,13 @@ module rv32_cpu_core #(
         .LSQ_ENTRIES(LSQ_ENTRIES), .LSQ_INDEX_WIDTH(LSQ_INDEX_WIDTH),
         .LSQ_TAG_WIDTH(LSQ_TAG_WIDTH), .TAGGED_RESPONSES(OUT_OF_ORDER_MEMORY), .ECHO_ROB_TAG(ECHO_MEMORY_ROB_TAG), .FAST_RETURN(FAST_MEMORY_RETURNS), .POSTED_STORES(POSTED_STORES), .LATE_STORE_CONFIRM(LATE_STORE_CONFIRM && OUT_OF_ORDER_MEMORY && ECHO_MEMORY_ROB_TAG), .LOAD_FALLTHROUGH(RESULT_FALLTHROUGH), .BE_WIDTH(BE_WIDTH), .RECOVERY_WIDTH(RECOVERY_WIDTH),
         .ROB_ENTRIES(ROB_ENTRIES), .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH),
-        .ROB_TAG_WIDTH(ROB_TAG_WIDTH)
+        .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH)
     ) lsq (
         .clk_i(clk_i), .reset_i(reset_i), .flush_i(1'b0),
         .recover_i(pipeline_hold), .alloc_valid_i(lsq_alloc_valid),
         .alloc_fire_i(dispatch_fire), .alloc_store_i(lsq_alloc_store),
         .alloc_rob_tag_i(lsq_alloc_rob_tag),
+        .alloc_dest_phys_i(rob_alloc_new_phys),
         .alloc_width_i(lsq_alloc_width),
         .alloc_unsigned_i(lsq_alloc_unsigned),
         .alloc_ready_o(lsq_alloc_ready), .alloc_lsq_tag_o(lsq_alloc_tag),
@@ -821,6 +1111,7 @@ module rv32_cpu_core #(
         .completion_valid_o(lsq_completion_valid),
         .completion_ready_i(lsq_completion_ready),
         .completion_rob_tag_o(lsq_completion_rob_tag),
+        .completion_dest_phys_o(lsq_completion_dest_phys),
         .completion_value_o(lsq_completion_value),
         .completion_exception_valid_o(lsq_completion_exception_valid),
         .completion_exception_cause_o(lsq_completion_exception_cause),
@@ -851,15 +1142,16 @@ module rv32_cpu_core #(
         .cache_response_error_i(dcache_response_error_i)
     );
 
-    rv32_completion_writeback_network #(
+    rv32_direct_completion_network #(
         .BE_WIDTH(BE_WIDTH), .SOURCE_COUNT(COMPLETION_SOURCES),
         .PHYS_REGS(PHYS_REGS),
         .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH),
-        .ROB_TAG_WIDTH(ROB_TAG_WIDTH), .FALLTHROUGH(RESULT_FALLTHROUGH), .SOURCE_AUTH(1)
+        .ROB_TAG_WIDTH(ROB_TAG_WIDTH)
     ) writeback_network (
         .clk_i(clk_i), .reset_i(reset_i), .flush_i(1'b0),
         .recover_i(pipeline_hold), .source_valid_i(source_valid),
         .source_ready_o(source_ready), .source_rob_tag_i(source_rob_tag),
+        .source_dest_phys_i(source_dest_phys),
         .source_value_i(source_value),
         .source_control_valid_i(source_control_valid),
         .source_control_taken_i(source_control_taken),
@@ -867,9 +1159,6 @@ module rv32_cpu_core #(
         .source_exception_valid_i(source_exception_valid),
         .source_exception_cause_i(source_exception_cause),
         .source_exception_tval_i(source_exception_tval),
-        .source_lookup_tag_o(source_lookup_tag),
-        .source_lookup_write_valid_i(source_lookup_write_valid),
-        .source_lookup_phys_i(source_lookup_phys),
         .completion_valid_o(completion_valid),
         .completion_tag_o(completion_tag),
         .completion_value_o(completion_value),
@@ -880,9 +1169,6 @@ module rv32_cpu_core #(
         .completion_exception_cause_o(completion_exception_cause),
         .completion_exception_tval_o(completion_exception_tval),
         .completion_ready_i(completion_ready),
-        .completion_accept_i(completion_accept),
-        .completion_writes_rd_i(completion_writes_rd),
-        .completion_phys_i(completion_phys),
         .writeback_valid_o(writeback_valid),
         .writeback_phys_o(writeback_phys),
         .writeback_value_o(writeback_value)

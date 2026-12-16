@@ -156,6 +156,7 @@ module rv32_completion_writeback_integration_tb;
         .completion_tag_i(completion_tag),
         .completion_value_i(completion_value),
         .completion_control_valid_i(completion_control_valid),
+        .completion_control_tag_i(completion_tag),
         .completion_control_taken_i(completion_control_taken),
         .completion_next_pc_i(completion_next_pc),
         .completion_exception_valid_i(completion_exception_valid),

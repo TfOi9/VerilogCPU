@@ -4,7 +4,8 @@ module rv32_issue_arbiter #(
     parameter BE_WIDTH = 1,
     parameter ROB_ENTRIES = 32,
     parameter ROB_INDEX_WIDTH = 5,
-    parameter ROB_TAG_WIDTH = 7
+    parameter ROB_TAG_WIDTH = 7,
+    parameter AGE_ORDERED = 1
 ) (
     input wire hold_i,
     input wire [ROB_INDEX_WIDTH-1:0] rob_head_index_i,
@@ -15,7 +16,9 @@ module rv32_issue_arbiter #(
 );
     localparam CANDIDATES = BE_WIDTH + 4;
     localparam [3:0] ISSUE_LIMIT = BE_WIDTH[3:0];
+    /* verilator lint_off UNUSEDSIGNAL */
     wire [ROB_INDEX_WIDTH-1:0] age [0:CANDIDATES-1];
+    /* verilator lint_on UNUSEDSIGNAL */
     wire [CANDIDATES-1:0] eligible;
     /* verilator lint_off UNUSEDSIGNAL */
     function [ROB_INDEX_WIDTH-1:0] age_from_tag;
@@ -33,8 +36,12 @@ module rv32_issue_arbiter #(
                 candidate_tag_i[candidate*ROB_TAG_WIDTH +: ROB_TAG_WIDTH], rob_head_index_i);
             assign eligible[candidate] = !hold_i && candidate_valid_i[candidate] && candidate_ready_i[candidate];
             for (other = 0; other < CANDIDATES; other = other + 1) begin: compare_age
-                assign older[other] = eligible[other] &&
-                    (age[other] < age[candidate] || (age[other] == age[candidate] && other < candidate));
+                if (AGE_ORDERED != 0) begin: age_cmp
+                    assign older[other] = eligible[other] &&
+                        (age[other] < age[candidate] || (age[other] == age[candidate] && other < candidate));
+                end else begin: fixed_cmp
+                    assign older[other] = (other < candidate) ? eligible[other] : 1'b0;
+                end
             end
             for (node = 0; node < 8; node = node + 1) begin: count_leaf
                 if (node < CANDIDATES) begin: valid_leaf

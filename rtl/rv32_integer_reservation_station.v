@@ -10,7 +10,12 @@ module rv32_integer_reservation_station #(
     parameter PHYS_REG_ADDR_WIDTH = 6,
     parameter ROB_ENTRIES = 32,
     parameter ROB_INDEX_WIDTH = 5,
-    parameter ROB_TAG_WIDTH = 7
+    parameter ROB_TAG_WIDTH = 7,
+    parameter DISPATCH_CAPTURE_BYPASS = 1,
+    parameter AGE_ORDERED = 1,
+    parameter BANKED_ISSUE = 0,
+    parameter BROADCAST_WIDTH = BE_WIDTH,
+    parameter SAME_CYCLE_BROADCAST_WIDTH = BROADCAST_WIDTH
 ) (
     input  wire                                             clk_i,
     input  wire                                             reset_i,
@@ -32,9 +37,9 @@ module rv32_integer_reservation_station #(
     output wire                                             dispatch_ready_o,
     output wire [INT_RS_INDEX_WIDTH:0]                      occupancy_o,
 
-    input  wire [BE_WIDTH-1:0]                              broadcast_valid_i,
-    input  wire [(BE_WIDTH*PHYS_REG_ADDR_WIDTH)-1:0]        broadcast_phys_i,
-    input  wire [(BE_WIDTH*32)-1:0]                         broadcast_value_i,
+    input  wire [BROADCAST_WIDTH-1:0]                       broadcast_valid_i,
+    input  wire [(BROADCAST_WIDTH*PHYS_REG_ADDR_WIDTH)-1:0] broadcast_phys_i,
+    input  wire [(BROADCAST_WIDTH*32)-1:0]                  broadcast_value_i,
 
     input  wire [ROB_INDEX_WIDTH-1:0]                       rob_head_index_i,
     input  wire [RECOVERY_WIDTH-1:0]                              rollback_valid_i,
@@ -75,6 +80,10 @@ module rv32_integer_reservation_station #(
     reg [31:0] effective_lhs_value [0:INT_RS_ENTRIES-1];
     reg effective_rhs_ready [0:INT_RS_ENTRIES-1];
     reg [31:0] effective_rhs_value [0:INT_RS_ENTRIES-1];
+    reg issue_eff_lhs_ready [0:INT_RS_ENTRIES-1];
+    reg [31:0] issue_eff_lhs_value [0:INT_RS_ENTRIES-1];
+    reg issue_eff_rhs_ready [0:INT_RS_ENTRIES-1];
+    reg [31:0] issue_eff_rhs_value [0:INT_RS_ENTRIES-1];
 
     reg dispatch_lhs_captured_ready [0:BE_WIDTH-1];
     reg [31:0] dispatch_lhs_captured_value [0:BE_WIDTH-1];
@@ -270,36 +279,116 @@ module rv32_integer_reservation_station #(
                 entry_rhs_ready[effective_entry_index];
             effective_rhs_value[effective_entry_index] =
                 entry_rhs_value[effective_entry_index];
+            issue_eff_lhs_ready[effective_entry_index] =
+                entry_lhs_ready[effective_entry_index];
+            issue_eff_lhs_value[effective_entry_index] =
+                entry_lhs_value[effective_entry_index];
+            issue_eff_rhs_ready[effective_entry_index] =
+                entry_rhs_ready[effective_entry_index];
+            issue_eff_rhs_value[effective_entry_index] =
+                entry_rhs_value[effective_entry_index];
 
             if (!reset_i && !flush_i && !recover_i &&
                     entry_busy[effective_entry_index]) begin
-                for (effective_broadcast_index = 0;
-                        effective_broadcast_index < BE_WIDTH;
-                        effective_broadcast_index =
-                            effective_broadcast_index + 1) begin
-                    if (!effective_lhs_ready[effective_entry_index] &&
-                            broadcast_valid_i[effective_broadcast_index] &&
-                            (broadcast_phys_i[
-                                effective_broadcast_index*
-                                    PHYS_REG_ADDR_WIDTH +:
-                                PHYS_REG_ADDR_WIDTH] ==
-                            entry_lhs_phys[effective_entry_index])) begin
-                        effective_lhs_ready[effective_entry_index] = 1'b1;
-                        effective_lhs_value[effective_entry_index] =
-                            broadcast_value_i[
-                                effective_broadcast_index*32 +: 32];
+                if (DISPATCH_CAPTURE_BYPASS == 0) begin
+                    // Broadcast physical tags are unique per cycle in core; check in parallel.
+                    if (!entry_lhs_ready[effective_entry_index]) begin
+                        effective_lhs_value[effective_entry_index] = 32'd0;
+                        issue_eff_lhs_value[effective_entry_index] = 32'd0;
+                        for (effective_broadcast_index = 0;
+                                effective_broadcast_index < BROADCAST_WIDTH;
+                                effective_broadcast_index =
+                                    effective_broadcast_index + 1) begin
+                            if (broadcast_valid_i[effective_broadcast_index] &&
+                                    (broadcast_phys_i[
+                                        effective_broadcast_index*
+                                            PHYS_REG_ADDR_WIDTH +:
+                                        PHYS_REG_ADDR_WIDTH] ==
+                                    entry_lhs_phys[effective_entry_index])) begin
+                                effective_lhs_ready[effective_entry_index] = 1'b1;
+                                effective_lhs_value[effective_entry_index] =
+                                    effective_lhs_value[effective_entry_index] |
+                                    broadcast_value_i[
+                                        effective_broadcast_index*32 +: 32];
+                                if (effective_broadcast_index < SAME_CYCLE_BROADCAST_WIDTH) begin
+                                    issue_eff_lhs_ready[effective_entry_index] = 1'b1;
+                                    issue_eff_lhs_value[effective_entry_index] =
+                                        issue_eff_lhs_value[effective_entry_index] |
+                                        broadcast_value_i[
+                                            effective_broadcast_index*32 +: 32];
+                                end
+                            end
+                        end
                     end
-                    if (!effective_rhs_ready[effective_entry_index] &&
-                            broadcast_valid_i[effective_broadcast_index] &&
-                            (broadcast_phys_i[
-                                effective_broadcast_index*
-                                    PHYS_REG_ADDR_WIDTH +:
-                                PHYS_REG_ADDR_WIDTH] ==
-                            entry_rhs_phys[effective_entry_index])) begin
-                        effective_rhs_ready[effective_entry_index] = 1'b1;
-                        effective_rhs_value[effective_entry_index] =
-                            broadcast_value_i[
-                                effective_broadcast_index*32 +: 32];
+                    if (!entry_rhs_ready[effective_entry_index]) begin
+                        effective_rhs_value[effective_entry_index] = 32'd0;
+                        issue_eff_rhs_value[effective_entry_index] = 32'd0;
+                        for (effective_broadcast_index = 0;
+                                effective_broadcast_index < BROADCAST_WIDTH;
+                                effective_broadcast_index =
+                                    effective_broadcast_index + 1) begin
+                            if (broadcast_valid_i[effective_broadcast_index] &&
+                                    (broadcast_phys_i[
+                                        effective_broadcast_index*
+                                            PHYS_REG_ADDR_WIDTH +:
+                                        PHYS_REG_ADDR_WIDTH] ==
+                                    entry_rhs_phys[effective_entry_index])) begin
+                                effective_rhs_ready[effective_entry_index] = 1'b1;
+                                effective_rhs_value[effective_entry_index] =
+                                    effective_rhs_value[effective_entry_index] |
+                                    broadcast_value_i[
+                                        effective_broadcast_index*32 +: 32];
+                                if (effective_broadcast_index < SAME_CYCLE_BROADCAST_WIDTH) begin
+                                    issue_eff_rhs_ready[effective_entry_index] = 1'b1;
+                                    issue_eff_rhs_value[effective_entry_index] =
+                                        issue_eff_rhs_value[effective_entry_index] |
+                                        broadcast_value_i[
+                                            effective_broadcast_index*32 +: 32];
+                                end
+                            end
+                        end
+                    end
+                end else begin
+                    for (effective_broadcast_index = 0;
+                            effective_broadcast_index < BROADCAST_WIDTH;
+                            effective_broadcast_index =
+                                effective_broadcast_index + 1) begin
+                        if (!effective_lhs_ready[effective_entry_index] &&
+                                broadcast_valid_i[effective_broadcast_index] &&
+                                (broadcast_phys_i[
+                                    effective_broadcast_index*
+                                        PHYS_REG_ADDR_WIDTH +:
+                                    PHYS_REG_ADDR_WIDTH] ==
+                                entry_lhs_phys[effective_entry_index])) begin
+                            effective_lhs_ready[effective_entry_index] = 1'b1;
+                            effective_lhs_value[effective_entry_index] =
+                                broadcast_value_i[
+                                    effective_broadcast_index*32 +: 32];
+                            if (effective_broadcast_index < SAME_CYCLE_BROADCAST_WIDTH) begin
+                                issue_eff_lhs_ready[effective_entry_index] = 1'b1;
+                                issue_eff_lhs_value[effective_entry_index] =
+                                    broadcast_value_i[
+                                        effective_broadcast_index*32 +: 32];
+                            end
+                        end
+                        if (!effective_rhs_ready[effective_entry_index] &&
+                                broadcast_valid_i[effective_broadcast_index] &&
+                                (broadcast_phys_i[
+                                    effective_broadcast_index*
+                                        PHYS_REG_ADDR_WIDTH +:
+                                    PHYS_REG_ADDR_WIDTH] ==
+                                entry_rhs_phys[effective_entry_index])) begin
+                            effective_rhs_ready[effective_entry_index] = 1'b1;
+                            effective_rhs_value[effective_entry_index] =
+                                broadcast_value_i[
+                                    effective_broadcast_index*32 +: 32];
+                            if (effective_broadcast_index < SAME_CYCLE_BROADCAST_WIDTH) begin
+                                issue_eff_rhs_ready[effective_entry_index] = 1'b1;
+                                issue_eff_rhs_value[effective_entry_index] =
+                                    broadcast_value_i[
+                                        effective_broadcast_index*32 +: 32];
+                            end
+                        end
                     end
                 end
             end
@@ -320,7 +409,7 @@ module rv32_integer_reservation_station #(
             dispatch_rhs_captured_value[capture_lane_index] =
                 dispatch_rhs_value_i[capture_lane_index*32 +: 32];
 
-            if (!reset_i && !flush_i && !recover_i) begin
+            if (DISPATCH_CAPTURE_BYPASS != 0 && !reset_i && !flush_i && !recover_i) begin
                 for (capture_broadcast_index = 0;
                         capture_broadcast_index < BE_WIDTH;
                         capture_broadcast_index =
@@ -363,7 +452,9 @@ module rv32_integer_reservation_station #(
     localparam TREE_PORTS = BE_WIDTH;
     localparam TREE_DATA_WIDTH = `RV32_OP_WIDTH + 128 + ROB_TAG_WIDTH;
     wire [TREE_ENTRIES-1:0] tree_valid;
+    /* verilator lint_off UNUSEDSIGNAL */
     wire [(TREE_ENTRIES*ROB_INDEX_WIDTH)-1:0] tree_age;
+    /* verilator lint_on UNUSEDSIGNAL */
     wire [(TREE_ENTRIES*TREE_DATA_WIDTH)-1:0] tree_input;
     wire [(TREE_PORTS*TREE_DATA_WIDTH)-1:0] tree_output;
     wire [TREE_PORTS-1:0] tree_selected_valid;
@@ -376,10 +467,12 @@ module rv32_integer_reservation_station #(
         for (tree_entry = 0; tree_entry < TREE_ENTRIES;
                 tree_entry = tree_entry + 1) begin: tree_candidate
             assign tree_valid[tree_entry] = entry_busy[tree_entry] &&
-                effective_lhs_ready[tree_entry] && effective_rhs_ready[tree_entry];
+                issue_eff_lhs_ready[tree_entry] && issue_eff_rhs_ready[tree_entry];
             assign tree_age[tree_entry*ROB_INDEX_WIDTH +: ROB_INDEX_WIDTH] =
-                rob_distance(entry_rob_tag[tree_entry][ROB_INDEX_WIDTH-1:0], rob_head_index_i);
-            assign tree_input[tree_entry*TREE_DATA_WIDTH +: TREE_DATA_WIDTH] = {entry_rob_tag[tree_entry], entry_immediate[tree_entry], entry_pc[tree_entry], effective_rhs_value[tree_entry], effective_lhs_value[tree_entry], entry_op[tree_entry]};
+                (AGE_ORDERED != 0) ?
+                rob_distance(entry_rob_tag[tree_entry][ROB_INDEX_WIDTH-1:0], rob_head_index_i) :
+                {ROB_INDEX_WIDTH{1'b0}};
+            assign tree_input[tree_entry*TREE_DATA_WIDTH +: TREE_DATA_WIDTH] = {entry_rob_tag[tree_entry], entry_immediate[tree_entry], entry_pc[tree_entry], issue_eff_rhs_value[tree_entry], issue_eff_lhs_value[tree_entry], entry_op[tree_entry]};
         end
         for (tree_port = 0; tree_port < TREE_PORTS;
                 tree_port = tree_port + 1) begin: tree_lock
@@ -388,13 +481,74 @@ module rv32_integer_reservation_station #(
                 issue_locked_slot[tree_port];
         end
     endgenerate
-    rv32_ranked_select #(.ENTRIES(TREE_ENTRIES), .PORTS(TREE_PORTS),
-        .SLOT_WIDTH(TREE_SLOT_WIDTH), .AGE_WIDTH(ROB_INDEX_WIDTH),
-        .DATA_WIDTH(TREE_DATA_WIDTH)) tree_issue (
-        .enable_i(!reset_i && !flush_i && !recover_i), .valid_i(tree_valid),
-        .age_i(tree_age), .data_i(tree_input), .locked_i(tree_locked),
-        .locked_slot_i(tree_locked_slot), .valid_o(tree_selected_valid),
-        .slot_o(tree_selected_slot), .mask_o(unused_tree_mask), .data_o(tree_output));
+    generate
+        if (BANKED_ISSUE != 0) begin: banked_issue_select
+            localparam integer SLOTS_PER_BANK = INT_RS_ENTRIES / BE_WIDTH;
+            wire banked_enable = !reset_i && !flush_i && !recover_i;
+            assign unused_tree_mask = {(TREE_PORTS*TREE_ENTRIES){1'b0}};
+            for (tree_port = 0; tree_port < TREE_PORTS;
+                    tree_port = tree_port + 1) begin: bank
+                wire [SLOTS_PER_BANK-1:0] bank_valid;
+                reg bank_found;
+                reg [TREE_SLOT_WIDTH-1:0] bank_slot_sel;
+                reg [TREE_DATA_WIDTH-1:0] bank_data_sel;
+                integer b_idx;
+                genvar bs;
+                for (bs = 0; bs < SLOTS_PER_BANK; bs = bs + 1) begin: bank_slot
+                    localparam integer FULL_SLOT = bs * BE_WIDTH + tree_port;
+                    assign bank_valid[bs] = tree_valid[FULL_SLOT];
+                end
+                always @* begin
+                    bank_found = 1'b0;
+                    bank_slot_sel = {TREE_SLOT_WIDTH{1'b0}};
+                    bank_data_sel = {TREE_DATA_WIDTH{1'b0}};
+                    b_idx = 0;
+                    if (banked_enable) begin
+                        if (tree_locked[tree_port]) begin
+                            bank_found = 1'b1;
+                            bank_slot_sel = tree_locked_slot[
+                                tree_port*TREE_SLOT_WIDTH +: TREE_SLOT_WIDTH];
+                            for (b_idx = 0; b_idx < SLOTS_PER_BANK;
+                                    b_idx = b_idx + 1) begin
+                                if (tree_locked_slot[
+                                        tree_port*TREE_SLOT_WIDTH +:
+                                        TREE_SLOT_WIDTH] ==
+                                        (b_idx * BE_WIDTH + tree_port)) begin
+                                    bank_data_sel = tree_input[
+                                        (b_idx * BE_WIDTH + tree_port)*TREE_DATA_WIDTH +:
+                                        TREE_DATA_WIDTH];
+                                end
+                            end
+                        end else begin
+                            for (b_idx = 0; b_idx < SLOTS_PER_BANK;
+                                    b_idx = b_idx + 1) begin
+                                if (!bank_found && bank_valid[b_idx]) begin
+                                    bank_found = 1'b1;
+                                    bank_slot_sel = b_idx * BE_WIDTH + tree_port;
+                                    bank_data_sel = tree_input[
+                                        (b_idx * BE_WIDTH + tree_port)*TREE_DATA_WIDTH +:
+                                        TREE_DATA_WIDTH];
+                                end
+                            end
+                        end
+                    end
+                end
+                assign tree_selected_valid[tree_port] = bank_found;
+                assign tree_selected_slot[
+                    tree_port*TREE_SLOT_WIDTH +: TREE_SLOT_WIDTH] = bank_slot_sel;
+                assign tree_output[
+                    tree_port*TREE_DATA_WIDTH +: TREE_DATA_WIDTH] = bank_data_sel;
+            end
+        end else begin: ranked_issue_select
+            rv32_ranked_select #(.ENTRIES(TREE_ENTRIES), .PORTS(TREE_PORTS),
+                .SLOT_WIDTH(TREE_SLOT_WIDTH), .AGE_WIDTH(ROB_INDEX_WIDTH),
+                .DATA_WIDTH(TREE_DATA_WIDTH)) tree_issue (
+                .enable_i(!reset_i && !flush_i && !recover_i), .valid_i(tree_valid),
+                .age_i(tree_age), .data_i(tree_input), .locked_i(tree_locked),
+                .locked_slot_i(tree_locked_slot), .valid_o(tree_selected_valid),
+                .slot_o(tree_selected_slot), .mask_o(unused_tree_mask), .data_o(tree_output));
+        end
+    endgenerate
     always @* begin
         issue_valid_reg = tree_selected_valid;
         for (selection_port_index = 0; selection_port_index < BE_WIDTH;
@@ -559,20 +713,8 @@ module rv32_integer_reservation_station #(
             for (sequential_entry_index = 0;
                     sequential_entry_index < INT_RS_ENTRIES;
                     sequential_entry_index = sequential_entry_index + 1) begin
+                // Only busy resets; allocation initializes all payload fields.
                 entry_busy[sequential_entry_index] <= 1'b0;
-                entry_op[sequential_entry_index] <= `RV32_OP_INVALID;
-                entry_pc[sequential_entry_index] <= 32'd0;
-                entry_immediate[sequential_entry_index] <= 32'd0;
-                entry_rob_tag[sequential_entry_index] <=
-                    {ROB_TAG_WIDTH{1'b0}};
-                entry_lhs_ready[sequential_entry_index] <= 1'b0;
-                entry_lhs_value[sequential_entry_index] <= 32'd0;
-                entry_lhs_phys[sequential_entry_index] <=
-                    {PHYS_REG_ADDR_WIDTH{1'b0}};
-                entry_rhs_ready[sequential_entry_index] <= 1'b0;
-                entry_rhs_value[sequential_entry_index] <= 32'd0;
-                entry_rhs_phys[sequential_entry_index] <=
-                    {PHYS_REG_ADDR_WIDTH{1'b0}};
             end
             for (sequential_port_index = 0;
                     sequential_port_index < BE_WIDTH;
@@ -588,19 +730,6 @@ module rv32_integer_reservation_station #(
                     sequential_entry_index = sequential_entry_index + 1) begin
                 if (rollback_remove_mask_reg[sequential_entry_index]) begin
                     entry_busy[sequential_entry_index] <= 1'b0;
-                    entry_op[sequential_entry_index] <= `RV32_OP_INVALID;
-                    entry_pc[sequential_entry_index] <= 32'd0;
-                    entry_immediate[sequential_entry_index] <= 32'd0;
-                    entry_rob_tag[sequential_entry_index] <=
-                        {ROB_TAG_WIDTH{1'b0}};
-                    entry_lhs_ready[sequential_entry_index] <= 1'b0;
-                    entry_lhs_value[sequential_entry_index] <= 32'd0;
-                    entry_lhs_phys[sequential_entry_index] <=
-                        {PHYS_REG_ADDR_WIDTH{1'b0}};
-                    entry_rhs_ready[sequential_entry_index] <= 1'b0;
-                    entry_rhs_value[sequential_entry_index] <= 32'd0;
-                    entry_rhs_phys[sequential_entry_index] <=
-                        {PHYS_REG_ADDR_WIDTH{1'b0}};
                 end
             end
             for (sequential_port_index = 0;
@@ -640,7 +769,7 @@ module rv32_integer_reservation_station #(
                     sequential_entry_index < INT_RS_ENTRIES;
                     sequential_entry_index = sequential_entry_index + 1) begin
                 if (entry_allocate_valid_reg[sequential_entry_index] &&
-                        dispatch_fire_i && dispatch_ready_reg) begin
+                        dispatch_ready_reg) begin
                     for (sequential_dispatch_lane_index = 0;
                             sequential_dispatch_lane_index < BE_WIDTH;
                             sequential_dispatch_lane_index =
@@ -650,7 +779,9 @@ module rv32_integer_reservation_station #(
                                 (allocation_slot_reg[
                                     sequential_dispatch_lane_index] ==
                                 sequential_entry_index)) begin
-                            entry_busy[sequential_entry_index] <= 1'b1;
+                            // Idle slots capture payload without gating on dispatch_fire_i.
+                            if (dispatch_fire_i)
+                                entry_busy[sequential_entry_index] <= 1'b1;
                             entry_op[sequential_entry_index] <=
                                 dispatch_op_i[
                                     sequential_dispatch_lane_index*
@@ -694,19 +825,6 @@ module rv32_integer_reservation_station #(
                 end else if (issue_remove_mask_reg[
                         sequential_entry_index]) begin
                     entry_busy[sequential_entry_index] <= 1'b0;
-                    entry_op[sequential_entry_index] <= `RV32_OP_INVALID;
-                    entry_pc[sequential_entry_index] <= 32'd0;
-                    entry_immediate[sequential_entry_index] <= 32'd0;
-                    entry_rob_tag[sequential_entry_index] <=
-                        {ROB_TAG_WIDTH{1'b0}};
-                    entry_lhs_ready[sequential_entry_index] <= 1'b0;
-                    entry_lhs_value[sequential_entry_index] <= 32'd0;
-                    entry_lhs_phys[sequential_entry_index] <=
-                        {PHYS_REG_ADDR_WIDTH{1'b0}};
-                    entry_rhs_ready[sequential_entry_index] <= 1'b0;
-                    entry_rhs_value[sequential_entry_index] <= 32'd0;
-                    entry_rhs_phys[sequential_entry_index] <=
-                        {PHYS_REG_ADDR_WIDTH{1'b0}};
                 end else if (entry_busy[sequential_entry_index]) begin
                     if (!entry_lhs_ready[sequential_entry_index] &&
                             effective_lhs_ready[sequential_entry_index]) begin

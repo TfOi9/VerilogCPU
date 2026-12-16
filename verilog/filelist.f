@@ -13,6 +13,7 @@
 ../rtl/rv32_memory_reservation_station.v
 ../rtl/rv32_load_store_queue.v
 ../rtl/rv32_completion_writeback_network.v
+../rtl/rv32_direct_completion_network.v
 ../rtl/rv32_l1_instruction_cache.v
 ../rtl/rv32_l1_data_cache.v
 ../rtl/rv32_l1_cache_axi_bridge.v

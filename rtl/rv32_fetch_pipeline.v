@@ -7,7 +7,8 @@ module rv32_fetch_pipeline #(
     parameter FETCH_QUEUE_ENTRIES = 8,
     parameter FETCH_QUEUE_INDEX_WIDTH = 3,
     parameter FETCH_LINE_BUFFER_ENTRIES = 4,
-    parameter FETCH_LINE_BUFFER_SRAM = 0
+    parameter FETCH_LINE_BUFFER_SRAM = 0,
+    parameter REDIRECT_GATES_FETCH_VALID = 1
 ) (
     input  wire                                         clk_i,
     input  wire                                         reset_i,
@@ -173,6 +174,28 @@ module rv32_fetch_pipeline #(
         end
     endfunction
 
+    function [31:0] fast_add32;
+        input [31:0] a;
+        input [31:0] b;
+        reg [31:0] p_xor;
+        reg [30:0] p0, g0, p1, g1, p2, g2, p3, g3, p4, g4, g5;
+        begin
+            p_xor = a ^ b;
+            p0 = {p_xor[30:1], 1'b0};
+            g0 = a[30:0] & b[30:0];
+            g1 = g0 | (p0 & {g0[29:0], 1'b0});
+            p1 = p0 & {p0[29:0], 1'b0};
+            g2 = g1 | (p1 & {g1[28:0], 2'b00});
+            p2 = p1 & {p1[28:0], 2'b00};
+            g3 = g2 | (p2 & {g2[26:0], 4'b0000});
+            p3 = p2 & {p2[26:0], 4'b0000};
+            g4 = g3 | (p3 & {g3[22:0], 8'd0});
+            p4 = p3 & {p3[22:0], 8'd0};
+            g5 = g4 | (p4 & {g4[14:0], 16'd0});
+            fast_add32 = p_xor ^ {g5, 1'b0};
+        end
+    endfunction
+
     function [FETCH_QUEUE_INDEX_WIDTH-1:0] queue_index_add;
         input [FETCH_QUEUE_INDEX_WIDTH-1:0] base;
         input integer offset;
@@ -250,6 +273,16 @@ module rv32_fetch_pipeline #(
     );
     /* verilator lint_on PINCONNECTEMPTY */
 
+    /* verilator lint_off UNUSEDSIGNAL */
+    wire [31:0] req_words_int = words_from_offset(next_request_pc_reg[3:2]);
+    /* verilator lint_on UNUSEDSIGNAL */
+    wire [31:0] next_request_fallthrough =
+        fast_add32(next_request_pc_reg, {req_words_int[29:0], 2'b00});
+    wire [31:0] response_next_line_pc =
+        fast_add32({response_pc[31:4], 2'b00, response_pc[1:0]}, 32'd16);
+    wire response_ready_no_redirect;
+    wire response_enqueue_write;
+
     always @* begin
         early_query_valid = 0;
         early_query_pc = 0;
@@ -257,14 +290,16 @@ module rv32_fetch_pipeline #(
                 early_lane_index = early_lane_index + 1) begin
             early_query_valid[early_lane_index] =
                 early_lane_index < words_from_offset(next_request_pc_reg[3:2]);
-            early_query_pc[early_lane_index*32 +: 32] =
-                next_request_pc_reg + early_lane_index*4;
+            early_query_pc[early_lane_index*32 +: 32] = {
+                next_request_pc_reg[31:4],
+                next_request_pc_reg[3:2] + early_lane_index[1:0],
+                next_request_pc_reg[1:0]
+            };
         end
     end
 
     always @* begin
-        next_request_prediction = next_request_pc_reg +
-            words_from_offset(next_request_pc_reg[3:2])*4;
+        next_request_prediction = next_request_fallthrough;
         early_redirect_found = 1'b0;
         for (early_select_index = 0; early_select_index < FE_WIDTH;
                 early_select_index = early_select_index + 1) begin
@@ -326,7 +361,7 @@ module rv32_fetch_pipeline #(
         local_response_line_reg : icache_response_line_i;
     assign response_error = !local_response_valid_reg && icache_response_error_i;
     assign response_next_pc = predicted_redirect ? predicted_redirect_pc :
-        response_pc + candidate_count*4;
+        fast_add32(response_pc, {27'd0, candidate_count[2:0], 2'b00});
     assign response_path_mismatch = response_next_pc != request_next_pc[request_head_reg];
     assign icache_flush_o = !reset_i &&
         (redirect_valid_i || icache_flush_reg);
@@ -336,9 +371,12 @@ module rv32_fetch_pipeline #(
     assign icache_request_valid_o = request_available && !local_request_valid &&
         (!local_response_valid_reg || response_enqueue_fire);
     assign icache_request_pc_o = next_request_pc_reg;
-    assign response_ready = !reset_i && !redirect_valid_i &&
+    assign response_ready_no_redirect = !reset_i &&
         !icache_flush_reg && (!response_matches_head ||
             (available_count >= enqueue_count));
+    assign response_ready = response_ready_no_redirect && !redirect_valid_i;
+    assign response_enqueue_write = response_valid &&
+        response_ready_no_redirect && response_matches_head;
     assign icache_response_ready_o = response_ready && !local_response_valid_reg;
 
     assign fetch_valid_o = fetch_valid_reg;
@@ -399,7 +437,7 @@ module rv32_fetch_pipeline #(
                 output_lane_index = output_lane_index + 1) begin
             if (output_lane_index < queue_occupancy_reg) begin
                 fetch_valid_reg[output_lane_index] = !reset_i &&
-                    !redirect_valid_i;
+                    ((REDIRECT_GATES_FETCH_VALID == 0) || !redirect_valid_i);
                 fetch_pc_reg[output_lane_index*32 +: 32] =
                     queue_pc[queue_index_add(queue_head_reg,
                         output_lane_index)];
@@ -415,7 +453,7 @@ module rv32_fetch_pipeline #(
                         output_lane_index)];
                 if ((dequeue_count == output_lane_index) &&
                         fetch_ready_i[output_lane_index] &&
-                        !reset_i && !redirect_valid_i)
+                        !reset_i)
                     dequeue_count = dequeue_count + 1;
             end
         end
@@ -437,8 +475,11 @@ module rv32_fetch_pipeline #(
                     !response_error &&
                     (candidate_lane_index < candidate_count)) begin
                 candidate_valid[candidate_lane_index] = 1'b1;
-                candidate_pc[candidate_lane_index*32 +: 32] =
-                    response_pc + candidate_lane_index*4;
+                candidate_pc[candidate_lane_index*32 +: 32] = {
+                    response_pc[31:4],
+                    response_pc[3:2] + candidate_lane_index[1:0],
+                    response_pc[1:0]
+                };
                 candidate_instruction[candidate_lane_index*32 +: 32] =
                     response_line[
                         (response_pc[3:2] +
@@ -465,7 +506,11 @@ module rv32_fetch_pipeline #(
                     (prediction_next_pc[enqueue_lane_index*32 +: 2] ==
                         2'b00)) ?
                     prediction_next_pc[enqueue_lane_index*32 +: 32] :
-                    candidate_pc[enqueue_lane_index*32 +: 32] + 32'd4;
+                    ((candidate_pc[enqueue_lane_index*32+2 +: 2] == 2'b11) ?
+                        response_next_line_pc :
+                        {candidate_pc[enqueue_lane_index*32+4 +: 28],
+                         candidate_pc[enqueue_lane_index*32+2 +: 2] + 2'b01,
+                         candidate_pc[enqueue_lane_index*32 +: 2]});
             enqueue_error[enqueue_lane_index] = 1'b0;
 
             if (!redirect_found && candidate_valid[enqueue_lane_index] &&
@@ -487,7 +532,9 @@ module rv32_fetch_pipeline #(
             enqueue_pc[0] = response_pc;
             enqueue_instruction[0] = 32'd0;
             enqueue_predicted_next_pc[0] =
-                response_pc + 32'd4;
+                (response_pc[3:2] == 2'b11) ?
+                    response_next_line_pc :
+                    {response_pc[31:4], response_pc[3:2] + 2'b01, response_pc[1:0]};
             enqueue_error[0] = 1'b1;
         end
 
@@ -534,6 +581,33 @@ module rv32_fetch_pipeline #(
         end
     end
 
+    always @(posedge clk_i) begin : queue_write_block
+        /* verilator lint_off VARHIDDEN */
+        integer sequential_lane_index;
+        /* verilator lint_on VARHIDDEN */
+        if (response_enqueue_write) begin
+            for (sequential_lane_index = 0;
+                    sequential_lane_index < FE_WIDTH;
+                    sequential_lane_index = sequential_lane_index + 1) begin
+                if (sequential_lane_index < enqueue_count) begin
+                        queue_pc[queue_index_add(queue_tail_reg,
+                            sequential_lane_index)] <=
+                            enqueue_pc[sequential_lane_index];
+                        queue_instruction[queue_index_add(queue_tail_reg,
+                            sequential_lane_index)] <=
+                            enqueue_instruction[sequential_lane_index];
+                        queue_predicted_next_pc[queue_index_add(
+                            queue_tail_reg, sequential_lane_index)] <=
+                            enqueue_predicted_next_pc[
+                                sequential_lane_index];
+                        queue_error[queue_index_add(queue_tail_reg,
+                            sequential_lane_index)] <=
+                            enqueue_error[sequential_lane_index];
+                end
+            end
+        end
+    end
+
     always @(posedge clk_i) begin
         if (reset_i) begin
             queue_head_reg <= {FETCH_QUEUE_INDEX_WIDTH{1'b0}};
@@ -572,25 +646,6 @@ module rv32_fetch_pipeline #(
             end
 
             if (response_enqueue_fire) begin
-                for (sequential_lane_index = 0;
-                        sequential_lane_index < FE_WIDTH;
-                        sequential_lane_index = sequential_lane_index + 1) begin
-                    if (sequential_lane_index < enqueue_count) begin
-                        queue_pc[queue_index_add(queue_tail_reg,
-                            sequential_lane_index)] <=
-                            enqueue_pc[sequential_lane_index];
-                        queue_instruction[queue_index_add(queue_tail_reg,
-                            sequential_lane_index)] <=
-                            enqueue_instruction[sequential_lane_index];
-                        queue_predicted_next_pc[queue_index_add(
-                            queue_tail_reg, sequential_lane_index)] <=
-                            enqueue_predicted_next_pc[
-                                sequential_lane_index];
-                        queue_error[queue_index_add(queue_tail_reg,
-                            sequential_lane_index)] <=
-                            enqueue_error[sequential_lane_index];
-                    end
-                end
                 queue_tail_reg <= queue_index_add(queue_tail_reg,
                     enqueue_count);
             end

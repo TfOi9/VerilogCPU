@@ -3,7 +3,8 @@
 module rv32_l1_instruction_cache #(
     parameter integer CACHE_SIZE_BYTES = 1024,
     parameter integer NUM_SETS = 64,
-    parameter integer NUM_WAYS = 1
+    parameter integer NUM_WAYS = 1,
+    parameter integer FLUSH_GATES_RESPONSE = 1
 ) (
     input  wire clk_i,
     input  wire reset_i,
@@ -119,9 +120,11 @@ module rv32_l1_instruction_cache #(
     assign s1_ready = !s1_valid || s2_ready;
     assign s0_ready = !s0_valid || s1_ready;
 
-    assign request_ready_o = !reset_i && !flush_i &&
+    assign request_ready_o = !reset_i &&
+        ((FLUSH_GATES_RESPONSE == 0) || !flush_i) &&
         (mode == MODE_RUN) && !s2_miss && s0_ready;
-    assign response_valid_o = !reset_i && !flush_i && r_valid;
+    assign response_valid_o = !reset_i &&
+        ((FLUSH_GATES_RESPONSE == 0) || !flush_i) && r_valid;
     assign response_pc_o = r_pc;
     assign response_line_o = r_line;
     assign response_error_o = r_error;

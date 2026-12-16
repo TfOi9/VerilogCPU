@@ -19,7 +19,8 @@ module rv32_load_store_queue #(
     parameter POSTED_STORES = 0,
     parameter LATE_STORE_CONFIRM = 0,
     parameter LOAD_VALUE_ENTRIES = 0,
-    parameter LOAD_FALLTHROUGH = 0
+    parameter LOAD_FALLTHROUGH = 0,
+    parameter PHYS_REG_ADDR_WIDTH = 6
 ) (
     input  wire clk_i,
     input  wire reset_i,
@@ -29,6 +30,7 @@ module rv32_load_store_queue #(
     input  wire alloc_fire_i,
     input  wire [BE_WIDTH-1:0] alloc_store_i,
     input  wire [(BE_WIDTH*ROB_TAG_WIDTH)-1:0] alloc_rob_tag_i,
+    input  wire [(BE_WIDTH*PHYS_REG_ADDR_WIDTH)-1:0] alloc_dest_phys_i,
     input  wire [(BE_WIDTH*`RV32_MEMORY_WIDTH)-1:0] alloc_width_i,
     input  wire [BE_WIDTH-1:0] alloc_unsigned_i,
     output reg alloc_ready_o,
@@ -56,6 +58,7 @@ module rv32_load_store_queue #(
     output wire completion_valid_o,
     input  wire completion_ready_i,
     output wire [ROB_TAG_WIDTH-1:0] completion_rob_tag_o,
+    output wire [PHYS_REG_ADDR_WIDTH-1:0] completion_dest_phys_o,
     output wire [31:0] completion_value_o,
     output wire completion_exception_valid_o,
     output wire [3:0] completion_exception_cause_o,
@@ -103,6 +106,7 @@ module rv32_load_store_queue #(
     reg load_unsigned [0:LSQ_ENTRIES-1];
     reg address_valid [0:LSQ_ENTRIES-1];
     reg [31:0] address [0:LSQ_ENTRIES-1];
+    reg [PHYS_REG_ADDR_WIDTH-1:0] dest_phys [0:LSQ_ENTRIES-1];
     reg data_valid [0:LSQ_ENTRIES-1];
     reg [31:0] store_data [0:LSQ_ENTRIES-1];
     reg fault_valid [0:LSQ_ENTRIES-1];
@@ -119,6 +123,7 @@ module rv32_load_store_queue #(
     wire [31:0] response_value;
     reg source_valid;
     reg [ROB_TAG_WIDTH-1:0] source_rob_tag;
+    reg [PHYS_REG_ADDR_WIDTH-1:0] source_dest_phys;
     reg [LSQ_TAG_WIDTH-1:0] source_lsq_tag;
     reg [31:0] source_value;
     reg source_exception_valid;
@@ -162,6 +167,7 @@ module rv32_load_store_queue #(
     reg [INFLIGHT_INDEX_WIDTH-1:0] inflight_tail;
     reg [INFLIGHT_INDEX_WIDTH:0] inflight_count;
     reg pending_valid [0:MAX_INFLIGHT-1];
+    reg [MAX_INFLIGHT-1:0] pending_load_live;
     reg [INFLIGHT_INDEX_WIDTH-1:0] request_id;
     wire [INFLIGHT_INDEX_WIDTH-1:0] response_slot = TAGGED_RESPONSES != 0 ?
         cache_response_id_i : inflight_head;
@@ -175,6 +181,7 @@ module rv32_load_store_queue #(
     reg pending_mmio [0:MAX_INFLIGHT-1];
     reg pending_discard [0:MAX_INFLIGHT-1];
     reg [ROB_TAG_WIDTH-1:0] pending_rob_tag [0:MAX_INFLIGHT-1];
+    reg [PHYS_REG_ADDR_WIDTH-1:0] pending_dest_phys [0:MAX_INFLIGHT-1];
     reg [LSQ_TAG_WIDTH-1:0] pending_lsq_tag [0:MAX_INFLIGHT-1];
     reg [31:0] pending_address [0:MAX_INFLIGHT-1];
     wire [INFLIGHT_INDEX_WIDTH-1:0] confirm_slot = cache_store_confirm_id_i;
@@ -273,23 +280,14 @@ module rv32_load_store_queue #(
     wire [LOAD_VALUE_INDEX_WIDTH-1:0] lv_request_index = LOAD_VALUE_ENTRIES == 1 ? 0 :
         (cache_request_address_o[2 +: LOAD_VALUE_INDEX_WIDTH] ^
          cache_request_address_o[2+LOAD_VALUE_INDEX_WIDTH +: LOAD_VALUE_INDEX_WIDTH]);
-    wire [LOAD_VALUE_TAG_WIDTH+31:0] lv_lookup_tree [0:2*LOAD_VALUE_STORAGE-2];
-    wire [LOAD_VALUE_TAG_WIDTH-1:0] lv_lookup_tag = lv_lookup_tree[0][LOAD_VALUE_TAG_WIDTH+31:32];
-    wire [31:0] lv_lookup_data = lv_lookup_tree[0][31:0];
-    genvar lv_read_leaf, lv_read_node;
-    generate
-        for (lv_read_leaf = 0; lv_read_leaf < LOAD_VALUE_STORAGE;
-                lv_read_leaf = lv_read_leaf + 1) begin: value_read_leaf
-            assign lv_lookup_tree[LOAD_VALUE_STORAGE-1+lv_read_leaf] =
-                lv_lookup_index == lv_read_leaf && lv_valid[lv_read_leaf] ?
-                {lv_tag[lv_read_leaf], lv_data[lv_read_leaf]} : 0;
-        end
-        for (lv_read_node = 0; lv_read_node < LOAD_VALUE_STORAGE-1;
-                lv_read_node = lv_read_node + 1) begin: value_read_node
-            assign lv_lookup_tree[lv_read_node] =
-                lv_lookup_tree[2*lv_read_node+1] | lv_lookup_tree[2*lv_read_node+2];
-        end
-    endgenerate
+    wire [LOAD_VALUE_TAG_WIDTH+31:0] lv_raw_entry =
+        {lv_tag[lv_lookup_index], lv_data[lv_lookup_index]};
+    wire [LOAD_VALUE_TAG_WIDTH+31:0] lv_lookup_tree [0:0];
+    assign lv_lookup_tree[0] = lv_valid[lv_lookup_index] ?
+        lv_raw_entry : {(LOAD_VALUE_TAG_WIDTH+32){1'b0}};
+    wire [LOAD_VALUE_TAG_WIDTH-1:0] lv_lookup_tag =
+        lv_raw_entry[LOAD_VALUE_TAG_WIDTH+31:32];
+    wire [31:0] lv_lookup_data = lv_raw_entry[31:0];
     wire lv_hit = LOAD_VALUE_ENTRIES != 0 && lv_valid[lv_lookup_index] &&
         lv_lookup_tag == load_address_i[LOAD_VALUE_TAG_HIGH:LOAD_VALUE_TAG_LOW];
     wire lv_capture = load_address_valid_i && load_address_ready_o && lv_hit &&
@@ -514,9 +512,10 @@ module rv32_load_store_queue #(
             bytes = size_bytes(code);
             if (bytes == 0 || (addr & (bytes-1)) != 0)
                 address_fault = 1'b1;
-            else if (addr == 32'h80000000)
-                address_fault = !store_value ||
-                    code != `RV32_MEMORY_WORD;
+            else if (store_value && addr == 32'h80000000)
+                address_fault = code != `RV32_MEMORY_WORD;
+            else if ((MEMORY_BYTES & (MEMORY_BYTES - 1)) == 0)
+                address_fault = (addr & ~(MEMORY_BYTES - 1)) != 32'd0;
             else
                 address_fault = addr > MEMORY_BYTES - bytes;
         end
@@ -571,14 +570,29 @@ module rv32_load_store_queue #(
         end
     end
 
+    wire [31:0] slot_response_value [0:MAX_INFLIGHT-1];
+    genvar rsp_slot_idx;
+    generate
+        for (rsp_slot_idx = 0; rsp_slot_idx < MAX_INFLIGHT;
+                rsp_slot_idx = rsp_slot_idx + 1) begin : gen_rsp_val
+            assign slot_response_value[rsp_slot_idx] = cache_response_error_i ? 32'd0 :
+                extend_value(
+                    cache_response_read_data_i >> (pending_address[rsp_slot_idx][1:0]*8),
+                    pending_width[rsp_slot_idx],
+                    pending_unsigned[rsp_slot_idx]);
+        end
+    endgenerate
+
     assign response_payload = LOAD_FALLTHROUGH != 0 && !source_valid;
     assign response_bypass = LOAD_FALLTHROUGH != 0 && !source_valid &&
-        inflight && !inflight_write && !inflight_discard && inflight_match &&
-        cache_response_valid_i;
-    assign response_value = cache_response_error_i ? 32'd0 :
-        extend_value(cache_response_read_data_i >> (inflight_address[1:0]*8),
-            FAST_RETURN != 0 ? pending_width[response_slot] : width[inflight_slot],
-            FAST_RETURN != 0 ? pending_unsigned[response_slot] : load_unsigned[inflight_slot]);
+        cache_response_valid_i &&
+        (FAST_RETURN != 0 ? pending_load_live[response_slot] :
+            (inflight && !inflight_write && !inflight_discard && inflight_match));
+    assign response_value = (FAST_RETURN != 0) ?
+        slot_response_value[response_slot] :
+        (cache_response_error_i ? 32'd0 :
+            extend_value(cache_response_read_data_i >> (inflight_address[1:0]*8),
+                width[inflight_slot], load_unsigned[inflight_slot]));
 
     assign direct_load = FAST_RETURN != 0 && !request_valid &&
         incoming_load_request && request_candidate < 0 &&
@@ -633,6 +647,8 @@ module rv32_load_store_queue #(
     assign completion_valid_o = !reset_i && !flush_i && !recover_i &&
         (source_valid || response_bypass);
     assign completion_rob_tag_o = response_payload ? inflight_rob_tag : source_rob_tag;
+    assign completion_dest_phys_o = response_payload ?
+        pending_dest_phys[response_slot] : source_dest_phys;
     assign completion_value_o = response_payload ? response_value : source_value;
     assign completion_exception_valid_o = response_payload ?
         cache_response_error_i : source_exception_valid;
@@ -640,10 +656,12 @@ module rv32_load_store_queue #(
         (cache_response_error_i ? 4'd5 : 4'd0) : source_exception_cause;
     assign completion_exception_tval_o = response_payload ?
         (cache_response_error_i ? inflight_address : 32'd0) : source_exception_tval;
-    assign cache_request_valid_o = !reset_i && !flush_i && !recover_i &&
-        ((request_valid && !prepared_store_waiting) || direct_load) &&
-        (inflight_count < MAX_INFLIGHT || response_fire) &&
-        ((request_valid && request_mmio) ? !inflight : !(inflight && inflight_mmio));
+    assign cache_request_valid_o = (request_valid && request_mmio) ?
+        (!reset_i && !flush_i && !recover_i && !prepared_store_waiting && !inflight) :
+        (!reset_i && !flush_i && !recover_i &&
+            ((request_valid && !prepared_store_waiting) || direct_load) &&
+            (inflight_count < MAX_INFLIGHT || response_fire) &&
+            !(inflight && inflight_mmio));
     assign cache_request_write_o = request_valid && request_write;
     assign cache_request_address_o = direct_payload ?
         {load_address_i[31:2], 2'b00} : request_address;
@@ -1025,6 +1043,7 @@ module rv32_load_store_queue #(
             inflight_head <= 0;
             inflight_tail <= 0;
             inflight_count <= 0;
+            pending_load_live <= {MAX_INFLIGHT{1'b0}};
             for (pending_index = 0; pending_index < MAX_INFLIGHT;
                     pending_index = pending_index + 1) begin
                 pending_valid[pending_index] <= 1'b0;
@@ -1035,14 +1054,21 @@ module rv32_load_store_queue #(
                 pending_mmio[pending_index] <= 1'b0;
                 pending_discard[pending_index] <= 1'b0;
                 pending_rob_tag[pending_index] <= 0;
+                pending_dest_phys[pending_index] <= 0;
                 pending_lsq_tag[pending_index] <= 0;
                 pending_address[pending_index] <= 0;
             end
         end else begin
             if (confirm_match)
                 pending_posted[confirm_slot] <= 1'b1;
-            if (response_fire) pending_valid[response_slot] <= 1'b0;
-            if (request_fire) pending_valid[accepted_slot] <= 1'b1;
+            if (response_fire) begin
+                pending_valid[response_slot] <= 1'b0;
+                pending_load_live[response_slot] <= 1'b0;
+            end
+            if (request_fire) begin
+                pending_valid[accepted_slot] <= 1'b1;
+                pending_load_live[accepted_slot] <= !cache_request_write_o;
+            end
             case ({request_fire, response_fire})
                 2'b10: inflight_count <= inflight_count + 1'b1;
                 2'b01: inflight_count <= inflight_count - 1'b1;
@@ -1051,6 +1077,10 @@ module rv32_load_store_queue #(
             if (request_fire) begin
                 inflight_tail <= (MAX_INFLIGHT == 1) ? 0 :
                     inflight_tail + 1'b1;
+            end
+            if (direct_payload ?
+                    (load_address_valid_i && load_address_ready_o && direct_id_found) :
+                    request_fire) begin
                 pending_width[accepted_slot] <= width[accepted_lsq_tag[LSQ_INDEX_WIDTH-1:0]];
                 pending_unsigned[accepted_slot] <= load_unsigned[accepted_lsq_tag[LSQ_INDEX_WIDTH-1:0]];
                 pending_write[accepted_slot] <= cache_request_write_o;
@@ -1059,6 +1089,8 @@ module rv32_load_store_queue #(
                 pending_mmio[accepted_slot] <= cache_request_mmio_o;
                 pending_discard[accepted_slot] <= 1'b0;
                 pending_rob_tag[accepted_slot] <= accepted_rob_tag;
+                pending_dest_phys[accepted_slot] <=
+                    dest_phys[accepted_lsq_tag[LSQ_INDEX_WIDTH-1:0]];
                 pending_lsq_tag[accepted_slot] <= accepted_lsq_tag;
                 pending_address[accepted_slot] <=
                     direct_payload ? load_address_i :
@@ -1070,17 +1102,20 @@ module rv32_load_store_queue #(
             // Accepted requests survive flush until their ordered responses drain.
             for (pending_index = 0; pending_index < MAX_INFLIGHT;
                     pending_index = pending_index + 1) begin
-                if (flush_i)
+                if (flush_i) begin
                     pending_discard[pending_index] <= 1'b1;
-                else if (recover_i)
+                    pending_load_live[pending_index] <= 1'b0;
+                end else if (recover_i)
                     for (pending_lane = 0; pending_lane < RECOVERY_WIDTH;
                             pending_lane = pending_lane + 1)
                         if (rollback_valid_i[pending_lane] &&
                                 pending_lsq_tag[pending_index] == rollback_lsq_tag_i[
                                     pending_lane*LSQ_TAG_WIDTH +: LSQ_TAG_WIDTH] &&
                                 pending_rob_tag[pending_index] == rollback_rob_tag_i[
-                                    pending_lane*ROB_TAG_WIDTH +: ROB_TAG_WIDTH])
+                                    pending_lane*ROB_TAG_WIDTH +: ROB_TAG_WIDTH]) begin
                             pending_discard[pending_index] <= 1'b1;
+                            pending_load_live[pending_index] <= 1'b0;
+                        end
             end
         end
     end
@@ -1094,6 +1129,7 @@ module rv32_load_store_queue #(
                 next_generation[sequential_index] <= 0;
                 is_store[sequential_index] <= 1'b0;
                 rob_tag[sequential_index] <= 0;
+                dest_phys[sequential_index] <= 0;
                 width[sequential_index] <= `RV32_MEMORY_NONE;
                 load_unsigned[sequential_index] <= 1'b0;
                 address_valid[sequential_index] <= 1'b0;
@@ -1111,6 +1147,7 @@ module rv32_load_store_queue #(
             end
             source_valid <= 1'b0;
             source_rob_tag <= 0;
+            source_dest_phys <= 0;
             source_lsq_tag <= 0;
             source_value <= 0;
             source_exception_valid <= 1'b0;
@@ -1190,6 +1227,7 @@ module rv32_load_store_queue #(
                             if (response_bypass && completion_ready_i)
                                 busy[inflight_slot] <= 1'b0;
                             source_rob_tag <= inflight_rob_tag;
+                            source_dest_phys <= pending_dest_phys[response_slot];
                             source_lsq_tag <= inflight_lsq_tag;
                             raw_value = cache_response_read_data_i >>
                                 (inflight_address[1:0]*8);
@@ -1212,6 +1250,8 @@ module rv32_load_store_queue #(
                         source_candidate >= 0) begin
                     source_valid <= 1'b1;
                     source_rob_tag <= rob_tag[source_candidate];
+                    source_dest_phys <= is_store[source_candidate] ?
+                        {PHYS_REG_ADDR_WIDTH{1'b0}} : dest_phys[source_candidate];
                     source_lsq_tag <= {generation[source_candidate],
                         source_candidate[LSQ_INDEX_WIDTH-1:0]};
                     source_exception_tval <= address[source_candidate];
@@ -1237,6 +1277,7 @@ module rv32_load_store_queue #(
                         (fast_store_address || fast_store_data)) begin
                     source_valid <= 1'b1;
                     source_rob_tag <= rob_tag[fast_store_slot];
+                    source_dest_phys <= {PHYS_REG_ADDR_WIDTH{1'b0}};
                     source_lsq_tag <= {generation[fast_store_slot], fast_store_slot};
                     source_value <= 0;
                     source_exception_valid <= 1'b0;
@@ -1247,18 +1288,23 @@ module rv32_load_store_queue #(
                         !(response_fire && !inflight_write &&
                             !inflight_discard && inflight_match) &&
                         (!source_valid || completion_ready_i) &&
-                        load_address_valid_i && load_address_ready_o &&
-                        (lv_capture || (!parallel_load_blocked[LSQ_ENTRIES] &&
-                        parallel_forward_mask[LSQ_ENTRIES] != 0))) begin
-                    source_valid <= 1'b1;
+                        load_address_valid_i && load_address_ready_o) begin
+                    if (lv_capture || (!parallel_load_blocked[LSQ_ENTRIES] &&
+                            parallel_forward_mask[LSQ_ENTRIES] != 0)) begin
+                        source_valid <= 1'b1;
+                        report_sent[load_slot] <= 1'b1;
+                    end
                     source_rob_tag <= load_address_rob_tag_i;
+                    source_dest_phys <= dest_phys[load_slot];
                     source_lsq_tag <= load_address_lsq_tag_i;
-                    source_value <= extend_value(lv_capture ? (lv_lookup_data >> (load_address_i[1:0]*8)) : parallel_forward_value[LSQ_ENTRIES],
+                    source_value <= extend_value(
+                        (|parallel_forward_mask[LSQ_ENTRIES]) ?
+                        parallel_forward_value[LSQ_ENTRIES] :
+                        (lv_lookup_data >> (load_address_i[1:0]*8)),
                         width[load_slot], load_unsigned[load_slot]);
                     source_exception_valid <= 1'b0;
                     source_exception_cause <= 0;
                     source_exception_tval <= load_address_i;
-                    report_sent[load_slot] <= 1'b1;
                 end
 
                 if (replace_prepared_store)
@@ -1296,8 +1342,11 @@ module rv32_load_store_queue #(
                         request_byte_enable <= 0;
                         request_mmio <= 1'b0;
                         started[request_candidate] <= 1'b1;
-                    end else if (incoming_load_request) begin
-                        request_valid <= !(direct_load && request_fire);
+                    end else if (load_address_valid_i && load_address_ready_o) begin
+                        if (incoming_load_request) begin
+                            request_valid <= !(direct_load && request_fire);
+                            started[load_slot] <= 1'b1;
+                        end
                         request_prepared <= 1'b0;
                         request_id <= free_pending_slot;
                         request_write <= 1'b0;
@@ -1307,14 +1356,14 @@ module rv32_load_store_queue #(
                         request_write_data <= 0;
                         request_byte_enable <= 0;
                         request_mmio <= 1'b0;
-                        started[load_slot] <= 1'b1;
                     end
                 end
 
                 if (direct_load && request_fire)
                     started[load_slot] <= 1'b1;
-                if (lv_capture) begin
+                if (lv_capture)
                     data_valid[load_slot] <= 1'b1;
+                if (load_address_valid_i && load_address_ready_o) begin
                     store_data[load_slot] <= lv_lookup_data >> (load_address_i[1:0]*8);
                 end
                 if (load_address_valid_i && load_address_ready_o) begin
@@ -1373,6 +1422,12 @@ module rv32_load_store_queue #(
                                 alloc_rob_tag_i[
                                     sequential_lane*ROB_TAG_WIDTH +:
                                     ROB_TAG_WIDTH];
+                            dest_phys[alloc_slot[sequential_lane]] <=
+                                alloc_store_i[sequential_lane] ?
+                                {PHYS_REG_ADDR_WIDTH{1'b0}} :
+                                alloc_dest_phys_i[
+                                    sequential_lane*PHYS_REG_ADDR_WIDTH +:
+                                    PHYS_REG_ADDR_WIDTH];
                             width[alloc_slot[sequential_lane]] <=
                                 alloc_width_i[
                                     sequential_lane*`RV32_MEMORY_WIDTH +:

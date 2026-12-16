@@ -117,7 +117,8 @@ module rv32_decode_rename_dispatch_tb;
         .BE_WIDTH(BE_WIDTH)
     ) dut (
         .clk_i(clk_i), .reset_i(reset_i), .flush_i(flush_i),
-        .recover_i(recover_i), .fetch_valid_i(fetch_valid_i),
+        .recover_i(recover_i), .dispatch_suppress_i(1'b0),
+        .fetch_valid_i(fetch_valid_i),
         .fetch_ready_o(fetch_ready_o), .fetch_pc_i(fetch_pc_i),
         .fetch_instruction_i(fetch_instruction_i),
         .fetch_predicted_next_pc_i(fetch_predicted_next_pc_i),
@@ -539,6 +540,7 @@ module rv32_decode_rename_dispatch_protocol_tb;
         .FE_WIDTH(2), .BE_WIDTH(2)
     ) dut (
         .clk_i(clk), .reset_i(reset), .flush_i(1'b0), .recover_i(1'b0),
+        .dispatch_suppress_i(1'b0),
         .fetch_valid_i(fetch_valid), .fetch_ready_o(), .fetch_pc_i(64'd0),
         .fetch_instruction_i(64'd0),
         .fetch_predicted_next_pc_i(64'd0), .fetch_error_i(2'b0),

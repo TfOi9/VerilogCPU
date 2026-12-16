@@ -2,7 +2,9 @@
 
 此目录保存各个 CPU 元件的中文设计文档。
 
-当前默认配置的五项顺序优化、409.11 MHz 本地验收及未达到 500 MHz 的边界见 [score104-optimization-20261023.md](score104-optimization-20261023.md)。此前 100 分门槛及 OJ 封装见 [tier3-optimization-20261019.md](tier3-optimization-20261019.md)；历史配置的对照保留在各阶段报告中，不代表当前默认值。
+当前默认配置的 520.59 MHz / 33,998.92 µm² / IPC 1.119542（104/104 满分）关键路径优化、直连完成网络与无仲裁旁路设计见 [direct_completion_network.md](direct_completion_network.md)。
+
+历史默认配置的五项顺序优化、409.11 MHz 本地验收及未达到 500 MHz 的边界见 [score104-optimization-20261023.md](score104-optimization-20261023.md)。此前 100 分门槛及 OJ 封装见 [tier3-optimization-20261019.md](tier3-optimization-20261019.md)；历史配置的对照保留在各阶段报告中，不代表当前默认值。
 
 每个 RTL 元件完成时，应记录其内部结构、主要逻辑和模块接线。
 

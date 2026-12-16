@@ -116,6 +116,28 @@ module rv32_branch_predictor #(
         end
     endfunction
 
+    function [31:0] fast_add32;
+        input [31:0] a;
+        input [31:0] b;
+        reg [31:0] p_xor;
+        reg [30:0] p0, g0, p1, g1, p2, g2, p3, g3, p4, g4, g5;
+        begin
+            p_xor = a ^ b;
+            p0 = {p_xor[30:1], 1'b0};
+            g0 = a[30:0] & b[30:0];
+            g1 = g0 | (p0 & {g0[29:0], 1'b0});
+            p1 = p0 & {p0[29:0], 1'b0};
+            g2 = g1 | (p1 & {g1[28:0], 2'b00});
+            p2 = p1 & {p1[28:0], 2'b00};
+            g3 = g2 | (p2 & {g2[26:0], 4'b0000});
+            p3 = p2 & {p2[26:0], 4'b0000};
+            g4 = g3 | (p3 & {g3[22:0], 8'd0});
+            p4 = p3 & {p3[22:0], 8'd0};
+            g5 = g4 | (p4 & {g4[14:0], 16'd0});
+            fast_add32 = p_xor ^ {g5, 1'b0};
+        end
+    endfunction
+
     assign conditional_correct_o = reset_i ? 32'd0 :
         conditional_correct_reg;
     assign conditional_total_o = reset_i ? 32'd0 : conditional_total_reg;
@@ -185,12 +207,12 @@ module rv32_branch_predictor #(
                         bht[query_pc_value[7:2]][1];
                     prediction_next_pc_o[query_lane_index*32 +: 32] =
                         bht[query_pc_value[7:2]][1] ?
-                            query_pc_value + query_immediate_value :
-                            query_pc_value + 32'd4;
+                            fast_add32(query_pc_value, query_immediate_value) :
+                            fast_add32(query_pc_value, 32'd4);
                 end else if (query_op_value == `RV32_OP_JAL) begin
                     prediction_taken_o[query_lane_index] = 1'b1;
                     prediction_next_pc_o[query_lane_index*32 +: 32] =
-                        query_pc_value + query_immediate_value;
+                        fast_add32(query_pc_value, query_immediate_value);
                 end else if (btb_valid[query_btb_index] &&
                         (btb_pc[query_btb_index] == query_pc_value)) begin
                     prediction_taken_o[query_lane_index] = 1'b1;
@@ -199,7 +221,7 @@ module rv32_branch_predictor #(
                         btb_target[query_btb_index];
                 end else begin
                     prediction_next_pc_o[query_lane_index*32 +: 32] =
-                        query_pc_value + 32'd4;
+                        fast_add32(query_pc_value, 32'd4);
                 end
             end
         end

@@ -13,7 +13,9 @@ module rv32_mdu_reservation_station_core #(
     parameter ROB_ENTRIES = 32,
     parameter ROB_INDEX_WIDTH = 5,
     parameter ROB_TAG_WIDTH = 7,
-    parameter OP_CLASS = 0
+    parameter OP_CLASS = 0,
+    parameter DISPATCH_CAPTURE_BYPASS = 1,
+    parameter SAME_CYCLE_WAKEUP = 1
 ) (
     input  wire                                             clk_i,
     input  wire                                             reset_i,
@@ -238,33 +240,76 @@ module rv32_mdu_reservation_station_core #(
                 entry_rhs_value[effective_entry_index];
             if (!reset_i && !flush_i && !recover_i &&
                     entry_busy[effective_entry_index]) begin
-                for (effective_broadcast_index = 0;
-                        effective_broadcast_index < BE_WIDTH;
-                        effective_broadcast_index =
-                            effective_broadcast_index + 1) begin
-                    if (!effective_lhs_ready[effective_entry_index] &&
-                            broadcast_valid_i[effective_broadcast_index] &&
-                            (broadcast_phys_i[
-                                effective_broadcast_index*
-                                    PHYS_REG_ADDR_WIDTH +:
-                                PHYS_REG_ADDR_WIDTH] ==
-                             entry_lhs_phys[effective_entry_index])) begin
-                        effective_lhs_ready[effective_entry_index] = 1'b1;
-                        effective_lhs_value[effective_entry_index] =
-                            broadcast_value_i[
-                                effective_broadcast_index*32 +: 32];
+                if (DISPATCH_CAPTURE_BYPASS == 0) begin
+                    if (!entry_lhs_ready[effective_entry_index]) begin
+                        effective_lhs_value[effective_entry_index] = 32'd0;
+                        for (effective_broadcast_index = 0;
+                                effective_broadcast_index < BE_WIDTH;
+                                effective_broadcast_index =
+                                    effective_broadcast_index + 1) begin
+                            if (broadcast_valid_i[effective_broadcast_index] &&
+                                    (broadcast_phys_i[
+                                        effective_broadcast_index*
+                                            PHYS_REG_ADDR_WIDTH +:
+                                        PHYS_REG_ADDR_WIDTH] ==
+                                     entry_lhs_phys[effective_entry_index])) begin
+                                effective_lhs_ready[effective_entry_index] = 1'b1;
+                                effective_lhs_value[effective_entry_index] =
+                                    effective_lhs_value[effective_entry_index] |
+                                    broadcast_value_i[
+                                        effective_broadcast_index*32 +: 32];
+                            end
+                        end
                     end
-                    if (!effective_rhs_ready[effective_entry_index] &&
-                            broadcast_valid_i[effective_broadcast_index] &&
-                            (broadcast_phys_i[
-                                effective_broadcast_index*
-                                    PHYS_REG_ADDR_WIDTH +:
-                                PHYS_REG_ADDR_WIDTH] ==
-                             entry_rhs_phys[effective_entry_index])) begin
-                        effective_rhs_ready[effective_entry_index] = 1'b1;
-                        effective_rhs_value[effective_entry_index] =
-                            broadcast_value_i[
-                                effective_broadcast_index*32 +: 32];
+                    if (!entry_rhs_ready[effective_entry_index]) begin
+                        effective_rhs_value[effective_entry_index] = 32'd0;
+                        for (effective_broadcast_index = 0;
+                                effective_broadcast_index < BE_WIDTH;
+                                effective_broadcast_index =
+                                    effective_broadcast_index + 1) begin
+                            if (broadcast_valid_i[effective_broadcast_index] &&
+                                    (broadcast_phys_i[
+                                        effective_broadcast_index*
+                                            PHYS_REG_ADDR_WIDTH +:
+                                        PHYS_REG_ADDR_WIDTH] ==
+                                     entry_rhs_phys[effective_entry_index])) begin
+                                effective_rhs_ready[effective_entry_index] = 1'b1;
+                                effective_rhs_value[effective_entry_index] =
+                                    effective_rhs_value[effective_entry_index] |
+                                    broadcast_value_i[
+                                        effective_broadcast_index*32 +: 32];
+                            end
+                        end
+                    end
+                end else begin
+                    for (effective_broadcast_index = 0;
+                            effective_broadcast_index < BE_WIDTH;
+                            effective_broadcast_index =
+                                effective_broadcast_index + 1) begin
+                        if (!effective_lhs_ready[effective_entry_index] &&
+                                broadcast_valid_i[effective_broadcast_index] &&
+                                (broadcast_phys_i[
+                                    effective_broadcast_index*
+                                        PHYS_REG_ADDR_WIDTH +:
+                                    PHYS_REG_ADDR_WIDTH] ==
+                                 entry_lhs_phys[effective_entry_index])) begin
+                            effective_lhs_ready[effective_entry_index] = 1'b1;
+                            effective_lhs_value[effective_entry_index] =
+                                broadcast_value_i[
+                                    effective_broadcast_index*32 +: 32];
+                        end
+                        if (!effective_rhs_ready[effective_entry_index] &&
+                                broadcast_valid_i[effective_broadcast_index] &&
+                                (broadcast_phys_i[
+                                    effective_broadcast_index*
+                                        PHYS_REG_ADDR_WIDTH +:
+                                    PHYS_REG_ADDR_WIDTH] ==
+                                 entry_rhs_phys[effective_entry_index])) begin
+                            effective_rhs_ready[effective_entry_index] = 1'b1;
+                            effective_rhs_value[effective_entry_index] =
+                                broadcast_value_i[
+                                    effective_broadcast_index*32 +: 32];
+                        end
                     end
                 end
             end
@@ -284,7 +329,7 @@ module rv32_mdu_reservation_station_core #(
                 dispatch_rhs_ready_i[capture_lane_index];
             dispatch_rhs_captured_value[capture_lane_index] =
                 dispatch_rhs_value_i[capture_lane_index*32 +: 32];
-            if (!reset_i && !flush_i && !recover_i) begin
+            if (DISPATCH_CAPTURE_BYPASS != 0 && !reset_i && !flush_i && !recover_i) begin
                 for (capture_broadcast_index = 0;
                         capture_broadcast_index < BE_WIDTH;
                         capture_broadcast_index =
@@ -342,10 +387,15 @@ module rv32_mdu_reservation_station_core #(
         for (tree_entry = 0; tree_entry < TREE_ENTRIES;
                 tree_entry = tree_entry + 1) begin: tree_candidate
             assign tree_valid[tree_entry] = entry_busy[tree_entry] &&
-                effective_lhs_ready[tree_entry] && effective_rhs_ready[tree_entry];
+                ((SAME_CYCLE_WAKEUP != 0) ?
+                    (effective_lhs_ready[tree_entry] && effective_rhs_ready[tree_entry]) :
+                    (entry_lhs_ready[tree_entry] && entry_rhs_ready[tree_entry]));
             assign tree_age[tree_entry*ROB_INDEX_WIDTH +: ROB_INDEX_WIDTH] =
                 rob_distance(entry_rob_tag[tree_entry][ROB_INDEX_WIDTH-1:0], rob_head_index_i);
-            assign tree_input[tree_entry*TREE_DATA_WIDTH +: TREE_DATA_WIDTH] = {entry_rob_tag[tree_entry], effective_rhs_value[tree_entry], effective_lhs_value[tree_entry], entry_op[tree_entry]};
+            assign tree_input[tree_entry*TREE_DATA_WIDTH +: TREE_DATA_WIDTH] =
+                (SAME_CYCLE_WAKEUP != 0) ?
+                {entry_rob_tag[tree_entry], effective_rhs_value[tree_entry], effective_lhs_value[tree_entry], entry_op[tree_entry]} :
+                {entry_rob_tag[tree_entry], entry_rhs_value[tree_entry], entry_lhs_value[tree_entry], entry_op[tree_entry]};
         end
         for (tree_port = 0; tree_port < TREE_PORTS;
                 tree_port = tree_port + 1) begin: tree_lock
@@ -479,18 +529,8 @@ module rv32_mdu_reservation_station_core #(
             for (sequential_entry_index = 0;
                     sequential_entry_index < RS_ENTRIES;
                     sequential_entry_index = sequential_entry_index + 1) begin
+                // Only busy resets; allocation initializes all payload fields.
                 entry_busy[sequential_entry_index] <= 1'b0;
-                entry_op[sequential_entry_index] <= `RV32_OP_INVALID;
-                entry_rob_tag[sequential_entry_index] <=
-                    {ROB_TAG_WIDTH{1'b0}};
-                entry_lhs_ready[sequential_entry_index] <= 1'b0;
-                entry_lhs_value[sequential_entry_index] <= 32'd0;
-                entry_lhs_phys[sequential_entry_index] <=
-                    {PHYS_REG_ADDR_WIDTH{1'b0}};
-                entry_rhs_ready[sequential_entry_index] <= 1'b0;
-                entry_rhs_value[sequential_entry_index] <= 32'd0;
-                entry_rhs_phys[sequential_entry_index] <=
-                    {PHYS_REG_ADDR_WIDTH{1'b0}};
             end
         end else if (recover_i) begin
             occupancy_reg <= occupancy_reg - rollback_remove_count;
@@ -504,17 +544,6 @@ module rv32_mdu_reservation_station_core #(
                     sequential_entry_index = sequential_entry_index + 1) begin
                 if (rollback_remove_mask_reg[sequential_entry_index]) begin
                     entry_busy[sequential_entry_index] <= 1'b0;
-                    entry_op[sequential_entry_index] <= `RV32_OP_INVALID;
-                    entry_rob_tag[sequential_entry_index] <=
-                        {ROB_TAG_WIDTH{1'b0}};
-                    entry_lhs_ready[sequential_entry_index] <= 1'b0;
-                    entry_lhs_value[sequential_entry_index] <= 32'd0;
-                    entry_lhs_phys[sequential_entry_index] <=
-                        {PHYS_REG_ADDR_WIDTH{1'b0}};
-                    entry_rhs_ready[sequential_entry_index] <= 1'b0;
-                    entry_rhs_value[sequential_entry_index] <= 32'd0;
-                    entry_rhs_phys[sequential_entry_index] <=
-                        {PHYS_REG_ADDR_WIDTH{1'b0}};
                 end
             end
         end else begin
@@ -536,7 +565,7 @@ module rv32_mdu_reservation_station_core #(
                     sequential_entry_index < RS_ENTRIES;
                     sequential_entry_index = sequential_entry_index + 1) begin
                 if (entry_allocate_valid_reg[sequential_entry_index] &&
-                        dispatch_fire_i && dispatch_ready_reg) begin
+                        dispatch_ready_reg) begin
                     for (sequential_lane_index = 0;
                             sequential_lane_index < BE_WIDTH;
                             sequential_lane_index =
@@ -546,7 +575,9 @@ module rv32_mdu_reservation_station_core #(
                                 (allocation_slot_reg[
                                     sequential_lane_index] ==
                                  sequential_entry_index)) begin
-                            entry_busy[sequential_entry_index] <= 1'b1;
+                            // Idle slots capture payload without gating on dispatch_fire_i.
+                            if (dispatch_fire_i)
+                                entry_busy[sequential_entry_index] <= 1'b1;
                             entry_op[sequential_entry_index] <= dispatch_op_i[
                                 sequential_lane_index*`RV32_OP_WIDTH +:
                                 `RV32_OP_WIDTH];
@@ -581,17 +612,6 @@ module rv32_mdu_reservation_station_core #(
                 end else if (issue_remove_mask_reg[
                         sequential_entry_index]) begin
                     entry_busy[sequential_entry_index] <= 1'b0;
-                    entry_op[sequential_entry_index] <= `RV32_OP_INVALID;
-                    entry_rob_tag[sequential_entry_index] <=
-                        {ROB_TAG_WIDTH{1'b0}};
-                    entry_lhs_ready[sequential_entry_index] <= 1'b0;
-                    entry_lhs_value[sequential_entry_index] <= 32'd0;
-                    entry_lhs_phys[sequential_entry_index] <=
-                        {PHYS_REG_ADDR_WIDTH{1'b0}};
-                    entry_rhs_ready[sequential_entry_index] <= 1'b0;
-                    entry_rhs_value[sequential_entry_index] <= 32'd0;
-                    entry_rhs_phys[sequential_entry_index] <=
-                        {PHYS_REG_ADDR_WIDTH{1'b0}};
                 end else if (entry_busy[sequential_entry_index]) begin
                     entry_lhs_ready[sequential_entry_index] <=
                         effective_lhs_ready[sequential_entry_index];
@@ -702,7 +722,9 @@ module rv32_multiply_reservation_station #(
     parameter PHYS_REG_ADDR_WIDTH = 6,
     parameter ROB_ENTRIES = 32,
     parameter ROB_INDEX_WIDTH = 5,
-    parameter ROB_TAG_WIDTH = 7
+    parameter ROB_TAG_WIDTH = 7,
+    parameter DISPATCH_CAPTURE_BYPASS = 1,
+    parameter SAME_CYCLE_WAKEUP = 1
 ) (
     input  wire                                             clk_i,
     input  wire                                             reset_i,
@@ -767,7 +789,9 @@ module rv32_multiply_reservation_station #(
         .ROB_ENTRIES(ROB_ENTRIES),
         .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH),
         .ROB_TAG_WIDTH(ROB_TAG_WIDTH),
-        .OP_CLASS(0)
+        .OP_CLASS(0),
+        .DISPATCH_CAPTURE_BYPASS(DISPATCH_CAPTURE_BYPASS),
+        .SAME_CYCLE_WAKEUP(SAME_CYCLE_WAKEUP)
     ) reservation_station (
         .clk_i(clk_i),
         .reset_i(reset_i),
@@ -828,7 +852,9 @@ module rv32_divide_reservation_station #(
     parameter PHYS_REG_ADDR_WIDTH = 6,
     parameter ROB_ENTRIES = 32,
     parameter ROB_INDEX_WIDTH = 5,
-    parameter ROB_TAG_WIDTH = 7
+    parameter ROB_TAG_WIDTH = 7,
+    parameter DISPATCH_CAPTURE_BYPASS = 1,
+    parameter SAME_CYCLE_WAKEUP = 1
 ) (
     input  wire                                             clk_i,
     input  wire                                             reset_i,
@@ -893,7 +919,9 @@ module rv32_divide_reservation_station #(
         .ROB_ENTRIES(ROB_ENTRIES),
         .ROB_INDEX_WIDTH(ROB_INDEX_WIDTH),
         .ROB_TAG_WIDTH(ROB_TAG_WIDTH),
-        .OP_CLASS(1)
+        .OP_CLASS(1),
+        .DISPATCH_CAPTURE_BYPASS(DISPATCH_CAPTURE_BYPASS),
+        .SAME_CYCLE_WAKEUP(SAME_CYCLE_WAKEUP)
     ) reservation_station (
         .clk_i(clk_i),
         .reset_i(reset_i),

@@ -121,7 +121,8 @@ module rv32_dispatch_integration_tb;
         .FE_WIDTH(BE_WIDTH), .BE_WIDTH(BE_WIDTH)
     ) dut (
         .clk_i(clk), .reset_i(reset), .flush_i(1'b0),
-        .recover_i(recover_busy), .fetch_valid_i(fetch_valid),
+        .recover_i(recover_busy), .dispatch_suppress_i(1'b0),
+        .fetch_valid_i(fetch_valid),
         .fetch_ready_o(fetch_ready), .fetch_pc_i(fetch_pc),
         .fetch_instruction_i(fetch_instruction),
         .fetch_predicted_next_pc_i(fetch_predicted_next_pc),
@@ -202,6 +203,7 @@ module rv32_dispatch_integration_tb;
         .completion_valid_i(completion_valid), .completion_tag_i(completion_tag),
         .completion_value_i(completion_value),
         .completion_control_valid_i(completion_control_valid),
+        .completion_control_tag_i(completion_tag),
         .completion_control_taken_i(completion_control_taken),
         .completion_next_pc_i(completion_next_pc),
         .completion_exception_valid_i(4'b0),
@@ -312,7 +314,7 @@ module rv32_dispatch_integration_tb;
         .recover_i(recover_busy),
         .alloc_valid_i(lsq_alloc_valid),
         .alloc_fire_i(dispatch_fire), .alloc_store_i(lsq_alloc_store),
-        .alloc_rob_tag_i(lsq_alloc_rob_tag),
+        .alloc_rob_tag_i(lsq_alloc_rob_tag), .alloc_dest_phys_i({(BE_WIDTH*6){1'b0}}),
         .alloc_width_i(lsq_alloc_width),
         .alloc_unsigned_i(lsq_alloc_unsigned), .alloc_ready_o(lsq_ready),
         .alloc_lsq_tag_o(lsq_alloc_tag), .occupancy_o(lsq_occupancy),

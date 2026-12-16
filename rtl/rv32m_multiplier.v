@@ -248,10 +248,36 @@ module rv32m_multiplier #(
     assign wallace_row1 = csa_carry(
         wallace_l5_0, wallace_l5_1, wallace_l5_2);
 
-    assign final_product = stage2_row0_reg + stage2_row1_reg;
+    function [32:0] fast_add32;
+        input [31:0] a;
+        input [31:0] b;
+        input cin;
+        reg [31:0] p_xor, p0, g0, p1, g1, p2, g2, p3, g3, p4, g4, g5;
+        begin
+            p_xor = a ^ b;
+            p0 = {p_xor[31:1], 1'b0};
+            g0 = {(a[31:1] & b[31:1]), (a[0] & b[0]) | (p_xor[0] & cin)};
+            g1 = g0 | (p0 & {g0[30:0], 1'b0});
+            p1 = p0 & {p0[30:0], 1'b0};
+            g2 = g1 | (p1 & {g1[29:0], 2'b00});
+            p2 = p1 & {p1[29:0], 2'b00};
+            g3 = g2 | (p2 & {g2[27:0], 4'b0000});
+            p3 = p2 & {p2[27:0], 4'b0000};
+            g4 = g3 | (p3 & {g3[23:0], 8'd0});
+            p4 = p3 & {p3[23:0], 8'd0};
+            g5 = g4 | (p4 & {g4[15:0], 16'd0});
+            fast_add32 = {g5[31], p_xor ^ {g5[30:0], cin}};
+        end
+    endfunction
+
+    wire [32:0] final_lo = fast_add32(stage2_row0_reg[31:0], stage2_row1_reg[31:0], 1'b0);
+    wire [32:0] final_hi0 = fast_add32(stage2_row0_reg[63:32], stage2_row1_reg[63:32], 1'b0);
+    wire [32:0] final_hi1 = fast_add32(stage2_row0_reg[63:32], stage2_row1_reg[63:32], 1'b1);
+    wire [32:0] final_hi = final_lo[32] ? final_hi1 : final_hi0;
+    wire [1:0] final_top = stage2_row0_reg[65:64] + stage2_row1_reg[65:64] + {1'b0, final_hi[32]};
+    assign final_product = {final_top, final_hi[31:0], final_lo[31:0]};
     assign final_value = !stage2_operation_valid_reg ? 32'd0 :
-        (stage2_select_high_reg ? final_product[63:32] :
-        final_product[31:0]);
+        (stage2_select_high_reg ? final_product[63:32] : final_product[31:0]);
 
     always @(posedge clk_i) begin
         if (reset_i) begin

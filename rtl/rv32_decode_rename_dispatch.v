@@ -22,12 +22,14 @@ module rv32_decode_rename_dispatch #(
     parameter STORE_RS_INDEX_WIDTH = 3,
     parameter LSQ_ENTRIES = 8,
     parameter LSQ_INDEX_WIDTH = 3,
-    parameter LSQ_TAG_WIDTH = 5
+    parameter LSQ_TAG_WIDTH = 5,
+    parameter PRECHECKED_READY = 0
 ) (
     input  wire                                             clk_i,
     input  wire                                             reset_i,
     input  wire                                             flush_i,
     input  wire                                             recover_i,
+    input  wire                                             dispatch_suppress_i,
 
     input  wire [FE_WIDTH-1:0]                              fetch_valid_i,
     output wire [FE_WIDTH-1:0]                              fetch_ready_o,
@@ -163,16 +165,7 @@ module rv32_decode_rename_dispatch #(
     integer candidate_lane_index;
     integer selection_lane_index;
     integer ready_lane_index;
-    integer rob_needed;
-    integer phys_needed;
-    integer int_needed;
-    integer mul_needed;
-    integer div_needed;
-    integer load_needed;
-    integer store_needed;
-    integer lsq_needed;
     reg prefix_open;
-    reg lane_fits;
     reg [`RV32_CLASS_WIDTH-1:0] lane_class;
     reg [`RV32_OP_WIDTH-1:0] lane_op;
 
@@ -220,7 +213,7 @@ module rv32_decode_rename_dispatch #(
     assign effective_writeback_valid = writeback_valid_i &
         {BE_WIDTH{!flush_i && !recover_i}};
     assign effective_writes_rd = decode_writes_rd & decode_legal &
-        ~candidate_error;
+        ~candidate_error & candidate_valid;
 
     genvar output_lane;
     generate
@@ -242,12 +235,13 @@ module rv32_decode_rename_dispatch #(
     rv32_rename_unit #(
         .PHYS_REGS(PHYS_REGS),
         .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH),
-        .BE_WIDTH(BE_WIDTH), .RECOVERY_WIDTH(RECOVERY_WIDTH)
+        .BE_WIDTH(BE_WIDTH), .RECOVERY_WIDTH(RECOVERY_WIDTH),
+        .PRECHECKED_READY(1)
     ) rename_unit (
         .clk_i(clk_i),
         .reset_i(reset_i),
         .rename_valid_i(selected_valid),
-        .rename_fire_i(dispatch_fire_reg),
+        .rename_fire_i(dispatch_fire_reg && !dispatch_suppress_i),
         .rename_rs1_i(decode_rs1),
         .rename_rs2_i(decode_rs2),
         .rename_writes_rd_i(effective_writes_rd),
@@ -280,7 +274,8 @@ module rv32_decode_rename_dispatch #(
     rv32_physical_register_file #(
         .PHYS_REGS(PHYS_REGS),
         .PHYS_REG_ADDR_WIDTH(PHYS_REG_ADDR_WIDTH),
-        .BE_WIDTH(BE_WIDTH)
+        .BE_WIDTH(BE_WIDTH),
+        .REGISTERED_WRITE(1)
     ) physical_register_file (
         .clk_i(clk_i),
         .reset_i(reset_i),
@@ -292,7 +287,7 @@ module rv32_decode_rename_dispatch #(
     );
 
     assign fetch_ready_o = fetch_ready_reg;
-    assign dispatch_fire_o = dispatch_fire_reg;
+    assign dispatch_fire_o = dispatch_fire_reg && !dispatch_suppress_i;
     assign dispatch_valid_o = selected_valid;
     assign int_dispatch_valid_o = int_valid_reg;
     assign mul_dispatch_valid_o = mul_valid_reg;
@@ -393,6 +388,72 @@ module rv32_decode_rename_dispatch #(
         end
     end
 
+    wire [BE_WIDTH-1:0] lane_is_int;
+    wire [BE_WIDTH-1:0] lane_is_mul;
+    wire [BE_WIDTH-1:0] lane_is_div;
+    wire [BE_WIDTH-1:0] lane_is_load;
+    wire [BE_WIDTH-1:0] lane_is_store;
+    wire [BE_WIDTH-1:0] lane_is_lsq;
+    wire [ROB_INDEX_WIDTH:0] rob_free_slots = ROB_ENTRIES - rob_occupancy_i;
+    wire [INT_RS_INDEX_WIDTH:0] int_free_slots = INT_RS_ENTRIES - int_occupancy_i;
+    wire [MUL_RS_INDEX_WIDTH:0] mul_free_slots = MUL_RS_ENTRIES - mul_occupancy_i;
+    wire [DIV_RS_INDEX_WIDTH:0] div_free_slots = DIV_RS_ENTRIES - div_occupancy_i;
+    wire [LOAD_RS_INDEX_WIDTH:0] load_free_slots = LOAD_RS_ENTRIES - load_occupancy_i;
+    wire [STORE_RS_INDEX_WIDTH:0] store_free_slots = STORE_RS_ENTRIES - store_occupancy_i;
+    wire [LSQ_INDEX_WIDTH:0] lsq_free_slots = LSQ_ENTRIES - lsq_occupancy_i;
+    wire [BE_WIDTH-1:0] lane_fit_raw;
+
+    genvar fit_lane, fit_prev;
+    generate
+        for (fit_lane = 0; fit_lane < BE_WIDTH; fit_lane = fit_lane + 1) begin: parallel_fit
+            wire [`RV32_CLASS_WIDTH-1:0] fclass = decode_class[
+                fit_lane*`RV32_CLASS_WIDTH +: `RV32_CLASS_WIDTH];
+            wire valid_legal = !candidate_error[fit_lane] && decode_legal[fit_lane];
+            wire [2:0] p_phys [0:fit_lane+1];
+            wire [2:0] p_int [0:fit_lane+1];
+            wire [2:0] p_mul [0:fit_lane+1];
+            wire [2:0] p_div [0:fit_lane+1];
+            wire [2:0] p_load [0:fit_lane+1];
+            wire [2:0] p_store [0:fit_lane+1];
+            wire [2:0] p_lsq [0:fit_lane+1];
+
+            assign lane_is_int[fit_lane] = valid_legal &&
+                (fclass == `RV32_CLASS_INT || fclass == `RV32_CLASS_BRANCH ||
+                 fclass == `RV32_CLASS_JUMP);
+            assign lane_is_mul[fit_lane] = valid_legal && (fclass == `RV32_CLASS_MUL);
+            assign lane_is_div[fit_lane] = valid_legal && (fclass == `RV32_CLASS_DIV);
+            assign lane_is_load[fit_lane] = valid_legal && (fclass == `RV32_CLASS_LOAD);
+            assign lane_is_store[fit_lane] = valid_legal && (fclass == `RV32_CLASS_STORE);
+            assign lane_is_lsq[fit_lane] = lane_is_load[fit_lane] || lane_is_store[fit_lane];
+
+            assign p_phys[0] = 3'd0;
+            assign p_int[0] = 3'd0;
+            assign p_mul[0] = 3'd0;
+            assign p_div[0] = 3'd0;
+            assign p_load[0] = 3'd0;
+            assign p_store[0] = 3'd0;
+            assign p_lsq[0] = 3'd0;
+            for (fit_prev = 0; fit_prev <= fit_lane; fit_prev = fit_prev + 1) begin: count_prefix
+                assign p_phys[fit_prev+1] = p_phys[fit_prev] + {2'b00, effective_writes_rd[fit_prev]};
+                assign p_int[fit_prev+1] = p_int[fit_prev] + {2'b00, lane_is_int[fit_prev]};
+                assign p_mul[fit_prev+1] = p_mul[fit_prev] + {2'b00, lane_is_mul[fit_prev]};
+                assign p_div[fit_prev+1] = p_div[fit_prev] + {2'b00, lane_is_div[fit_prev]};
+                assign p_load[fit_prev+1] = p_load[fit_prev] + {2'b00, lane_is_load[fit_prev]};
+                assign p_store[fit_prev+1] = p_store[fit_prev] + {2'b00, lane_is_store[fit_prev]};
+                assign p_lsq[fit_prev+1] = p_lsq[fit_prev] + {2'b00, lane_is_lsq[fit_prev]};
+            end
+            assign lane_fit_raw[fit_lane] = candidate_valid[fit_lane] &&
+                ((fit_lane + 1) <= rob_free_slots) &&
+                (p_phys[fit_lane+1] <= free_count_o) &&
+                (p_int[fit_lane+1] <= int_free_slots) &&
+                (p_mul[fit_lane+1] <= mul_free_slots) &&
+                (p_div[fit_lane+1] <= div_free_slots) &&
+                (p_load[fit_lane+1] <= load_free_slots) &&
+                (p_store[fit_lane+1] <= store_free_slots) &&
+                (p_lsq[fit_lane+1] <= lsq_free_slots);
+        end
+    endgenerate
+
     always @* begin
         selected_valid = {BE_WIDTH{1'b0}};
         int_valid_reg = {BE_WIDTH{1'b0}};
@@ -404,130 +465,56 @@ module rv32_decode_rename_dispatch #(
         exception_valid_reg = {BE_WIDTH{1'b0}};
         exception_cause_reg = {(BE_WIDTH*4){1'b0}};
         exception_tval_reg = {(BE_WIDTH*32){1'b0}};
-        rob_needed = 0;
-        phys_needed = 0;
-        int_needed = 0;
-        mul_needed = 0;
-        div_needed = 0;
-        load_needed = 0;
-        store_needed = 0;
-        lsq_needed = 0;
         prefix_open = !reset_i && !flush_i && !recover_i;
-        lane_fits = 1'b0;
         lane_class = `RV32_CLASS_INVALID;
         lane_op = `RV32_OP_INVALID;
 
         for (selection_lane_index = 0; selection_lane_index < BE_WIDTH;
                 selection_lane_index = selection_lane_index + 1) begin
-            if (prefix_open && candidate_valid[selection_lane_index]) begin
+            if (prefix_open && lane_fit_raw[selection_lane_index]) begin
+                selected_valid[selection_lane_index] = 1'b1;
+                int_valid_reg[selection_lane_index] = lane_is_int[selection_lane_index];
+                mul_valid_reg[selection_lane_index] = lane_is_mul[selection_lane_index];
+                div_valid_reg[selection_lane_index] = lane_is_div[selection_lane_index];
+                load_valid_reg[selection_lane_index] = lane_is_load[selection_lane_index];
+                store_valid_reg[selection_lane_index] = lane_is_store[selection_lane_index];
                 lane_class = decode_class[
                     selection_lane_index*`RV32_CLASS_WIDTH +:
                     `RV32_CLASS_WIDTH];
                 lane_op = decode_op[
                     selection_lane_index*`RV32_OP_WIDTH +: `RV32_OP_WIDTH];
-                lane_fits =
-                    (rob_needed + 1 <= ROB_ENTRIES - rob_occupancy_i) &&
-                    (phys_needed +
-                        (effective_writes_rd[selection_lane_index] ? 1 : 0) <=
-                        free_count_o) &&
-                    (int_needed + ((!candidate_error[selection_lane_index] &&
-                        decode_legal[selection_lane_index] &&
-                        (lane_class == `RV32_CLASS_INT ||
-                         lane_class == `RV32_CLASS_BRANCH ||
-                         lane_class == `RV32_CLASS_JUMP)) ? 1 : 0) <=
-                        INT_RS_ENTRIES - int_occupancy_i) &&
-                    (mul_needed + ((!candidate_error[selection_lane_index] &&
-                        decode_legal[selection_lane_index] &&
-                        lane_class == `RV32_CLASS_MUL) ? 1 : 0) <=
-                        MUL_RS_ENTRIES - mul_occupancy_i) &&
-                    (div_needed + ((!candidate_error[selection_lane_index] &&
-                        decode_legal[selection_lane_index] &&
-                        lane_class == `RV32_CLASS_DIV) ? 1 : 0) <=
-                        DIV_RS_ENTRIES - div_occupancy_i) &&
-                    (load_needed + ((!candidate_error[selection_lane_index] &&
-                        decode_legal[selection_lane_index] &&
-                        lane_class == `RV32_CLASS_LOAD) ? 1 : 0) <=
-                        LOAD_RS_ENTRIES - load_occupancy_i) &&
-                    (store_needed + ((!candidate_error[selection_lane_index] &&
-                        decode_legal[selection_lane_index] &&
-                        lane_class == `RV32_CLASS_STORE) ? 1 : 0) <=
-                        STORE_RS_ENTRIES - store_occupancy_i) &&
-                    (lsq_needed + ((!candidate_error[selection_lane_index] &&
-                        decode_legal[selection_lane_index] &&
-                        (lane_class == `RV32_CLASS_LOAD ||
-                         lane_class == `RV32_CLASS_STORE)) ? 1 : 0) <=
-                        LSQ_ENTRIES - lsq_occupancy_i);
-                if (lane_fits) begin
-                    selected_valid[selection_lane_index] = 1'b1;
-                    rob_needed = rob_needed + 1;
-                    if (effective_writes_rd[selection_lane_index])
-                        phys_needed = phys_needed + 1;
-                    if (!candidate_error[selection_lane_index] &&
-                            decode_legal[selection_lane_index]) begin
-                        case (lane_class)
-                            `RV32_CLASS_INT,
-                            `RV32_CLASS_BRANCH,
-                            `RV32_CLASS_JUMP: begin
-                                int_valid_reg[selection_lane_index] = 1'b1;
-                                int_needed = int_needed + 1;
-                            end
-                            `RV32_CLASS_MUL: begin
-                                mul_valid_reg[selection_lane_index] = 1'b1;
-                                mul_needed = mul_needed + 1;
-                            end
-                            `RV32_CLASS_DIV: begin
-                                div_valid_reg[selection_lane_index] = 1'b1;
-                                div_needed = div_needed + 1;
-                            end
-                            `RV32_CLASS_LOAD: begin
-                                load_valid_reg[selection_lane_index] = 1'b1;
-                                load_needed = load_needed + 1;
-                                lsq_needed = lsq_needed + 1;
-                            end
-                            `RV32_CLASS_STORE: begin
-                                store_valid_reg[selection_lane_index] = 1'b1;
-                                store_needed = store_needed + 1;
-                                lsq_needed = lsq_needed + 1;
-                            end
-                            default: begin
-                            end
-                        endcase
-                    end
-                    if (candidate_error[selection_lane_index]) begin
-                        complete_reg[selection_lane_index] = 1'b1;
+                if (candidate_error[selection_lane_index]) begin
+                    complete_reg[selection_lane_index] = 1'b1;
+                    exception_valid_reg[selection_lane_index] = 1'b1;
+                    exception_cause_reg[selection_lane_index*4 +: 4] =
+                        `RV32_EXCEPTION_INSTRUCTION_ACCESS_FAULT;
+                    exception_tval_reg[selection_lane_index*32 +: 32] =
+                        candidate_pc[selection_lane_index*32 +: 32];
+                end else if (!decode_legal[selection_lane_index]) begin
+                    complete_reg[selection_lane_index] = 1'b1;
+                    exception_valid_reg[selection_lane_index] = 1'b1;
+                    exception_cause_reg[selection_lane_index*4 +: 4] =
+                        `RV32_EXCEPTION_ILLEGAL_INSTRUCTION;
+                    exception_tval_reg[selection_lane_index*32 +: 32] =
+                        candidate_instruction[
+                            selection_lane_index*32 +: 32];
+                end else if (lane_class == `RV32_CLASS_SYSTEM) begin
+                    complete_reg[selection_lane_index] = 1'b1;
+                    if (lane_op == `RV32_OP_ECALL) begin
                         exception_valid_reg[selection_lane_index] = 1'b1;
-                        exception_cause_reg[selection_lane_index*4 +: 4] =
-                            `RV32_EXCEPTION_INSTRUCTION_ACCESS_FAULT;
-                        exception_tval_reg[selection_lane_index*32 +: 32] =
-                            candidate_pc[selection_lane_index*32 +: 32];
-                    end else if (!decode_legal[selection_lane_index]) begin
-                        complete_reg[selection_lane_index] = 1'b1;
+                        exception_cause_reg[
+                            selection_lane_index*4 +: 4] =
+                            `RV32_EXCEPTION_ENVIRONMENT_CALL;
+                    end else if (lane_op == `RV32_OP_EBREAK) begin
                         exception_valid_reg[selection_lane_index] = 1'b1;
-                        exception_cause_reg[selection_lane_index*4 +: 4] =
-                            `RV32_EXCEPTION_ILLEGAL_INSTRUCTION;
-                        exception_tval_reg[selection_lane_index*32 +: 32] =
-                            candidate_instruction[
+                        exception_cause_reg[
+                            selection_lane_index*4 +: 4] =
+                            `RV32_EXCEPTION_BREAKPOINT;
+                        exception_tval_reg[
+                            selection_lane_index*32 +: 32] =
+                            candidate_pc[
                                 selection_lane_index*32 +: 32];
-                    end else if (lane_class == `RV32_CLASS_SYSTEM) begin
-                        complete_reg[selection_lane_index] = 1'b1;
-                        if (lane_op == `RV32_OP_ECALL) begin
-                            exception_valid_reg[selection_lane_index] = 1'b1;
-                            exception_cause_reg[
-                                selection_lane_index*4 +: 4] =
-                                `RV32_EXCEPTION_ENVIRONMENT_CALL;
-                        end else if (lane_op == `RV32_OP_EBREAK) begin
-                            exception_valid_reg[selection_lane_index] = 1'b1;
-                            exception_cause_reg[
-                                selection_lane_index*4 +: 4] =
-                                `RV32_EXCEPTION_BREAKPOINT;
-                            exception_tval_reg[
-                                selection_lane_index*32 +: 32] =
-                                candidate_pc[
-                                    selection_lane_index*32 +: 32];
-                        end
                     end
-                end else begin
-                    prefix_open = 1'b0;
                 end
             end else begin
                 prefix_open = 1'b0;
@@ -539,15 +526,16 @@ module rv32_decode_rename_dispatch #(
         dispatch_fire_reg = 1'b0;
         fetch_ready_reg = {FE_WIDTH{1'b0}};
         ready_lane_index = 0;
-        if (!reset_i && !flush_i && !recover_i &&
-                (|selected_valid) && rename_ready && rob_alloc_ready_i &&
-                (!(|int_valid_reg) || int_dispatch_ready_i) &&
-                (!(|mul_valid_reg) || mul_dispatch_ready_i) &&
-                (!(|div_valid_reg) || div_dispatch_ready_i) &&
-                (!(|load_valid_reg) || load_dispatch_ready_i) &&
-                (!(|store_valid_reg) || store_dispatch_ready_i) &&
-                (!(|(load_valid_reg | store_valid_reg)) ||
-                    lsq_alloc_ready_i)) begin
+        if (!reset_i && !flush_i && !recover_i && (|selected_valid) &&
+                ((PRECHECKED_READY != 0) ||
+                 (rename_ready && rob_alloc_ready_i &&
+                  (!(|int_valid_reg) || int_dispatch_ready_i) &&
+                  (!(|mul_valid_reg) || mul_dispatch_ready_i) &&
+                  (!(|div_valid_reg) || div_dispatch_ready_i) &&
+                  (!(|load_valid_reg) || load_dispatch_ready_i) &&
+                  (!(|store_valid_reg) || store_dispatch_ready_i) &&
+                  (!(|(load_valid_reg | store_valid_reg)) ||
+                      lsq_alloc_ready_i)))) begin
             dispatch_fire_reg = 1'b1;
             for (ready_lane_index = 0; ready_lane_index < FE_WIDTH;
                     ready_lane_index = ready_lane_index + 1)
@@ -583,7 +571,13 @@ module rv32_decode_rename_dispatch #(
                     $finish(1);
                 end
             end
-            if (dispatch_fire_reg && (!rename_ready || !rob_alloc_ready_i)) begin
+            if (dispatch_fire_reg && (!rename_ready || !rob_alloc_ready_i ||
+                    ((|int_valid_reg) && !int_dispatch_ready_i) ||
+                    ((|mul_valid_reg) && !mul_dispatch_ready_i) ||
+                    ((|div_valid_reg) && !div_dispatch_ready_i) ||
+                    ((|load_valid_reg) && !load_dispatch_ready_i) ||
+                    ((|store_valid_reg) && !store_dispatch_ready_i) ||
+                    ((|(load_valid_reg | store_valid_reg)) && !lsq_alloc_ready_i))) begin
                 $display("ERROR rv32_decode_rename_dispatch fired without common ready");
                 $finish(1);
             end

@@ -652,10 +652,10 @@ module rv32_l1_data_cache #(
                     wire [INDEX_WIDTH-BANK_BITS-1:0] tag_index = write_refill ?
                         miss_index[INDEX_WIDTH-1:BANK_BITS] : read_set[INDEX_WIDTH-1:BANK_BITS];
                     sram_fakeram #(.DEPTH(NUM_SETS/BANK_COUNT), .WIDTH(128),
-                        .WRITE_GRANULARITY(8)) data_array (
+                        .WRITE_GRANULARITY(128)) data_array (
                         .clk(clk_i), .en(read_enable || write_store || write_refill),
                         .we(write_store || write_refill),
-                        .wmask((write_store || write_refill) ? 16'hffff : 16'd0),
+                        .wmask(1'b1),
                         .addr(data_index), .wdata(data_ram_write_data[way_gen]),
                         .rdata(data_read[bank_gen]));
                     sram_fakeram #(.DEPTH(NUM_SETS/BANK_COUNT), .WIDTH(TAG_WIDTH)) tag_array (
@@ -667,12 +667,12 @@ module rv32_l1_data_cache #(
             sram_fakeram #(
                 .DEPTH(NUM_SETS),
                 .WIDTH(128),
-                .WRITE_GRANULARITY(8)
+                .WRITE_GRANULARITY(128)
             ) data_array (
                 .clk(clk_i),
                 .en(data_ram_enable[way_gen]),
                 .we(data_ram_write[way_gen]),
-                .wmask(data_ram_write[way_gen] ? 16'hffff : 16'd0),
+                .wmask(1'b1),
                 .addr(data_ram_address[way_gen]),
                 .wdata(data_ram_write_data[way_gen]),
                 .rdata(data_ram_read[way_gen])

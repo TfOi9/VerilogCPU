@@ -4,7 +4,8 @@ module rv32_rename_unit #(
     parameter PHYS_REGS = 64,
     parameter PHYS_REG_ADDR_WIDTH = 6,
     parameter BE_WIDTH = 1,
-    parameter RECOVERY_WIDTH = BE_WIDTH
+    parameter RECOVERY_WIDTH = BE_WIDTH,
+    parameter PRECHECKED_READY = 0
 ) (
     input  wire                                             clk_i,
     input  wire                                             reset_i,
@@ -59,7 +60,12 @@ module rv32_rename_unit #(
 
     reg [PHYS_REG_ADDR_WIDTH-1:0] rat_work [0:31];
     reg [PHYS_REG_ADDR_WIDTH-1:0] rrat_work [0:31];
-    reg ready_work [0:PHYS_REGS-1];
+    reg [31:0] arch_allocated_mask;
+    reg [BE_WIDTH-1:0] rs1_intra_raw;
+    reg [BE_WIDTH-1:0] rs2_intra_raw;
+    reg rs1_wb_match;
+    reg rs2_wb_match;
+    integer wb_lane_index;
 
     reg rename_ready_reg;
     reg [(BE_WIDTH*PHYS_REG_ADDR_WIDTH)-1:0] rename_rs1_phys_reg;
@@ -79,7 +85,6 @@ module rv32_rename_unit #(
     integer rrat_arch_index;
     integer rrat_lane_index;
     integer rename_arch_index;
-    integer rename_phys_index;
     integer rename_lane_index;
     integer sequential_arch_index;
     integer sequential_phys_index;
@@ -208,26 +213,12 @@ module rv32_rename_unit #(
                 rename_arch_index = rename_arch_index + 1) begin
             rat_work[rename_arch_index] = rat[rename_arch_index];
         end
-        for (rename_phys_index = 0; rename_phys_index < PHYS_REGS;
-                rename_phys_index = rename_phys_index + 1) begin
-            ready_work[rename_phys_index] = phys_ready[rename_phys_index];
-        end
-
-        if (!reset_i && !recover_i) begin
-            for (rename_lane_index = 0; rename_lane_index < BE_WIDTH;
-                    rename_lane_index = rename_lane_index + 1) begin
-                rename_phys_reg = writeback_phys_i[
-                    rename_lane_index*PHYS_REG_ADDR_WIDTH +:
-                    PHYS_REG_ADDR_WIDTH];
-                if (writeback_valid_i[rename_lane_index] &&
-                        (rename_phys_reg !=
-                            {PHYS_REG_ADDR_WIDTH{1'b0}}) &&
-                        ({1'b0, rename_phys_reg} < PHYS_REGS_LIMIT)) begin
-                    ready_work[rename_phys_reg] = 1'b1;
-                end
-            end
-        end
-        ready_work[0] = 1'b1;
+        arch_allocated_mask = 32'd0;
+        rs1_intra_raw = {BE_WIDTH{1'b0}};
+        rs2_intra_raw = {BE_WIDTH{1'b0}};
+        rs1_wb_match = 1'b0;
+        rs2_wb_match = 1'b0;
+        wb_lane_index = 0;
 
         rename_ready_reg = !reset_i && !recover_i &&
             (free_count_reg >= rename_writer_count);
@@ -245,30 +236,51 @@ module rv32_rename_unit #(
 
         for (rename_lane_index = 0; rename_lane_index < BE_WIDTH;
                 rename_lane_index = rename_lane_index + 1) begin
-            if (!reset_i && !recover_i &&
-                    rename_valid_i[rename_lane_index]) begin
+            if ((PRECHECKED_READY != 0) ||
+                    (!reset_i && !recover_i &&
+                     rename_valid_i[rename_lane_index])) begin
                 rename_arch_reg = rename_rs1_i[rename_lane_index*5 +: 5];
                 rename_phys_reg = rat_work[rename_arch_reg];
                 rename_rs1_phys_reg[
                     rename_lane_index*PHYS_REG_ADDR_WIDTH +:
                     PHYS_REG_ADDR_WIDTH] = rename_phys_reg;
+                rs1_intra_raw[rename_lane_index] = arch_allocated_mask[rename_arch_reg];
+                rs1_wb_match = 1'b0;
+                for (wb_lane_index = 0; wb_lane_index < BE_WIDTH;
+                        wb_lane_index = wb_lane_index + 1) begin
+                    if (writeback_valid_i[wb_lane_index] &&
+                            (writeback_phys_i[wb_lane_index*PHYS_REG_ADDR_WIDTH +:
+                                PHYS_REG_ADDR_WIDTH] == rename_phys_reg)) begin
+                        rs1_wb_match = 1'b1;
+                    end
+                end
                 rename_rs1_ready_reg[rename_lane_index] =
-                    (rename_phys_reg ==
-                        {PHYS_REG_ADDR_WIDTH{1'b0}}) ? 1'b1 :
-                    ready_work[rename_phys_reg];
+                    (rename_phys_reg == {PHYS_REG_ADDR_WIDTH{1'b0}}) ? 1'b1 :
+                    rs1_intra_raw[rename_lane_index] ? 1'b0 :
+                    (phys_ready[rename_phys_reg] || rs1_wb_match);
 
                 rename_arch_reg = rename_rs2_i[rename_lane_index*5 +: 5];
                 rename_phys_reg = rat_work[rename_arch_reg];
                 rename_rs2_phys_reg[
                     rename_lane_index*PHYS_REG_ADDR_WIDTH +:
                     PHYS_REG_ADDR_WIDTH] = rename_phys_reg;
+                rs2_intra_raw[rename_lane_index] = arch_allocated_mask[rename_arch_reg];
+                rs2_wb_match = 1'b0;
+                for (wb_lane_index = 0; wb_lane_index < BE_WIDTH;
+                        wb_lane_index = wb_lane_index + 1) begin
+                    if (writeback_valid_i[wb_lane_index] &&
+                            (writeback_phys_i[wb_lane_index*PHYS_REG_ADDR_WIDTH +:
+                                PHYS_REG_ADDR_WIDTH] == rename_phys_reg)) begin
+                        rs2_wb_match = 1'b1;
+                    end
+                end
                 rename_rs2_ready_reg[rename_lane_index] =
-                    (rename_phys_reg ==
-                        {PHYS_REG_ADDR_WIDTH{1'b0}}) ? 1'b1 :
-                    ready_work[rename_phys_reg];
+                    (rename_phys_reg == {PHYS_REG_ADDR_WIDTH{1'b0}}) ? 1'b1 :
+                    rs2_intra_raw[rename_lane_index] ? 1'b0 :
+                    (phys_ready[rename_phys_reg] || rs2_wb_match);
 
                 rename_arch_reg = rename_rd_i[rename_lane_index*5 +: 5];
-                if (rename_ready_reg &&
+                if (((PRECHECKED_READY != 0) || rename_ready_reg) &&
                         rename_writes_rd_i[rename_lane_index] &&
                         (rename_arch_reg != 5'd0)) begin
                     rename_allocated_phys_reg = free_list[free_index_add(
@@ -280,7 +292,7 @@ module rv32_rename_unit #(
                         rename_lane_index*PHYS_REG_ADDR_WIDTH +:
                         PHYS_REG_ADDR_WIDTH] = rat_work[rename_arch_reg];
                     rat_work[rename_arch_reg] = rename_allocated_phys_reg;
-                    ready_work[rename_allocated_phys_reg] = 1'b0;
+                    arch_allocated_mask[rename_arch_reg] = 1'b1;
                     allocation_ordinal = allocation_ordinal + 1;
                 end
             end
@@ -379,12 +391,28 @@ module rv32_rename_unit #(
             free_tail_reg <= free_index_add(free_tail_reg,
                 commit_writer_count);
 
-            if (rename_fire_i && rename_ready_reg) begin
-                for (sequential_arch_index = 1;
-                        sequential_arch_index < 32;
-                        sequential_arch_index = sequential_arch_index + 1) begin
-                    rat[sequential_arch_index] <=
-                        rat_work[sequential_arch_index];
+            if (rename_fire_i && ((PRECHECKED_READY != 0) || rename_ready_reg)) begin
+                if (PRECHECKED_READY != 0) begin
+                    for (sequential_lane_index = 0;
+                            sequential_lane_index < BE_WIDTH;
+                            sequential_lane_index = sequential_lane_index + 1) begin
+                        if (rename_valid_i[sequential_lane_index] &&
+                                rename_writes_rd_i[sequential_lane_index] &&
+                                (rename_rd_i[sequential_lane_index*5 +: 5] !=
+                                    5'd0)) begin
+                            rat[rename_rd_i[sequential_lane_index*5 +: 5]] <=
+                                rename_new_phys_reg[
+                                    sequential_lane_index*PHYS_REG_ADDR_WIDTH +:
+                                    PHYS_REG_ADDR_WIDTH];
+                        end
+                    end
+                end else begin
+                    for (sequential_arch_index = 1;
+                            sequential_arch_index < 32;
+                            sequential_arch_index = sequential_arch_index + 1) begin
+                        rat[sequential_arch_index] <=
+                            rat_work[sequential_arch_index];
+                    end
                 end
                 for (sequential_lane_index = 0;
                         sequential_lane_index < BE_WIDTH;
@@ -403,7 +431,7 @@ module rv32_rename_unit #(
             end
 
             free_count_reg <= free_count_reg + commit_writer_count -
-                ((rename_fire_i && rename_ready_reg) ?
+                ((rename_fire_i && ((PRECHECKED_READY != 0) || rename_ready_reg)) ?
                     rename_writer_count : 0);
             rat[0] <= {PHYS_REG_ADDR_WIDTH{1'b0}};
             rrat[0] <= {PHYS_REG_ADDR_WIDTH{1'b0}};

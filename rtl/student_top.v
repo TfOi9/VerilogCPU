@@ -17,7 +17,7 @@ module student_top #(
     parameter HIT_UNDER_MISS = NONBLOCKING_DCACHE,
     parameter LSQ_ENTRIES = 8,
     parameter LOAD_VALUE_ENTRIES = 64,
-    parameter FETCH_LINE_BUFFER_ENTRIES = 64,
+    parameter FETCH_LINE_BUFFER_ENTRIES = 32,
     parameter FETCH_LINE_BUFFER_SRAM = 1,
     parameter DCACHE_STREAM_PREFETCH = 1,
     parameter DCACHE_PREFETCH_DISTANCE = 4,
@@ -219,7 +219,8 @@ module student_top #(
 
     rv32_l1_instruction_cache #(
         .CACHE_SIZE_BYTES(ICACHE_SIZE_BYTES),
-        .NUM_SETS(ICACHE_NUM_SETS), .NUM_WAYS(ICACHE_NUM_WAYS)
+        .NUM_SETS(ICACHE_NUM_SETS), .NUM_WAYS(ICACHE_NUM_WAYS),
+        .FLUSH_GATES_RESPONSE(0)
     ) icache (
         .clk_i(clock), .reset_i(reset), .flush_i(icache_flush),
         .request_valid_i(core_i_request_valid),
